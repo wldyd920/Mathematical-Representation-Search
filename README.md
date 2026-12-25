@@ -4,9 +4,9 @@
 
 MRS는 데이터에 적합한 수학적 표현과 모델 구조를 자동으로 탐색하는 연구다. 공개 논문의 실험 결과에서 수학적 연산과 모델 성능의 관계를 학습해, 유망한 후보를 먼저 고르고 탐색에 드는 훈련 시간을 줄인다. 최종 목표는 **주어진 데이터와 문제에 맞춰 빠르게 학습하고 기존 최고 성능을 뛰어넘는 모델을 수식과 함께 자동으로 설계하는 것**이다.
 
-**01 선행 연구 조사 완료** · [조사 결과](research/01-foundations/README.md) · [기존 연구 비교](research/01-foundations/comparison.md) · [결론과 검증안](research/01-foundations/conclusions.md)
+**02 수식 표현 연구 완료** · [2단계 결과](research/02-mathematical-representation/README.md) · [2.6 잠재 연산 심층 연구](research/02-mathematical-representation/06-latent-operations/README.md) · [실험 코드](src/phase02/README.md) · [원자료](results/phase02/README.md)
 
-10개 주제에서 44편을 검토했다. 논문으로 연구 아이디어의 우열을 예측한 선례가 있다. MRS의 핵심 질문은 처음 보는 데이터와 수식 조합에서도 이런 지식이 실제 탐색 비용을 줄이는지다. 02단계 수식 표현과 모델 실험은 아직 시작하지 않았다.
+수식 10,000집단과 연산 학습 100,000쌍으로 벡터가 보존하는 정보를 검증했다. [연산 순서를 남긴 표현](research/02-mathematical-representation/06-latent-operations/composition.md)은 진동이 증가하는 10회 합성에서 같은 저장량으로 오차 5% 이내인 사례를 191개에서 384개로 늘렸다. 복원 시간이 늘었고 더 강한 진동에는 실패했다. **03단계 데이터 이해는 승인 대기 중이다.**
 
 [연구 원리](#연구-원리) · [전체 연구 계획](#전체-연구-계획) · [평가 기준](#평가-기준) · [관련 연구 분야](#관련-연구-분야)
 
@@ -52,7 +52,7 @@ $$
 | 단계 | 연구 질문 | 계획한 검증 |
 |---|---|---|
 | [01 · 선행 연구 ✓](research/01-foundations/README.md) | 기존 방법으로 어디까지 예측할 수 있을까? | [연구 공백](research/01-foundations/research-gaps.md), [비교 방법과 판정 기준](research/01-foundations/conclusions.md)을 정리했다. |
-| 02 · 수식 표현 | 수식의 의미·구조·동작을 어떻게 벡터화할까? | 표현 공간별 성능과 공통 연산 재사용 효과를 비교한다. |
+| [02 · 수식 표현 ✓](research/02-mathematical-representation/README.md) | 수식의 의미·구조·동작을 어떻게 벡터화할까? | [검색·복원·효율 판정](research/02-mathematical-representation/07-evaluation/README.md)과 [새 연산의 학습 범위](research/02-mathematical-representation/06-latent-operations/operators.md)를 기록했다. |
 | 03 · 데이터 이해 | 어떤 특성이 연산의 효과를 좌우할까? | 데이터 유형, 변수의 의미, 분포와 시간·공간 구조를 표현한다. |
 | 04 · 연구 지식 구축 | 논문의 어떤 결과를 함께 학습할 수 있을까? | 수식과 실험표를 연결하고 출처, 조건 차이, 중복을 추적한다. |
 | 05 · 성능 예측 | 새 수식의 효과를 훈련 전에 알 수 있을까? | 미사용 논문·데이터·수식에서 성능 변화와 후보 순위를 예측한다. |
