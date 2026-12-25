@@ -1,0 +1,17 @@
+field,role,allow,missing
+stock,key,0,0
+date,key,0,0
+quarter,key,0,0
+open,this_week_close,1,0
+high,this_week_close,1,0
+low,this_week_close,1,0
+close,this_week_close,1,0
+volume,this_week_close,1,0
+percent_change_price,this_week_close,1,0
+previous_weeks_volume,this_week_close,1,30
+percent_change_volume_over_last_wk,this_week_close,1,30
+next_weeks_open,future,0,0
+next_weeks_close,future,0,0
+percent_change_next_weeks_price,target,0,0
+days_to_next_dividend,unknown_release,0,0
+percent_return_next_dividend,unknown_release,0,0

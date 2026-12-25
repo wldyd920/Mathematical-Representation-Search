@@ -66,11 +66,11 @@ def fetch(item):
     return dict(file=fn,url=url,bytes=len(data),sha256=sha256(data).hexdigest())
 
 
-def prepare():
+def prepare(files=items, filename="sources.csv"):
     CACHE.mkdir(exist_ok=True)
-    manifest = OUT/"sources.csv"
+    manifest = OUT/filename
     with ThreadPoolExecutor(max_workers=2) as pool:
-        rows = list(pool.map(fetch,items()))
+        rows = list(pool.map(fetch,files()))
     print("Public files ready",sum(bool(row) for row in rows),"/",len(rows),flush=True)
     if None in rows:
         raise RuntimeError("Incomplete cache")

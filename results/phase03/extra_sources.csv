@@ -1,0 +1,17 @@
+file,url,bytes,sha256
+ArrowHead_TRAIN.ts,https://zenodo.org/records/11185163/files/ArrowHead_TRAIN.ts,100392,c8d05bad3e4428b63f809ccda018af93ae6e0bdb25d3496a1afb4633ad18195f
+ArrowHead_TEST.ts,https://zenodo.org/records/11185163/files/ArrowHead_TEST.ts,484945,d646bb8766cad77cf4263b9ac37188414462f60898af942821a30204347fdccf
+CBF_TRAIN.ts,https://zenodo.org/records/11186181/files/CBF_TRAIN.ts,43558,f42c88fbf949bf7dec0e8df7325724623301a22d4190c7c035fd5b025e5b71fd
+CBF_TEST.ts,https://zenodo.org/records/11186181/files/CBF_TEST.ts,1284144,88b1fdd0dcf9c5e6d8cad5557a164aab6bf239c3facb6dd902152e235f1db9dc
+Fish_TRAIN.ts,https://zenodo.org/records/11191141/files/Fish_TRAIN.ts,895322,ced920d72a6767bf21f0863b65e2be6a09328d0a227b5d8deabb8d34e55e1a75
+Fish_TEST.ts,https://zenodo.org/records/11191141/files/Fish_TEST.ts,895734,9d9f5d0c95238047acc4757e2086b15a1551f81c37e73d294997216c23bf0d02
+Meat_TRAIN.ts,https://zenodo.org/records/11197742/files/Meat_TRAIN.ts,308780,869616b76404b0e4b56098647e3ffbf84c20e25b8a3e24baff8939bed77e889a
+Meat_TEST.ts,https://zenodo.org/records/11197742/files/Meat_TEST.ts,308703,06fe6af71bd6ac5ecd137d32df58a021e373237ebbc9e33b8d5faad9aa81b350
+OSULeaf_TRAIN.ts,https://zenodo.org/records/11197848/files/OSULeaf_TRAIN.ts,953148,86b9d6e860414ffd26cebc62fff84ffb37fa588ef3e5bf79e4094a437c36ddfc
+OSULeaf_TEST.ts,https://zenodo.org/records/11197848/files/OSULeaf_TEST.ts,1152821,6c549dd354f9e42d5985fa5fab75321ca9acefc7873457e71467fc8a31f107ce
+Plane_TRAIN.ts,https://zenodo.org/records/11197940/files/Plane_TRAIN.ts,169425,75f51b8698b3594dd7b3735db528398d0888dc519f5dfa70c5113c783ca8762f
+Plane_TEST.ts,https://zenodo.org/records/11197940/files/Plane_TEST.ts,169463,63cb3549529f3f64f0b60bf9d4f4a36f87783de9fd7e3ba7152849a4a19e0410
+Symbols_TRAIN.ts,https://zenodo.org/records/11198322/files/Symbols_TRAIN.ts,110434,87683839f7dabe3970a3fd2520951dec02533d27b0bd0a115c1b48bfbd0ccb61
+Symbols_TEST.ts,https://zenodo.org/records/11198322/files/Symbols_TEST.ts,4381444,512ef3d67d8a06f33191afc3969991bace5a4e5b6525159108b9d5f3bac007e3
+SyntheticControl_TRAIN.ts,https://zenodo.org/records/11198330/files/SyntheticControl_TRAIN.ts,200155,cacc277a961ec777f3387d0d51f6c944a624882f3cd8df84ad82d0041848a1ea
+SyntheticControl_TEST.ts,https://zenodo.org/records/11198330/files/SyntheticControl_TEST.ts,200177,c6ea3033d689f4a120f17958da8d23de35fe33a9a2bcaa4857be5138cbe31cc0

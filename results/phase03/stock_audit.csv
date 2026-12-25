@@ -1,0 +1,2 @@
+rows,stocks,weeks,start,end,q1,q2,last_input,last_target,test_start,purged,train,can_verify_next,unverified_q2,open_mismatch,close_mismatch,target_sign_matches,target_max_abs_pp,target_mae_pp
+750,30,25,2011-01-07,2011-06-24,360,390,2011-03-18,2011-03-25,2011-04-01,30,330,720,30,0,0,750,1.4427860699939288e-05,1.7791884729770567e-06

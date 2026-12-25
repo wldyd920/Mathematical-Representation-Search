@@ -3,7 +3,7 @@ import os
 for key in ("OMP_NUM_THREADS","MKL_NUM_THREADS","OPENBLAS_NUM_THREADS"):
     os.environ[key]="2"
 from data import np, pd, folds, save, KINDS, ROLES
-from profile import transform, summary, structure, signal, accuracy, features
+from representation import transform, summary, structure, signal, accuracy, features
 from sklearn.model_selection import StratifiedKFold
 from time import perf_counter
 from scipy.stats import spearmanr
