@@ -1,0 +1,13 @@
+dataset,matches,train,test,width,classes,min_train_class
+Adiac,0,390,391,176,37,4
+Chinatown,0,20,343,24,2,10
+CricketX,0,390,390,300,12,25
+DiatomSizeReduction,0,16,306,345,4,1
+Earthquakes,0,322,139,512,2,58
+FaceFour,0,24,88,350,4,3
+FreezerRegularTrain,1,150,2850,301,2,75
+Ham,0,109,105,431,2,52
+Herring,0,64,64,512,2,25
+Rock,0,20,50,2844,4,5
+Strawberry,1,613,370,235,2,219
+ToeSegmentation1,4,40,228,277,2,20

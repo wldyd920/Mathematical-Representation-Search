@@ -1,0 +1,9 @@
+method,url,sha256,resample
+FreshPRINCE,https://raw.githubusercontent.com/time-series-machine-learning/tsc-bakeoff-2024/dd42ab72a5ade8f7fdacc36e66eb9fb23d7fbe62/results/best/FreshPRINCE_accuracy.csv,da70a8d468d17e21980b75670cef1cf9e963b054222d6e2e8d169f79f1b5c479,0
+H-InceptionTime,https://raw.githubusercontent.com/time-series-machine-learning/tsc-bakeoff-2024/dd42ab72a5ade8f7fdacc36e66eb9fb23d7fbe62/results/best/H-InceptionTime_accuracy.csv,3e4ae1d801126d43d40c1d6ad0b9548c0b013b66a79efd517bb5b1ca6eaf9a92,0
+HC2,https://raw.githubusercontent.com/time-series-machine-learning/tsc-bakeoff-2024/dd42ab72a5ade8f7fdacc36e66eb9fb23d7fbe62/results/best/HC2_accuracy.csv,166f7cd12d64e3d4766e8653e1c640b73b24d2457c6741f560023989f85af1ed,0
+MR-Hydra,https://raw.githubusercontent.com/time-series-machine-learning/tsc-bakeoff-2024/dd42ab72a5ade8f7fdacc36e66eb9fb23d7fbe62/results/best/MR-Hydra_accuracy.csv,04ca830765bce647bce47575c75c40628282687504f24a7cc786898951b8b562,0
+PF,https://raw.githubusercontent.com/time-series-machine-learning/tsc-bakeoff-2024/dd42ab72a5ade8f7fdacc36e66eb9fb23d7fbe62/results/best/PF_accuracy.csv,89417f664c4f6699b3c86f01ea8189cf8a2a32acabb591aba40ecfbb9180fb6a,0
+QUANT,https://raw.githubusercontent.com/time-series-machine-learning/tsc-bakeoff-2024/dd42ab72a5ade8f7fdacc36e66eb9fb23d7fbe62/results/best/QUANT_accuracy.csv,3798581bc6f4b36eb3700b65de9e4ceb211ef8aaed0c34fe6ecea82ecde5c37f,0
+RDST,https://raw.githubusercontent.com/time-series-machine-learning/tsc-bakeoff-2024/dd42ab72a5ade8f7fdacc36e66eb9fb23d7fbe62/results/best/RDST_accuracy.csv,f43301376f07f55d31289d5434a07102d99bd60150e0b82c8fe289f114064348,0
+WEASEL-2,https://raw.githubusercontent.com/time-series-machine-learning/tsc-bakeoff-2024/dd42ab72a5ade8f7fdacc36e66eb9fb23d7fbe62/results/best/WEASEL-2_accuracy.csv,9a5ce8ca3911606474c46639e083b08cf2571cb2103d2a21c7bbb8137da264b0,0
