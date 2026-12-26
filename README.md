@@ -4,11 +4,11 @@
 
 MRS는 데이터에 적합한 수학적 표현과 모델 구조를 자동으로 탐색하는 연구다. 공개 논문의 실험 결과에서 수학적 연산과 모델 성능의 관계를 학습해, 유망한 후보를 먼저 고르고 탐색에 드는 훈련 시간을 줄인다. 최종 목표는 **주어진 데이터와 문제에 맞춰 빠르게 학습하고 기존 최고 성능을 뛰어넘는 모델을 수식과 함께 자동으로 설계하는 것**이다.
 
-**03 데이터 이해 완료** · [연구 결과](research/03-data-understanding/README.md) · [변환 선택과 실패 사례](research/03-data-understanding/selection.md) · [주가 자료 검사](research/03-data-understanding/stock.md) · [실험 코드](src/phase03/README.md) · [결과표](results/phase03/README.md)
+**04 논문 기반 연구 지식 구축 완료** · [연구 결과](research/04-research-knowledge/README.md) · [논문별 판정](research/04-research-knowledge/sources.md) · [효과가 뒤집힌 수식](research/04-research-knowledge/examples.md) · [데이터](results/phase04/README.md) · [재현 코드](src/phase04/README.md)
 
-**같은 데이터라도 무엇을 맞히려는지에 따라 유리한 수식이 바뀐다.** 27종에서 클래스 분리도 순위는 훈련·평가 사이에 잘 유지됐지만(상관 0.847), 실제 분류 정확도 순위와의 상관은 0.328이었다. 추가 신호 8종에서 훈련 예시를 하나씩 클래스 평균에서 빼고 분류해 변환을 고르면 평균 균형 정확도가 80.09%에서 83.76%로 올랐다. 3분할 교차검증(83.41%)과의 차이는 불확실했다.
+논문 8편에서 138쌍의 실험을 비교했다. **수식 하나의 효과를 비교할 후보는 83쌍**이었다. 같은 수식도 훈련 기간이나 모델을 바꾸면 결과가 뒤집혔다. 훈련 횟수와 반복 실험을 모두 확인한 48쌍은 세 논문에 집중돼 있어 새 논문에 대한 예측력을 검증하려면 자료 보강이 필요하다.
 
-[02 수식 표현](research/02-mathematical-representation/README.md) · [2.6 잠재 연산 심층 연구](research/02-mathematical-representation/06-latent-operations/README.md) · **04 연구 지식 구축은 승인 대기 중이다.**
+[02 수식 표현](research/02-mathematical-representation/README.md) · [2.6 잠재 연산](research/02-mathematical-representation/06-latent-operations/README.md) · [03 데이터 이해](research/03-data-understanding/README.md) · **05 성능 예측은 승인 대기 중이다.**
 
 [연구 원리](#연구-원리) · [전체 연구 계획](#전체-연구-계획) · [평가 기준](#평가-기준) · [관련 연구 분야](#관련-연구-분야)
 
@@ -56,7 +56,7 @@ $$
 | [01 · 선행 연구 ✓](research/01-foundations/README.md) | 기존 방법으로 어디까지 예측할 수 있을까? | [연구 공백](research/01-foundations/research-gaps.md), [비교 방법과 판정 기준](research/01-foundations/conclusions.md)을 정리했다. |
 | [02 · 수식 표현 ✓](research/02-mathematical-representation/README.md) | 수식의 의미·구조·동작을 어떻게 벡터화할까? | [검색·복원·효율 판정](research/02-mathematical-representation/07-evaluation/README.md)과 [새 연산의 학습 범위](research/02-mathematical-representation/06-latent-operations/operators.md)를 기록했다. |
 | [03 · 데이터 이해 ✓](research/03-data-understanding/README.md) | 어떤 특성이 연산의 효과를 좌우할까? | [변수 역할과 이웃 관계](research/03-data-understanding/representation.md), [변환 선택](research/03-data-understanding/selection.md), [미래 정보 유입](research/03-data-understanding/stock.md)을 검증했다. |
-| 04 · 연구 지식 구축 | 논문의 어떤 결과를 함께 학습할 수 있을까? | 수식과 실험표를 연결하고 출처, 조건 차이, 중복을 추적한다. |
+| [04 · 연구 지식 구축 ✓](research/04-research-knowledge/README.md) | 논문의 어떤 결과를 함께 학습할 수 있을까? | [수식과 실험표](research/04-research-knowledge/examples.md)를 연결하고 [조건·중복·분리 가능성](research/04-research-knowledge/audit.md)을 점검했다. |
 | 05 · 성능 예측 | 새 수식의 효과를 훈련 전에 알 수 있을까? | 미사용 논문·데이터·수식에서 성능 변화와 후보 순위를 예측한다. |
 | 06 · 수식 탐색 | 적은 실험으로 좋은 수식을 찾을 수 있을까? | 같은 예산에서 무작위 탐색, 진화 탐색, 예측 기반 탐색을 비교한다. |
 | 07 · 모델 구조 | 선택한 수식을 어떤 순서와 구조로 연결할까? | 고정 구조와 자동 설계 구조의 정확도·학습 시간·메모리를 비교한다. |

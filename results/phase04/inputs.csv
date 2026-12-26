@@ -1,0 +1,84 @@
+id,task,metric,direction,site,dataset,split,model,budget,lookback,horizon,batch,recipe,hardware,before,after
+003349aeb143,forecast,MSE,down,training_loss,Electricity,test2,DLinear,1200 epochs,504,168,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+032b3294ae88,image,accuracy_pct,up,activation,CIFAR10,test,Xception Net,held fixed by authors,,,,,,relu,mish
+046ba4b5c6bd,forecast,MSE,down,training_loss,Solar,test2,DLinear,1200 epochs,168,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+06d61154fd53,forecast,MSE,down,training_loss,Electricity,test1,PatchTST,1200 epochs,168,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+0ce117003a6d,image,top1_accuracy_pct,up,activation,CIFAR100,test,VGG-13,shared schedule; end unspecified,,,,"SGD lr .1 /5 at epochs 50,120,160",,silu,ssilu
+0f6dcfdccd6e,forecast,MSE,down,training_loss,Traffic,test1,DLinear,1200 epochs,168,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+140436e3d1ed,forecast,MSE,down,training_loss,Traffic,test2,DLinear,1200 epochs,504,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+1842bbec88a8,denoising,log_perplexity,down,ffn,C4,heldout,T5-like d_ff=2048,524288 steps,,,128,Adafactor; span fill; no dropout,TPUv2 32 cores,gl_relu,gl_silu
+1c0bb01652a6,forecast,MSE,down,training_loss,Solar,test1,PatchTST,1200 epochs,504,168,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+1d210681cb6f,image,top1_accuracy_pct,up,activation,CIFAR100,test,VGG-13,shared schedule; end unspecified,,,,"SGD lr .1 /5 at epochs 50,120,160",,gelu,sgelu
+1d8ef4d849e8,denoising,log_perplexity,down,ffn,C4,heldout,T5-like d_ff=3072,524288 steps,,,128,Adafactor; span fill; no dropout,TPUv2 32 cores,ff_relu,ff_silu
+1e310a090965,forecast,MSE,down,training_loss,Solar,test1,PatchTST,1200 epochs,504,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+2058ec149a4f,forecast,MSE,down,training_loss,Electricity,test2,DLinear,1200 epochs,168,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+22a2dbf2c461,forecast,MSE,down,training_loss,Traffic,test1,PatchTST,1200 epochs,504,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+23899803a1b6,forecast,MSE,down,training_loss,Electricity,test2,PatchTST,1200 epochs,504,504,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+31abe39148c1,image,accuracy_pct,up,activation,CIFAR10,test,Capsule Net,held fixed by authors,,,,,,relu,mish
+365432129601,denoising,log_perplexity,down,ffn,C4,heldout,T5-like d_ff=3072,524288 steps,,,128,Adafactor; span fill; no dropout,TPUv2 32 cores,ff_relu,ff_gelu
+3ee8573c79a0,image,accuracy_pct,up,activation,CIFAR10,test,SqueezeNet,50 epochs,,,,Adam,,relu,softplus
+3f41a125d578,image,top1_accuracy_pct,up,activation,CIFAR100,test,VGG-11,shared schedule; end unspecified,,,,"SGD lr .1 /5 at epochs 50,120,160",,mish,smish
+4618e4486276,denoising,log_perplexity,down,ffn,C4,heldout,T5-like d_ff=3072,65536 steps,,,128,Adafactor; span fill; no dropout,TPUv2 32 cores,ff_relu,ff_silu
+4fc32f021259,denoising,log_perplexity,down,ffn,C4,heldout,T5-like d_ff=2048,524288 steps,,,128,Adafactor; span fill; no dropout,TPUv2 32 cores,gl_relu,gl_gelu
+501ae5126444,forecast,MSE,down,training_loss,Traffic,test1,DLinear,1200 epochs,504,504,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+510649e11166,forecast,MSE,down,training_loss,Electricity,test2,PatchTST,1200 epochs,504,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+559ba7194ca5,forecast,MSE,down,training_loss,Solar,test1,DLinear,1200 epochs,504,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+5a16c83e3380,image,top1_accuracy_pct,up,activation,CIFAR100,test,MobileNet V2,shared schedule; end unspecified,,,,"SGD lr .1 /5 at epochs 50,120,160",,mish,smish
+5b76aa926df7,forecast,MSE,down,training_loss,Solar,test2,PatchTST,1200 epochs,504,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+5c2ac3d690df,forecast,MSE,down,training_loss,Solar,test2,DLinear,1200 epochs,504,168,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+6051675616ef,forecast,MSE,down,training_loss,Traffic,test2,PatchTST,1200 epochs,168,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+620cd2c6622c,forecast,MSE,down,training_loss,Electricity,test1,DLinear,1200 epochs,504,504,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+65101921de6f,image,top1_accuracy_pct,up,activation,CIFAR100,test,MobileNet,shared schedule; end unspecified,,,,"SGD lr .1 /5 at epochs 50,120,160",,mish,smish
+680e9733348b,image,accuracy_pct,up,activation,CIFAR10,test,ResNet-20,held fixed by authors,,,,,,relu,mish
+7fe37a29c85a,image,accuracy_pct,up,activation,CIFAR10,test,SqueezeNet,50 epochs,,,,Adam,,relu,tanh
+8069d939fa99,forecast,MSE,down,training_loss,Electricity,test1,DLinear,1200 epochs,504,168,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+82acad9a6f6d,forecast,MSE,down,training_loss,Electricity,test1,PatchTST,1200 epochs,504,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+84957162ca41,forecast,MSE,down,training_loss,Traffic,test1,PatchTST,1200 epochs,504,504,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+895a2892753d,forecast,MSE,down,training_loss,Traffic,test1,PatchTST,1200 epochs,168,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+900f223e4a33,forecast,MSE,down,training_loss,Solar,test1,DLinear,1200 epochs,504,168,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+98f227b06141,forecast,MSE,down,training_loss,Electricity,test2,PatchTST,1200 epochs,168,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+9be9789a9f5c,image,top1_accuracy_pct,up,activation,CIFAR100,test,VGG-13,shared schedule; end unspecified,,,,"SGD lr .1 /5 at epochs 50,120,160",,mish,smish
+a4549ff500f9,image,accuracy_pct,up,activation,CIFAR10,test,WRN-10-2,held fixed by authors,,,,,,relu,mish
+a71ce72b84f2,image,accuracy_pct,up,activation,CIFAR10,test,SimpleNet,held fixed by authors,,,,,,relu,mish
+a7ed17da533e,image,accuracy_pct,up,activation,CIFAR10,test,DenseNet-121,held fixed by authors,,,,,,relu,mish
+a89bf755235a,image,accuracy_pct,up,activation,CIFAR10,test,Inception v3,held fixed by authors,,,,,,relu,mish
+aa6a90d46305,forecast,MSE,down,training_loss,Electricity,test1,DLinear,1200 epochs,168,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+ae374fe3e8d4,denoising,log_perplexity,down,ffn,C4,heldout,T5-like d_ff=2048,65536 steps,,,128,Adafactor; span fill; no dropout,TPUv2 32 cores,gl_relu,gl_silu
+b14347859bb2,forecast,MSE,down,training_loss,Traffic,test1,DLinear,1200 epochs,504,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+b2c40344d2a3,image,top1_accuracy_pct,up,activation,CIFAR100,test,MobileNet,shared schedule; end unspecified,,,,"SGD lr .1 /5 at epochs 50,120,160",,gelu,sgelu
+b3085b14660f,forecast,MSE,down,training_loss,Electricity,test1,DLinear,1200 epochs,504,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+b3a3099344da,image,accuracy_pct,up,activation,CIFAR10,test,SqueezeNet,50 epochs,,,,Adam,,relu,gelu
+b3d273cb7bd5,forecast,MSE,down,training_loss,Solar,test2,DLinear,1200 epochs,504,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+b6e37f3f9ec9,forecast,MSE,down,training_loss,Traffic,test2,PatchTST,1200 epochs,504,504,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+b7582153b8a2,forecast,MSE,down,training_loss,Electricity,test2,DLinear,1200 epochs,504,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+b779bc2299e6,image,top1_accuracy_pct,up,activation,CIFAR100,test,MobileNet V2,shared schedule; end unspecified,,,,"SGD lr .1 /5 at epochs 50,120,160",,gelu,sgelu
+b888e98ae707,forecast,MSE,down,training_loss,Traffic,test2,DLinear,1200 epochs,504,504,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+bdc71db0f848,image,accuracy_pct,up,activation,CIFAR10,test,Inception ResNet v2,held fixed by authors,,,,,,relu,mish
+c0f81383b702,forecast,MSE,down,training_loss,Traffic,test2,DLinear,1200 epochs,504,168,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+c5e8a65154d0,forecast,MSE,down,training_loss,Electricity,test2,PatchTST,1200 epochs,504,168,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+c9767a4af481,forecast,MSE,down,training_loss,Electricity,test2,DLinear,1200 epochs,504,504,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+d47950e65878,forecast,MSE,down,training_loss,Traffic,test2,PatchTST,1200 epochs,504,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+d897fe7d626e,image,accuracy_pct,up,activation,CIFAR10,test,MobileNet-v2,held fixed by authors,,,,,,relu,mish
+d8ba2beb85b8,forecast,MSE,down,training_loss,Traffic,test1,PatchTST,1200 epochs,504,168,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+da19dd526a1d,image,accuracy_pct,up,activation,CIFAR10,test,ShuffleNet-v1,held fixed by authors,,,,,,relu,mish
+db0e78f42823,image,top1_accuracy_pct,up,activation,CIFAR100,test,VGG-11,shared schedule; end unspecified,,,,"SGD lr .1 /5 at epochs 50,120,160",,silu,ssilu
+dba0e21b417a,image,top1_accuracy_pct,up,activation,CIFAR100,test,VGG-11,shared schedule; end unspecified,,,,"SGD lr .1 /5 at epochs 50,120,160",,gelu,sgelu
+dc8fd77057d1,image,accuracy_pct,up,activation,CIFAR10,test,SqueezeNet,50 epochs,,,,Adam,,relu,mish
+dcd15253cea2,forecast,MSE,down,training_loss,Traffic,test2,DLinear,1200 epochs,168,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+dd40a591976b,forecast,MSE,down,training_loss,Traffic,test2,PatchTST,1200 epochs,504,168,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+de0a35b39d56,forecast,MSE,down,training_loss,Electricity,test1,PatchTST,1200 epochs,504,504,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+e0447694a181,image,top1_accuracy_pct,up,activation,CIFAR100,test,MobileNet,shared schedule; end unspecified,,,,"SGD lr .1 /5 at epochs 50,120,160",,silu,ssilu
+e3a94f29c93c,denoising,log_perplexity,down,ffn,C4,heldout,T5-like d_ff=2048,65536 steps,,,128,Adafactor; span fill; no dropout,TPUv2 32 cores,gl_relu,gl_gelu
+e54a9705bdd7,image,top1_accuracy_pct,up,activation,CIFAR100,test,MobileNet V2,shared schedule; end unspecified,,,,"SGD lr .1 /5 at epochs 50,120,160",,silu,ssilu
+e5ac486aff1a,forecast,MSE,down,training_loss,Electricity,test1,PatchTST,1200 epochs,504,168,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+e8f4c117ff0a,forecast,MSE,down,training_loss,Solar,test1,PatchTST,1200 epochs,504,504,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+ea70a6072367,denoising,log_perplexity,down,ffn,C4,heldout,T5-like d_ff=3072,65536 steps,,,128,Adafactor; span fill; no dropout,TPUv2 32 cores,ff_relu,ff_gelu
+edcd2e295a08,forecast,MSE,down,training_loss,Solar,test1,DLinear,1200 epochs,168,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+ef2caf529551,forecast,MSE,down,training_loss,Solar,test2,PatchTST,1200 epochs,504,168,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+f0f59036e389,forecast,MSE,down,training_loss,Traffic,test1,DLinear,1200 epochs,504,168,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+f373790724e0,forecast,MSE,down,training_loss,Solar,test2,PatchTST,1200 epochs,168,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+f7611e628f5d,image,accuracy_pct,up,activation,CIFAR10,test,Efficient Net B0,held fixed by authors,,,,,,relu,mish
+f99b61d3a7cf,forecast,MSE,down,training_loss,Solar,test1,PatchTST,1200 epochs,168,24,256,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+fb91b5d935f9,forecast,MSE,down,training_loss,Solar,test1,DLinear,1200 epochs,504,504,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+fd22d757a4ed,forecast,MSE,down,training_loss,Solar,test2,DLinear,1200 epochs,504,504,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse
+ffb5557bb860,forecast,MSE,down,training_loss,Solar,test2,PatchTST,1200 epochs,504,504,64,RevIN no affine; Adam lr 1e-5,,mse,window_mse

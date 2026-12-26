@@ -1,0 +1,45 @@
+primary,other,paper,row,column,same_value,same_config,disposition
+C0064,C0084,acon,MobileNetV1 0.25,ReLU,1,1,collapse
+C0065,C0085,acon,MobileNetV1 0.25,meta-ACON,1,1,collapse
+C0066,C0086,acon,MobileNetV2 0.17,ReLU,1,1,collapse
+C0067,C0087,acon,MobileNetV2 0.17,meta-ACON,1,1,collapse
+C0068,C0088,acon,ShuffleNetV2 0.5x,ReLU,1,1,collapse
+C0069,C0089,acon,ShuffleNetV2 0.5x,meta-ACON,1,1,collapse
+C0070,C0090,acon,MobileNetV1 0.75,ReLU,1,1,collapse
+C0071,C0091,acon,MobileNetV1 0.75,meta-ACON,1,1,collapse
+C0072,C0092,acon,MobileNetV2 1.0,ReLU,1,1,collapse
+C0073,C0093,acon,MobileNetV2 1.0,meta-ACON,1,0,quarantine_revision
+C0074,C0094,acon,ShuffleNetV2 1.5x,ReLU,1,0,quarantine_revision
+C0075,C0095,acon,ShuffleNetV2 1.5x,meta-ACON,1,0,quarantine_revision
+C0076,C0096,acon,ResNet-18,ReLU,1,1,collapse
+C0077,C0097,acon,ResNet-18,meta-ACON,1,1,collapse
+C0078,C0098,acon,ResNet-50,ReLU,1,1,collapse
+C0079,C0099,acon,ResNet-50,meta-ACON,1,1,collapse
+C0080,C0100,acon,ResNet-101,ReLU,1,0,quarantine_revision
+C0081,C0101,acon,ResNet-101,meta-ACON,0,0,quarantine_revision
+C0082,C0102,acon,ResNet-152,ReLU,1,1,collapse
+C0083,C0103,acon,ResNet-152,meta-ACON,1,0,quarantine_revision
+C0218,C0170,norm,Electricity 168-24,w/o affine Standard BP,1,1,collapse
+C0219,C0171,norm,Electricity 168-24,w/o affine Normalized BP,1,1,collapse
+C0220,C0172,norm,Electricity 504-24,w/o affine Standard BP,1,1,collapse
+C0221,C0173,norm,Electricity 504-24,w/o affine Normalized BP,1,1,collapse
+C0222,C0174,norm,Electricity 504-168,w/o affine Standard BP,1,1,collapse
+C0223,C0175,norm,Electricity 504-168,w/o affine Normalized BP,1,1,collapse
+C0224,C0176,norm,Electricity 504-504,w/o affine Standard BP,1,1,collapse
+C0225,C0177,norm,Electricity 504-504,w/o affine Normalized BP,1,1,collapse
+C0226,C0178,norm,Solar 168-24,w/o affine Standard BP,1,1,collapse
+C0227,C0179,norm,Solar 168-24,w/o affine Normalized BP,1,1,collapse
+C0228,C0180,norm,Solar 504-24,w/o affine Standard BP,1,1,collapse
+C0229,C0181,norm,Solar 504-24,w/o affine Normalized BP,1,1,collapse
+C0230,C0182,norm,Solar 504-168,w/o affine Standard BP,1,1,collapse
+C0231,C0183,norm,Solar 504-168,w/o affine Normalized BP,1,1,collapse
+C0232,C0184,norm,Solar 504-504,w/o affine Standard BP,1,1,collapse
+C0233,C0185,norm,Solar 504-504,w/o affine Normalized BP,1,1,collapse
+C0234,C0186,norm,Traffic 168-24,w/o affine Standard BP,1,1,collapse
+C0235,C0187,norm,Traffic 168-24,w/o affine Normalized BP,1,1,collapse
+C0236,C0188,norm,Traffic 504-24,w/o affine Standard BP,1,1,collapse
+C0237,C0189,norm,Traffic 504-24,w/o affine Normalized BP,1,1,collapse
+C0238,C0190,norm,Traffic 504-168,w/o affine Standard BP,1,1,collapse
+C0239,C0191,norm,Traffic 504-168,w/o affine Normalized BP,1,1,collapse
+C0240,C0192,norm,Traffic 504-504,w/o affine Standard BP,1,1,collapse
+C0241,C0193,norm,Traffic 504-504,w/o affine Normalized BP,1,1,collapse

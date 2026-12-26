@@ -1,0 +1,10 @@
+paper,work,version,title,pages,url,sha256
+swish,1710.05941,1710.05941v2,Searching for Activation Functions,13,https://arxiv.org/pdf/1710.05941v2,72192de79c92f577c13996ffc7da1d28670161569b7b51842f075244ce5dcb84
+mish,1908.08681,1908.08681v3,Mish: A Self Regularized Non-Monotonic Activation Function,14,https://arxiv.org/pdf/1908.08681v3,5c02e430f5e8e2ace325cf7fc487dd5c2b1596730428d2cccf0503cf77801bc7
+glu,2002.05202,2002.05202v1,GLU Variants Improve Transformer,5,https://arxiv.org/pdf/2002.05202v1,7398ae8b163722a6b5410fb975722adbe6b5f6f9c7f1efa584f1c6b79eaa93e2
+acon,2009.04759,2009.04759v2,Activate or Not: Learning Customized Activation,11,https://arxiv.org/pdf/2009.04759v2,fc88e89f84f3ddfc09bc6ebb7f30a07b0c7791b581673cc68bc19b1769f2f8f9
+acon_old,2009.04759,2009.04759v1,Activate or Not: Learning Customized Activation,12,https://arxiv.org/pdf/2009.04759v1,156b487bf6ef2a98061a1982cbba4cda0a226b0870df58442d87a4049a9391b9
+sat,2305.07537,2305.07537v2,Saturated Non-Monotonic Activation Functions,7,https://arxiv.org/pdf/2305.07537v2,3b8703627b0bd38636bc6f33e34ba52dd11735024b71f833d6e213a75e027ad1
+gate,2405.20768,2405.20768v1,Expanded Gating Ranges Improve Activation Functions,12,https://arxiv.org/pdf/2405.20768v1,b71e6afa545fcff7dc4c95315ffd86c6fd5eb9139c317b29f312060d8dd0999a
+linear,2305.10721,2305.10721v2,Revisiting Long-term Time Series Forecasting: An Investigation on Affine Mapping,20,https://arxiv.org/pdf/2305.10721v2,e4a25dae5d8f340eaf56a70af70d251518dcb1a3a785634776a2755a1000d408
+norm,2603.11869,2603.11869v1,On the Role of Reversible Instance Normalization,23,https://arxiv.org/pdf/2603.11869v1,ffe8fb4f3e1b1c971075f359af85e6353ae15ac6daf203d30a9f6e49115aa1a1

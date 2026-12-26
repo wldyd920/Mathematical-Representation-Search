@@ -1,0 +1,20 @@
+test,blocked,reason
+alter_split,1,"formula, location or context mismatch"
+alter_dataset,1,"formula, location or context mismatch"
+alter_metric,1,"formula, location or context mismatch"
+alter_horizon,1,"formula, location or context mismatch"
+alter_batch,1,"formula, location or context mismatch"
+alter_direction,1,"formula, location or context mismatch"
+alter_model,1,"formula, location or context mismatch"
+alter_repeats,1,"formula, location or context mismatch"
+alter_budget,1,"formula, location or context mismatch"
+alter_benefit,1,delta mismatch
+alter_before,1,"formula, location or context mismatch"
+cell_column,1,"formula, location or context mismatch"
+cell_row,1,"formula, location or context mismatch"
+cell_reported,1,missing score
+cell_version,1,incompatible source
+cell_table,1,incompatible source
+bundle,1,only direct candidates
+hold,1,only direct candidates
+background,1,only direct candidates

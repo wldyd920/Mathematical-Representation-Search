@@ -1,0 +1,7 @@
+dataset,rule,pairs,lineages,sources,up,tie,down,distinct_transforms,models
+C4,by_dataset,8,1,1,6,0,2,4,2
+CIFAR10,by_dataset,15,1,1,13,0,2,4,12
+CIFAR100,by_dataset,12,1,1,12,0,0,3,4
+Electricity,by_dataset,16,1,1,16,0,0,1,2
+Solar,by_dataset,16,1,1,12,2,2,1,2
+Traffic,by_dataset,16,1,1,14,0,2,1,2

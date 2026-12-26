@@ -1,0 +1,24 @@
+formula,family,expression
+tanh,symmetric,tanh(x)
+relu,rectifier,"max(x,0)"
+softplus,smooth,log(1+exp(x))
+gelu,cdf_gate,x*Phi(x)
+silu,logistic_gate,x*sigmoid(x)
+mish,softplus_gate,x*tanh(log(1+exp(x)))
+swish_beta,logistic_gate,x*sigmoid(beta*x)
+sgelu,saturation,"max(gelu(x),x)"
+ssilu,saturation,"max(silu(x),x)"
+smish,saturation,"max(mish(x),x)"
+xgelu,cdf_gate,x*((1+2*alpha)*Phi(x)-alpha)
+meta_acon,conditional_gate,(p1-p2)*x*sigmoid(G(X)*(p1-p2)*x)+p2*x
+patch,forecast_backbone,PatchTST(X)
+patch_frozen,forecast_backbone,"PatchTST(X, temporal_extractor=frozen_random)"
+rlinear,forecast_backbone,RevIN_inverse(affine(RevIN(X)))
+mse,loss_space,mean((yhat-y)^2)
+window_mse,loss_space,mean(((yhat-mu_X)/s_X-(y-mu_X)/s_X)^2)
+ff_relu,ffn,relu(X@W)@W2
+gl_relu,gated_ffn,(relu(X@W)*(X@V))@W2
+ff_gelu,ffn,gelu(X@W)@W2
+gl_gelu,gated_ffn,(gelu(X@W)*(X@V))@W2
+ff_silu,ffn,silu(X@W)@W2
+gl_silu,gated_ffn,(silu(X@W)*(X@V))@W2

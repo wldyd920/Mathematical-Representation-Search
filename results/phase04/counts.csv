@@ -1,0 +1,9 @@
+paper,total,direct,bundle,background,hold,up,tie,down
+acon,10,0,6,0,4,0,0,0
+gate,3,0,0,3,0,0,0,0
+glu,12,8,4,0,0,6,0,2
+linear,8,0,8,0,0,0,0,0
+mish,15,15,0,0,0,13,0,2
+norm,48,48,0,0,0,42,2,4
+sat,24,12,0,10,2,12,0,0
+swish,18,0,0,18,0,0,0,0

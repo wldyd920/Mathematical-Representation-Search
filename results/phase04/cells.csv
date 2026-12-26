@@ -1,0 +1,290 @@
+cell,paper,version,page,table,pdf_line0,row,column,reported,spread,auxiliary,source
+C0001,swish,1710.05941v2,7,4,39,Softplus,ResNet,94.6,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0002,swish,1710.05941v2,7,4,39,Softplus,WRN,94.9,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0003,swish,1710.05941v2,7,4,39,Softplus,DenseNet,94.7,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0004,swish,1710.05941v2,7,5,39,Softplus,ResNet,76.0,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0005,swish,1710.05941v2,7,5,39,Softplus,WRN,78.4,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0006,swish,1710.05941v2,7,5,39,Softplus,DenseNet,83.7,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0007,swish,1710.05941v2,7,4,42,GELU,ResNet,94.3,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0008,swish,1710.05941v2,7,4,42,GELU,WRN,95.5,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0009,swish,1710.05941v2,7,4,42,GELU,DenseNet,94.8,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0010,swish,1710.05941v2,7,5,42,GELU,ResNet,74.7,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0011,swish,1710.05941v2,7,5,42,GELU,WRN,78.0,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0012,swish,1710.05941v2,7,5,42,GELU,DenseNet,83.8,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0013,swish,1710.05941v2,7,4,43,ReLU,ResNet,93.8,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0014,swish,1710.05941v2,7,4,43,ReLU,WRN,95.3,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0015,swish,1710.05941v2,7,4,43,ReLU,DenseNet,94.8,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0016,swish,1710.05941v2,7,5,43,ReLU,ResNet,74.2,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0017,swish,1710.05941v2,7,5,43,ReLU,WRN,77.8,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0018,swish,1710.05941v2,7,5,43,ReLU,DenseNet,83.7,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0019,swish,1710.05941v2,7,4,44,Swish-1,ResNet,94.7,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0020,swish,1710.05941v2,7,4,44,Swish-1,WRN,95.5,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0021,swish,1710.05941v2,7,4,44,Swish-1,DenseNet,94.8,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0022,swish,1710.05941v2,7,5,44,Swish-1,ResNet,75.1,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0023,swish,1710.05941v2,7,5,44,Swish-1,WRN,78.5,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0024,swish,1710.05941v2,7,5,44,Swish-1,DenseNet,83.8,,,https://arxiv.org/pdf/1710.05941v2#page=7
+C0025,mish,1908.08681v3,7,1,3,Mish,mean accuracy,87.48,0.3967,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0026,mish,1908.08681v3,7,1,5,GELU,mean accuracy,87.37,0.472,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0027,mish,1908.08681v3,7,1,6,ReLU,mean accuracy,86.66,0.584,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0028,mish,1908.08681v3,7,1,10,SoftPlus,mean accuracy,83,1.4015,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0029,mish,1908.08681v3,7,1,13,TanH,mean accuracy,82.72,0.5826,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0030,mish,1908.08681v3,7,2,29,ResNet-20,Mish,92.02,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0031,mish,1908.08681v3,7,2,29,ResNet-20,ReLU,91.71,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0032,mish,1908.08681v3,7,2,30,WRN-10-2,Mish,86.83,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0033,mish,1908.08681v3,7,2,30,WRN-10-2,ReLU,84.56,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0034,mish,1908.08681v3,7,2,31,SimpleNet,Mish,91.70,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0035,mish,1908.08681v3,7,2,31,SimpleNet,ReLU,91.16,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0036,mish,1908.08681v3,7,2,32,Xception Net,Mish,88.73,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0037,mish,1908.08681v3,7,2,32,Xception Net,ReLU,88.38,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0038,mish,1908.08681v3,7,2,33,Capsule Net,Mish,83.15,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0039,mish,1908.08681v3,7,2,33,Capsule Net,ReLU,82.19,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0040,mish,1908.08681v3,7,2,34,Inception ResNet v2,Mish,85.21,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0041,mish,1908.08681v3,7,2,34,Inception ResNet v2,ReLU,82.22,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0042,mish,1908.08681v3,7,2,35,DenseNet-121,Mish,91.27,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0043,mish,1908.08681v3,7,2,35,DenseNet-121,ReLU,91.09,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0044,mish,1908.08681v3,7,2,36,MobileNet-v2,Mish,86.25,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0045,mish,1908.08681v3,7,2,36,MobileNet-v2,ReLU,86.05,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0046,mish,1908.08681v3,7,2,37,ShuffleNet-v1,Mish,87.31,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0047,mish,1908.08681v3,7,2,37,ShuffleNet-v1,ReLU,87.04,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0048,mish,1908.08681v3,7,2,38,Inception v3,Mish,91.19,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0049,mish,1908.08681v3,7,2,38,Inception v3,ReLU,90.84,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0050,mish,1908.08681v3,7,2,39,Efficient Net B0,Mish,80.73,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0051,mish,1908.08681v3,7,2,39,Efficient Net B0,ReLU,79.31,,,https://arxiv.org/pdf/1908.08681v3#page=7
+C0052,glu,2002.05202v1,2,1,35,ReLU,65536,1.997,0.005,,https://arxiv.org/pdf/2002.05202v1#page=2
+C0053,glu,2002.05202v1,2,1,35,ReLU,524288,1.677,,,https://arxiv.org/pdf/2002.05202v1#page=2
+C0054,glu,2002.05202v1,2,1,36,GELU,65536,1.983,0.005,,https://arxiv.org/pdf/2002.05202v1#page=2
+C0055,glu,2002.05202v1,2,1,36,GELU,524288,1.679,,,https://arxiv.org/pdf/2002.05202v1#page=2
+C0056,glu,2002.05202v1,2,1,37,Swish,65536,1.994,0.003,,https://arxiv.org/pdf/2002.05202v1#page=2
+C0057,glu,2002.05202v1,2,1,37,Swish,524288,1.683,,,https://arxiv.org/pdf/2002.05202v1#page=2
+C0058,glu,2002.05202v1,2,1,40,GEGLU,65536,1.942,0.004,,https://arxiv.org/pdf/2002.05202v1#page=2
+C0059,glu,2002.05202v1,2,1,40,GEGLU,524288,1.633,,,https://arxiv.org/pdf/2002.05202v1#page=2
+C0060,glu,2002.05202v1,2,1,41,SwiGLU,65536,1.944,0.010,,https://arxiv.org/pdf/2002.05202v1#page=2
+C0061,glu,2002.05202v1,2,1,41,SwiGLU,524288,1.636,,,https://arxiv.org/pdf/2002.05202v1#page=2
+C0062,glu,2002.05202v1,2,1,42,ReGLU,65536,1.953,0.003,,https://arxiv.org/pdf/2002.05202v1#page=2
+C0063,glu,2002.05202v1,2,1,42,ReGLU,524288,1.645,,,https://arxiv.org/pdf/2002.05202v1#page=2
+C0064,acon,2009.04759v2,6,2,4,MobileNetV1 0.25,ReLU,47.6,,FLOPs=41M params=0.5M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0065,acon,2009.04759v2,6,2,4,MobileNetV1 0.25,meta-ACON,40.9,,FLOPs=41M params=0.6M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0066,acon,2009.04759v2,6,2,6,MobileNetV2 0.17,ReLU,52.6,,FLOPs=42M params=1.4M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0067,acon,2009.04759v2,6,2,6,MobileNetV2 0.17,meta-ACON,46.2,,FLOPs=42M params=1.9M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0068,acon,2009.04759v2,6,2,8,ShuffleNetV2 0.5x,ReLU,39.4,,FLOPs=41M params=1.4M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0069,acon,2009.04759v2,6,2,8,ShuffleNetV2 0.5x,meta-ACON,34.8,,FLOPs=41M params=1.7M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0070,acon,2009.04759v2,6,2,10,MobileNetV1 0.75,ReLU,30.2,,FLOPs=325M params=2.6M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0071,acon,2009.04759v2,6,2,10,MobileNetV1 0.75,meta-ACON,26.4,,FLOPs=326M params=3.1M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0072,acon,2009.04759v2,6,2,12,MobileNetV2 1.0,ReLU,27.9,,FLOPs=299M params=3.5M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0073,acon,2009.04759v2,6,2,12,MobileNetV2 1.0,meta-ACON,25.0,,FLOPs=299M params=6.0M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0074,acon,2009.04759v2,6,2,14,ShuffleNetV2 1.5x,ReLU,27.4,,FLOPs=299M params=3.5M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0075,acon,2009.04759v2,6,2,14,ShuffleNetV2 1.5x,meta-ACON,24.7,,FLOPs=299M params=3.9M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0076,acon,2009.04759v2,6,2,16,ResNet-18,ReLU,30.3,,FLOPs=1.8G params=11.7M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0077,acon,2009.04759v2,6,2,16,ResNet-18,meta-ACON,28.4,,FLOPs=1.8G params=11.9M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0078,acon,2009.04759v2,6,2,18,ResNet-50,ReLU,24.0,,FLOPs=3.9G params=25.5M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0079,acon,2009.04759v2,6,2,18,ResNet-50,meta-ACON,22.0,,FLOPs=3.9G params=25.7M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0080,acon,2009.04759v2,6,2,20,ResNet-101,ReLU,22.8,,FLOPs=7.6G params=44.4M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0081,acon,2009.04759v2,6,2,20,ResNet-101,meta-ACON,21.0,,FLOPs=7.6G params=44.8M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0082,acon,2009.04759v2,6,2,22,ResNet-152,ReLU,22.3,,FLOPs=11.3G params=60.0M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0083,acon,2009.04759v2,6,2,22,ResNet-152,meta-ACON,20.5,,FLOPs=11.3G params=60.5M,https://arxiv.org/pdf/2009.04759v2#page=6
+C0084,acon_old,2009.04759v1,6,3,13,MobileNetV1 0.25,ReLU,47.6,,FLOPs=41M params=0.5M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0085,acon_old,2009.04759v1,6,3,13,MobileNetV1 0.25,meta-ACON,40.9,,FLOPs=41M params=0.6M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0086,acon_old,2009.04759v1,6,3,15,MobileNetV2 0.17,ReLU,52.6,,FLOPs=42M params=1.4M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0087,acon_old,2009.04759v1,6,3,15,MobileNetV2 0.17,meta-ACON,46.2,,FLOPs=42M params=1.9M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0088,acon_old,2009.04759v1,6,3,17,ShuffleNetV2 0.5x,ReLU,39.4,,FLOPs=41M params=1.4M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0089,acon_old,2009.04759v1,6,3,17,ShuffleNetV2 0.5x,meta-ACON,34.8,,FLOPs=41M params=1.7M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0090,acon_old,2009.04759v1,6,3,19,MobileNetV1 0.75,ReLU,30.2,,FLOPs=325M params=2.6M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0091,acon_old,2009.04759v1,6,3,19,MobileNetV1 0.75,meta-ACON,26.4,,FLOPs=326M params=3.1M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0092,acon_old,2009.04759v1,6,3,21,MobileNetV2 1.0,ReLU,27.9,,FLOPs=299M params=3.5M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0093,acon_old,2009.04759v1,6,3,21,MobileNetV2 1.0,meta-ACON,25.0,,FLOPs=299M params=3.9M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0094,acon_old,2009.04759v1,6,3,23,ShuffleNetV2 1.5x,ReLU,27.4,,FLOPs=301M params=3.4M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0095,acon_old,2009.04759v1,6,3,23,ShuffleNetV2 1.5x,meta-ACON,24.7,,FLOPs=304M params=6.0M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0096,acon_old,2009.04759v1,6,3,25,ResNet-18,ReLU,30.3,,FLOPs=1.8G params=11.7M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0097,acon_old,2009.04759v1,6,3,25,ResNet-18,meta-ACON,28.4,,FLOPs=1.8G params=11.9M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0098,acon_old,2009.04759v1,6,3,27,ResNet-50,ReLU,24.0,,FLOPs=3.9G params=25.5M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0099,acon_old,2009.04759v1,6,3,27,ResNet-50,meta-ACON,22.0,,FLOPs=3.9G params=25.7M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0100,acon_old,2009.04759v1,6,3,29,ResNet-101,ReLU,22.8,,FLOPs=7.3G params=44.1M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0101,acon_old,2009.04759v1,6,3,29,ResNet-101,meta-ACON,21.1,,FLOPs=7.3G params=44.1M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0102,acon_old,2009.04759v1,6,3,31,ResNet-152,ReLU,22.3,,FLOPs=11.3G params=60.0M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0103,acon_old,2009.04759v1,6,3,31,ResNet-152,meta-ACON,20.5,,FLOPs=11.3G params=60.1M,https://arxiv.org/pdf/2009.04759v1#page=6
+C0104,sat,2305.07537v2,5,1,25,ReLU,MobileNet,67.52,0.18,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0105,sat,2305.07537v2,5,1,25,ReLU,MobileNet V2,68.61,0.32,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0106,sat,2305.07537v2,5,1,25,ReLU,ShuffleNet V2,70.52,0.28,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0107,sat,2305.07537v2,5,1,25,ReLU,SqueezeNet,70.37,0.39,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0108,sat,2305.07537v2,5,1,25,ReLU,VGG-11,68.36,0.38,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0109,sat,2305.07537v2,5,1,25,ReLU,VGG-13,72.57,0.35,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0110,sat,2305.07537v2,5,1,28,Swish,MobileNet,-,,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0111,sat,2305.07537v2,5,1,28,Swish,MobileNet V2,-,,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0112,sat,2305.07537v2,5,1,28,Swish,ShuffleNet V2,72.24,0.08,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0113,sat,2305.07537v2,5,1,28,Swish,SqueezeNet,69.69,0.27,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0114,sat,2305.07537v2,5,1,28,Swish,VGG-11,68.03,0.08,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0115,sat,2305.07537v2,5,1,28,Swish,VGG-13,71.99,0.20,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0116,sat,2305.07537v2,5,1,29,SiLU,MobileNet,70.52,0.30,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0117,sat,2305.07537v2,5,1,29,SiLU,MobileNet V2,69.97,0.11,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0118,sat,2305.07537v2,5,1,29,SiLU,ShuffleNet V2,71.79,0.26,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0119,sat,2305.07537v2,5,1,29,SiLU,SqueezeNet,70.62,0.17,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0120,sat,2305.07537v2,5,1,29,SiLU,VGG-11,67.10,0.17,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0121,sat,2305.07537v2,5,1,29,SiLU,VGG-13,71.17,0.38,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0122,sat,2305.07537v2,5,1,30,Mish,MobileNet,71.17,0.15,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0123,sat,2305.07537v2,5,1,30,Mish,MobileNet V2,70.20,0.22,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0124,sat,2305.07537v2,5,1,30,Mish,ShuffleNet V2,71.65,0.27,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0125,sat,2305.07537v2,5,1,30,Mish,SqueezeNet,70.55,0.21,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0126,sat,2305.07537v2,5,1,30,Mish,VGG-11,67.26,0.12,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0127,sat,2305.07537v2,5,1,30,Mish,VGG-13,71.59,0.24,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0128,sat,2305.07537v2,5,1,31,GELU,MobileNet,71.02,0.18,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0129,sat,2305.07537v2,5,1,31,GELU,MobileNet V2,71.24,0.20,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0130,sat,2305.07537v2,5,1,31,GELU,ShuffleNet V2,72.51,0.34,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0131,sat,2305.07537v2,5,1,31,GELU,SqueezeNet,70.56,0.33,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0132,sat,2305.07537v2,5,1,31,GELU,VGG-11,68.51,0.12,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0133,sat,2305.07537v2,5,1,31,GELU,VGG-13,72.41,0.25,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0134,sat,2305.07537v2,5,1,32,SGELU,MobileNet,71.80,0.36,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0135,sat,2305.07537v2,5,1,32,SGELU,MobileNet V2,71.81,0.19,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0136,sat,2305.07537v2,5,1,32,SGELU,ShuffleNet V2,73.05,0.09,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0137,sat,2305.07537v2,5,1,32,SGELU,SqueezeNet,70.38,0.47,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0138,sat,2305.07537v2,5,1,32,SGELU,VGG-11,69.47,0.26,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0139,sat,2305.07537v2,5,1,32,SGELU,VGG-13,73.28,0.36,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0140,sat,2305.07537v2,5,1,33,SSiLU,MobileNet,71.73,0.17,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0141,sat,2305.07537v2,5,1,33,SSiLU,MobileNet V2,71.33,0.30,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0142,sat,2305.07537v2,5,1,33,SSiLU,ShuffleNet V2,72.82,0.10,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0143,sat,2305.07537v2,5,1,33,SSiLU,SqueezeNet,71.13,0.27,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0144,sat,2305.07537v2,5,1,33,SSiLU,VGG-11,68.86,0.13,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0145,sat,2305.07537v2,5,1,33,SSiLU,VGG-13,72.32,0.12,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0146,sat,2305.07537v2,5,1,34,SMish,MobileNet,71.62,0.17,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0147,sat,2305.07537v2,5,1,34,SMish,MobileNet V2,70.83,0.28,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0148,sat,2305.07537v2,5,1,34,SMish,ShuffleNet V2,72.37,0.28,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0149,sat,2305.07537v2,5,1,34,SMish,SqueezeNet,70.86,0.54,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0150,sat,2305.07537v2,5,1,34,SMish,VGG-11,68.76,0.09,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0151,sat,2305.07537v2,5,1,34,SMish,VGG-13,71.98,0.21,,https://arxiv.org/pdf/2305.07537v2#page=5
+C0152,gate,2405.20768v1,6,2,9,GELU 12,perplexity,17.58,0.10,params_M=124,https://arxiv.org/pdf/2405.20768v1#page=6
+C0153,gate,2405.20768v1,6,2,12,xGELU 12,perplexity,17.47,0.10,params_M=124,https://arxiv.org/pdf/2405.20768v1#page=6
+C0154,gate,2405.20768v1,6,2,14,GELU 24,perplexity,16.05,0.09,params_M=209,https://arxiv.org/pdf/2405.20768v1#page=6
+C0155,gate,2405.20768v1,6,2,16,xGELU 24,perplexity,15.79,0.08,params_M=209,https://arxiv.org/pdf/2405.20768v1#page=6
+C0156,gate,2405.20768v1,6,2,18,GELU 48,perplexity,14.31,0.08,params_M=379,https://arxiv.org/pdf/2405.20768v1#page=6
+C0157,gate,2405.20768v1,6,2,20,xGELU 48,perplexity,14.05,0.08,params_M=379,https://arxiv.org/pdf/2405.20768v1#page=6
+C0158,linear,2305.10721v2,5,1,5,RLinear,ETTh1 MSE,0.420,,,https://arxiv.org/pdf/2305.10721v2#page=5
+C0159,linear,2305.10721v2,5,1,5,RLinear,ETTm1 MSE,0.370,,,https://arxiv.org/pdf/2305.10721v2#page=5
+C0160,linear,2305.10721v2,5,1,5,RLinear,ETTh2 MSE,0.325,,,https://arxiv.org/pdf/2305.10721v2#page=5
+C0161,linear,2305.10721v2,5,1,5,RLinear,ETTm2 MSE,0.273,,,https://arxiv.org/pdf/2305.10721v2#page=5
+C0162,linear,2305.10721v2,5,1,6,PatchTST,ETTh1 MSE,0.431,,,https://arxiv.org/pdf/2305.10721v2#page=5
+C0163,linear,2305.10721v2,5,1,6,PatchTST,ETTm1 MSE,0.366,,,https://arxiv.org/pdf/2305.10721v2#page=5
+C0164,linear,2305.10721v2,5,1,6,PatchTST,ETTh2 MSE,0.331,,,https://arxiv.org/pdf/2305.10721v2#page=5
+C0165,linear,2305.10721v2,5,1,6,PatchTST,ETTm2 MSE,0.276,,,https://arxiv.org/pdf/2305.10721v2#page=5
+C0166,linear,2305.10721v2,5,1,7,†PatchTST,ETTh1 MSE,0.429,,,https://arxiv.org/pdf/2305.10721v2#page=5
+C0167,linear,2305.10721v2,5,1,7,†PatchTST,ETTm1 MSE,0.371,,,https://arxiv.org/pdf/2305.10721v2#page=5
+C0168,linear,2305.10721v2,5,1,7,†PatchTST,ETTh2 MSE,0.328,,,https://arxiv.org/pdf/2305.10721v2#page=5
+C0169,linear,2305.10721v2,5,1,7,†PatchTST,ETTm2 MSE,0.280,,,https://arxiv.org/pdf/2305.10721v2#page=5
+C0170,norm,2603.11869v1,4,1,38,Electricity 168-24,w/o affine Standard BP,0.93,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0171,norm,2603.11869v1,4,1,38,Electricity 168-24,w/o affine Normalized BP,0.59,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0172,norm,2603.11869v1,4,1,39,Electricity 504-24,w/o affine Standard BP,0.92,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0173,norm,2603.11869v1,4,1,39,Electricity 504-24,w/o affine Normalized BP,0.52,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0174,norm,2603.11869v1,4,1,41,Electricity 504-168,w/o affine Standard BP,1.02,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0175,norm,2603.11869v1,4,1,41,Electricity 504-168,w/o affine Normalized BP,0.67,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0176,norm,2603.11869v1,4,1,42,Electricity 504-504,w/o affine Standard BP,1.23,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0177,norm,2603.11869v1,4,1,42,Electricity 504-504,w/o affine Normalized BP,0.87,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0178,norm,2603.11869v1,4,1,43,Solar 168-24,w/o affine Standard BP,1.31,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0179,norm,2603.11869v1,4,1,43,Solar 168-24,w/o affine Normalized BP,1.30,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0180,norm,2603.11869v1,4,1,44,Solar 504-24,w/o affine Standard BP,1.28,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0181,norm,2603.11869v1,4,1,44,Solar 504-24,w/o affine Normalized BP,1.23,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0182,norm,2603.11869v1,4,1,46,Solar 504-168,w/o affine Standard BP,1.97,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0183,norm,2603.11869v1,4,1,46,Solar 504-168,w/o affine Normalized BP,1.94,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0184,norm,2603.11869v1,4,1,47,Solar 504-504,w/o affine Standard BP,2.13,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0185,norm,2603.11869v1,4,1,47,Solar 504-504,w/o affine Normalized BP,2.06,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0186,norm,2603.11869v1,4,1,48,Traffic 168-24,w/o affine Standard BP,7.30,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0187,norm,2603.11869v1,4,1,48,Traffic 168-24,w/o affine Normalized BP,7.27,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0188,norm,2603.11869v1,4,1,49,Traffic 504-24,w/o affine Standard BP,6.77,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0189,norm,2603.11869v1,4,1,49,Traffic 504-24,w/o affine Normalized BP,6.72,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0190,norm,2603.11869v1,4,1,51,Traffic 504-168,w/o affine Standard BP,8.13,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0191,norm,2603.11869v1,4,1,51,Traffic 504-168,w/o affine Normalized BP,8.09,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0192,norm,2603.11869v1,4,1,52,Traffic 504-504,w/o affine Standard BP,8.29,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0193,norm,2603.11869v1,4,1,52,Traffic 504-504,w/o affine Normalized BP,8.26,,,https://arxiv.org/pdf/2603.11869v1#page=4
+C0194,norm,2603.11869v1,16,5,5,Electricity 168-24,w/o affine Standard BP,8.52,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0195,norm,2603.11869v1,16,5,5,Electricity 168-24,w/o affine Normalized BP,4.91,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0196,norm,2603.11869v1,16,5,6,Electricity 504-24,w/o affine Standard BP,8.36,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0197,norm,2603.11869v1,16,5,6,Electricity 504-24,w/o affine Normalized BP,4.09,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0198,norm,2603.11869v1,16,5,8,Electricity 504-168,w/o affine Standard BP,11.00,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0199,norm,2603.11869v1,16,5,8,Electricity 504-168,w/o affine Normalized BP,7.09,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0200,norm,2603.11869v1,16,5,9,Electricity 504-504,w/o affine Standard BP,16.70,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0201,norm,2603.11869v1,16,5,9,Electricity 504-504,w/o affine Normalized BP,12.54,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0202,norm,2603.11869v1,16,5,10,Solar 168-24,w/o affine Standard BP,1.47,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0203,norm,2603.11869v1,16,5,10,Solar 168-24,w/o affine Normalized BP,1.46,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0204,norm,2603.11869v1,16,5,11,Solar 504-24,w/o affine Standard BP,1.44,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0205,norm,2603.11869v1,16,5,11,Solar 504-24,w/o affine Normalized BP,1.38,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0206,norm,2603.11869v1,16,5,13,Solar 504-168,w/o affine Standard BP,2.22,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0207,norm,2603.11869v1,16,5,13,Solar 504-168,w/o affine Normalized BP,2.18,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0208,norm,2603.11869v1,16,5,14,Solar 504-504,w/o affine Standard BP,2.40,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0209,norm,2603.11869v1,16,5,14,Solar 504-504,w/o affine Normalized BP,2.33,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0210,norm,2603.11869v1,16,5,15,Traffic 168-24,w/o affine Standard BP,8.10,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0211,norm,2603.11869v1,16,5,15,Traffic 168-24,w/o affine Normalized BP,8.07,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0212,norm,2603.11869v1,16,5,16,Traffic 504-24,w/o affine Standard BP,7.52,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0213,norm,2603.11869v1,16,5,16,Traffic 504-24,w/o affine Normalized BP,7.47,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0214,norm,2603.11869v1,16,5,18,Traffic 504-168,w/o affine Standard BP,8.39,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0215,norm,2603.11869v1,16,5,18,Traffic 504-168,w/o affine Normalized BP,8.36,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0216,norm,2603.11869v1,16,5,19,Traffic 504-504,w/o affine Standard BP,8.49,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0217,norm,2603.11869v1,16,5,19,Traffic 504-504,w/o affine Normalized BP,8.47,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0218,norm,2603.11869v1,16,6,27,Electricity 168-24,w/o affine Standard BP,0.93,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0219,norm,2603.11869v1,16,6,27,Electricity 168-24,w/o affine Normalized BP,0.59,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0220,norm,2603.11869v1,16,6,28,Electricity 504-24,w/o affine Standard BP,0.92,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0221,norm,2603.11869v1,16,6,28,Electricity 504-24,w/o affine Normalized BP,0.52,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0222,norm,2603.11869v1,16,6,30,Electricity 504-168,w/o affine Standard BP,1.02,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0223,norm,2603.11869v1,16,6,30,Electricity 504-168,w/o affine Normalized BP,0.67,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0224,norm,2603.11869v1,16,6,31,Electricity 504-504,w/o affine Standard BP,1.23,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0225,norm,2603.11869v1,16,6,31,Electricity 504-504,w/o affine Normalized BP,0.87,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0226,norm,2603.11869v1,16,6,32,Solar 168-24,w/o affine Standard BP,1.31,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0227,norm,2603.11869v1,16,6,32,Solar 168-24,w/o affine Normalized BP,1.30,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0228,norm,2603.11869v1,16,6,33,Solar 504-24,w/o affine Standard BP,1.28,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0229,norm,2603.11869v1,16,6,33,Solar 504-24,w/o affine Normalized BP,1.23,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0230,norm,2603.11869v1,16,6,35,Solar 504-168,w/o affine Standard BP,1.97,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0231,norm,2603.11869v1,16,6,35,Solar 504-168,w/o affine Normalized BP,1.94,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0232,norm,2603.11869v1,16,6,36,Solar 504-504,w/o affine Standard BP,2.13,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0233,norm,2603.11869v1,16,6,36,Solar 504-504,w/o affine Normalized BP,2.06,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0234,norm,2603.11869v1,16,6,37,Traffic 168-24,w/o affine Standard BP,7.30,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0235,norm,2603.11869v1,16,6,37,Traffic 168-24,w/o affine Normalized BP,7.27,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0236,norm,2603.11869v1,16,6,38,Traffic 504-24,w/o affine Standard BP,6.77,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0237,norm,2603.11869v1,16,6,38,Traffic 504-24,w/o affine Normalized BP,6.72,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0238,norm,2603.11869v1,16,6,40,Traffic 504-168,w/o affine Standard BP,8.13,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0239,norm,2603.11869v1,16,6,40,Traffic 504-168,w/o affine Normalized BP,8.09,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0240,norm,2603.11869v1,16,6,41,Traffic 504-504,w/o affine Standard BP,8.29,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0241,norm,2603.11869v1,16,6,41,Traffic 504-504,w/o affine Normalized BP,8.26,,,https://arxiv.org/pdf/2603.11869v1#page=16
+C0242,norm,2603.11869v1,17,9,23,Electricity 168-24,w/o affine Standard BP,45.01,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0243,norm,2603.11869v1,17,9,23,Electricity 168-24,w/o affine Normalized BP,22.04,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0244,norm,2603.11869v1,17,9,24,Electricity 504-24,w/o affine Standard BP,17.00,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0245,norm,2603.11869v1,17,9,24,Electricity 504-24,w/o affine Normalized BP,11.18,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0246,norm,2603.11869v1,17,9,26,Electricity 504-168,w/o affine Standard BP,16.04,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0247,norm,2603.11869v1,17,9,26,Electricity 504-168,w/o affine Normalized BP,8.89,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0248,norm,2603.11869v1,17,9,27,Electricity 504-504,w/o affine Standard BP,21.09,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0249,norm,2603.11869v1,17,9,27,Electricity 504-504,w/o affine Normalized BP,14.54,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0250,norm,2603.11869v1,17,9,28,Solar 168-24,w/o affine Standard BP,3.83,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0251,norm,2603.11869v1,17,9,28,Solar 168-24,w/o affine Normalized BP,3.74,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0252,norm,2603.11869v1,17,9,29,Solar 504-24,w/o affine Standard BP,3.00,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0253,norm,2603.11869v1,17,9,29,Solar 504-24,w/o affine Normalized BP,2.94,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0254,norm,2603.11869v1,17,9,31,Solar 504-168,w/o affine Standard BP,2.93,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0255,norm,2603.11869v1,17,9,31,Solar 504-168,w/o affine Normalized BP,2.93,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0256,norm,2603.11869v1,17,9,32,Solar 504-504,w/o affine Standard BP,3.09,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0257,norm,2603.11869v1,17,9,32,Solar 504-504,w/o affine Normalized BP,3.12,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0258,norm,2603.11869v1,17,9,33,Traffic 168-24,w/o affine Standard BP,13.28,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0259,norm,2603.11869v1,17,9,33,Traffic 168-24,w/o affine Normalized BP,13.36,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0260,norm,2603.11869v1,17,9,34,Traffic 504-24,w/o affine Standard BP,10.51,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0261,norm,2603.11869v1,17,9,34,Traffic 504-24,w/o affine Normalized BP,10.43,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0262,norm,2603.11869v1,17,9,36,Traffic 504-168,w/o affine Standard BP,9.43,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0263,norm,2603.11869v1,17,9,36,Traffic 504-168,w/o affine Normalized BP,9.29,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0264,norm,2603.11869v1,17,9,37,Traffic 504-504,w/o affine Standard BP,9.50,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0265,norm,2603.11869v1,17,9,37,Traffic 504-504,w/o affine Normalized BP,9.38,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0266,norm,2603.11869v1,17,10,45,Electricity 168-24,w/o affine Standard BP,2.74,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0267,norm,2603.11869v1,17,10,45,Electricity 168-24,w/o affine Normalized BP,1.49,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0268,norm,2603.11869v1,17,10,46,Electricity 504-24,w/o affine Standard BP,1.43,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0269,norm,2603.11869v1,17,10,46,Electricity 504-24,w/o affine Normalized BP,0.96,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0270,norm,2603.11869v1,17,10,48,Electricity 504-168,w/o affine Standard BP,1.29,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0271,norm,2603.11869v1,17,10,48,Electricity 504-168,w/o affine Normalized BP,0.83,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0272,norm,2603.11869v1,17,10,49,Electricity 504-504,w/o affine Standard BP,1.43,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0273,norm,2603.11869v1,17,10,49,Electricity 504-504,w/o affine Normalized BP,1.02,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0274,norm,2603.11869v1,17,10,50,Solar 168-24,w/o affine Standard BP,3.44,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0275,norm,2603.11869v1,17,10,50,Solar 168-24,w/o affine Normalized BP,3.36,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0276,norm,2603.11869v1,17,10,51,Solar 504-24,w/o affine Standard BP,2.69,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0277,norm,2603.11869v1,17,10,51,Solar 504-24,w/o affine Normalized BP,2.63,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0278,norm,2603.11869v1,17,10,53,Solar 504-168,w/o affine Standard BP,2.61,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0279,norm,2603.11869v1,17,10,53,Solar 504-168,w/o affine Normalized BP,2.61,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0280,norm,2603.11869v1,17,10,54,Solar 504-504,w/o affine Standard BP,2.73,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0281,norm,2603.11869v1,17,10,54,Solar 504-504,w/o affine Normalized BP,2.75,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0282,norm,2603.11869v1,17,10,55,Traffic 168-24,w/o affine Standard BP,12.01,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0283,norm,2603.11869v1,17,10,55,Traffic 168-24,w/o affine Normalized BP,12.08,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0284,norm,2603.11869v1,17,10,56,Traffic 504-24,w/o affine Standard BP,9.45,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0285,norm,2603.11869v1,17,10,56,Traffic 504-24,w/o affine Normalized BP,9.38,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0286,norm,2603.11869v1,17,10,58,Traffic 504-168,w/o affine Standard BP,9.08,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0287,norm,2603.11869v1,17,10,58,Traffic 504-168,w/o affine Normalized BP,8.94,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0288,norm,2603.11869v1,17,10,59,Traffic 504-504,w/o affine Standard BP,9.22,,,https://arxiv.org/pdf/2603.11869v1#page=17
+C0289,norm,2603.11869v1,17,10,59,Traffic 504-504,w/o affine Normalized BP,9.09,,,https://arxiv.org/pdf/2603.11869v1#page=17

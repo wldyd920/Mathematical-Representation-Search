@@ -1,0 +1,126 @@
+field,paper,first,second,setting1,setting2,first_benefit,second_benefit,repeats1,repeats2,result
+budget,glu,ea70a6072367,365432129601,65536 steps,524288 steps,0.014,-0.002,4,,flip
+budget,glu,4618e4486276,1d8ef4d849e8,65536 steps,524288 steps,0.003,-0.006,4,,flip
+budget,glu,e3a94f29c93c,4fc32f021259,65536 steps,524288 steps,0.011,0.012,4,,same
+budget,glu,ae374fe3e8d4,1842bbec88a8,65536 steps,524288 steps,0.009,0.009,4,,same
+model,mish,680e9733348b,a4549ff500f9,ResNet-20,WRN-10-2,0.31,2.27,,,same
+model,mish,680e9733348b,a71ce72b84f2,ResNet-20,SimpleNet,0.31,0.54,,,same
+model,mish,680e9733348b,032b3294ae88,ResNet-20,Xception Net,0.31,0.35,,,same
+model,mish,680e9733348b,31abe39148c1,ResNet-20,Capsule Net,0.31,0.96,,,same
+model,mish,680e9733348b,bdc71db0f848,ResNet-20,Inception ResNet v2,0.31,2.99,,,same
+model,mish,680e9733348b,a7ed17da533e,ResNet-20,DenseNet-121,0.31,0.18,,,same
+model,mish,680e9733348b,d897fe7d626e,ResNet-20,MobileNet-v2,0.31,0.20,,,same
+model,mish,680e9733348b,da19dd526a1d,ResNet-20,ShuffleNet-v1,0.31,0.27,,,same
+model,mish,680e9733348b,a89bf755235a,ResNet-20,Inception v3,0.31,0.35,,,same
+model,mish,680e9733348b,f7611e628f5d,ResNet-20,Efficient Net B0,0.31,1.42,,,same
+model,mish,a4549ff500f9,a71ce72b84f2,WRN-10-2,SimpleNet,2.27,0.54,,,same
+model,mish,a4549ff500f9,032b3294ae88,WRN-10-2,Xception Net,2.27,0.35,,,same
+model,mish,a4549ff500f9,31abe39148c1,WRN-10-2,Capsule Net,2.27,0.96,,,same
+model,mish,a4549ff500f9,bdc71db0f848,WRN-10-2,Inception ResNet v2,2.27,2.99,,,same
+model,mish,a4549ff500f9,a7ed17da533e,WRN-10-2,DenseNet-121,2.27,0.18,,,same
+model,mish,a4549ff500f9,d897fe7d626e,WRN-10-2,MobileNet-v2,2.27,0.20,,,same
+model,mish,a4549ff500f9,da19dd526a1d,WRN-10-2,ShuffleNet-v1,2.27,0.27,,,same
+model,mish,a4549ff500f9,a89bf755235a,WRN-10-2,Inception v3,2.27,0.35,,,same
+model,mish,a4549ff500f9,f7611e628f5d,WRN-10-2,Efficient Net B0,2.27,1.42,,,same
+model,mish,a71ce72b84f2,032b3294ae88,SimpleNet,Xception Net,0.54,0.35,,,same
+model,mish,a71ce72b84f2,31abe39148c1,SimpleNet,Capsule Net,0.54,0.96,,,same
+model,mish,a71ce72b84f2,bdc71db0f848,SimpleNet,Inception ResNet v2,0.54,2.99,,,same
+model,mish,a71ce72b84f2,a7ed17da533e,SimpleNet,DenseNet-121,0.54,0.18,,,same
+model,mish,a71ce72b84f2,d897fe7d626e,SimpleNet,MobileNet-v2,0.54,0.20,,,same
+model,mish,a71ce72b84f2,da19dd526a1d,SimpleNet,ShuffleNet-v1,0.54,0.27,,,same
+model,mish,a71ce72b84f2,a89bf755235a,SimpleNet,Inception v3,0.54,0.35,,,same
+model,mish,a71ce72b84f2,f7611e628f5d,SimpleNet,Efficient Net B0,0.54,1.42,,,same
+model,mish,032b3294ae88,31abe39148c1,Xception Net,Capsule Net,0.35,0.96,,,same
+model,mish,032b3294ae88,bdc71db0f848,Xception Net,Inception ResNet v2,0.35,2.99,,,same
+model,mish,032b3294ae88,a7ed17da533e,Xception Net,DenseNet-121,0.35,0.18,,,same
+model,mish,032b3294ae88,d897fe7d626e,Xception Net,MobileNet-v2,0.35,0.20,,,same
+model,mish,032b3294ae88,da19dd526a1d,Xception Net,ShuffleNet-v1,0.35,0.27,,,same
+model,mish,032b3294ae88,a89bf755235a,Xception Net,Inception v3,0.35,0.35,,,same
+model,mish,032b3294ae88,f7611e628f5d,Xception Net,Efficient Net B0,0.35,1.42,,,same
+model,mish,31abe39148c1,bdc71db0f848,Capsule Net,Inception ResNet v2,0.96,2.99,,,same
+model,mish,31abe39148c1,a7ed17da533e,Capsule Net,DenseNet-121,0.96,0.18,,,same
+model,mish,31abe39148c1,d897fe7d626e,Capsule Net,MobileNet-v2,0.96,0.20,,,same
+model,mish,31abe39148c1,da19dd526a1d,Capsule Net,ShuffleNet-v1,0.96,0.27,,,same
+model,mish,31abe39148c1,a89bf755235a,Capsule Net,Inception v3,0.96,0.35,,,same
+model,mish,31abe39148c1,f7611e628f5d,Capsule Net,Efficient Net B0,0.96,1.42,,,same
+model,mish,bdc71db0f848,a7ed17da533e,Inception ResNet v2,DenseNet-121,2.99,0.18,,,same
+model,mish,bdc71db0f848,d897fe7d626e,Inception ResNet v2,MobileNet-v2,2.99,0.20,,,same
+model,mish,bdc71db0f848,da19dd526a1d,Inception ResNet v2,ShuffleNet-v1,2.99,0.27,,,same
+model,mish,bdc71db0f848,a89bf755235a,Inception ResNet v2,Inception v3,2.99,0.35,,,same
+model,mish,bdc71db0f848,f7611e628f5d,Inception ResNet v2,Efficient Net B0,2.99,1.42,,,same
+model,mish,a7ed17da533e,d897fe7d626e,DenseNet-121,MobileNet-v2,0.18,0.20,,,same
+model,mish,a7ed17da533e,da19dd526a1d,DenseNet-121,ShuffleNet-v1,0.18,0.27,,,same
+model,mish,a7ed17da533e,a89bf755235a,DenseNet-121,Inception v3,0.18,0.35,,,same
+model,mish,a7ed17da533e,f7611e628f5d,DenseNet-121,Efficient Net B0,0.18,1.42,,,same
+model,mish,d897fe7d626e,da19dd526a1d,MobileNet-v2,ShuffleNet-v1,0.20,0.27,,,same
+model,mish,d897fe7d626e,a89bf755235a,MobileNet-v2,Inception v3,0.20,0.35,,,same
+model,mish,d897fe7d626e,f7611e628f5d,MobileNet-v2,Efficient Net B0,0.20,1.42,,,same
+model,mish,da19dd526a1d,a89bf755235a,ShuffleNet-v1,Inception v3,0.27,0.35,,,same
+model,mish,da19dd526a1d,f7611e628f5d,ShuffleNet-v1,Efficient Net B0,0.27,1.42,,,same
+model,mish,a89bf755235a,f7611e628f5d,Inception v3,Efficient Net B0,0.35,1.42,,,same
+model,sat,b2c40344d2a3,b779bc2299e6,MobileNet,MobileNet V2,0.78,0.57,,,same
+model,sat,b2c40344d2a3,dba0e21b417a,MobileNet,VGG-11,0.78,0.96,,,same
+model,sat,b2c40344d2a3,1d210681cb6f,MobileNet,VGG-13,0.78,0.87,,,same
+model,sat,b779bc2299e6,dba0e21b417a,MobileNet V2,VGG-11,0.57,0.96,,,same
+model,sat,b779bc2299e6,1d210681cb6f,MobileNet V2,VGG-13,0.57,0.87,,,same
+model,sat,dba0e21b417a,1d210681cb6f,VGG-11,VGG-13,0.96,0.87,,,same
+model,sat,e0447694a181,e54a9705bdd7,MobileNet,MobileNet V2,1.21,1.36,,,same
+model,sat,e0447694a181,db0e78f42823,MobileNet,VGG-11,1.21,1.76,,,same
+model,sat,e0447694a181,0ce117003a6d,MobileNet,VGG-13,1.21,1.15,,,same
+model,sat,e54a9705bdd7,db0e78f42823,MobileNet V2,VGG-11,1.36,1.76,,,same
+model,sat,e54a9705bdd7,0ce117003a6d,MobileNet V2,VGG-13,1.36,1.15,,,same
+model,sat,db0e78f42823,0ce117003a6d,VGG-11,VGG-13,1.76,1.15,,,same
+model,sat,65101921de6f,5a16c83e3380,MobileNet,MobileNet V2,0.45,0.63,,,same
+model,sat,65101921de6f,3f41a125d578,MobileNet,VGG-11,0.45,1.50,,,same
+model,sat,65101921de6f,9be9789a9f5c,MobileNet,VGG-13,0.45,0.39,,,same
+model,sat,5a16c83e3380,3f41a125d578,MobileNet V2,VGG-11,0.63,1.50,,,same
+model,sat,5a16c83e3380,9be9789a9f5c,MobileNet V2,VGG-13,0.63,0.39,,,same
+model,sat,3f41a125d578,9be9789a9f5c,VGG-11,VGG-13,1.50,0.39,,,same
+model,norm,06d61154fd53,aa6a90d46305,PatchTST,DLinear,3.61,22.97,5,5,same
+model,norm,82acad9a6f6d,b3085b14660f,PatchTST,DLinear,4.27,5.82,5,5,same
+model,norm,e5ac486aff1a,8069d939fa99,PatchTST,DLinear,3.91,7.15,5,5,same
+model,norm,de0a35b39d56,620cd2c6622c,PatchTST,DLinear,4.16,6.55,5,5,same
+model,norm,f99b61d3a7cf,edcd2e295a08,PatchTST,DLinear,0.01,0.09,5,5,same
+model,norm,1e310a090965,559ba7194ca5,PatchTST,DLinear,0.06,0.06,5,5,same
+model,norm,1c0bb01652a6,900f223e4a33,PatchTST,DLinear,0.04,0.00,5,5,reported_tie
+model,norm,e8f4c117ff0a,fb91b5d935f9,PatchTST,DLinear,0.07,-0.03,5,5,flip
+model,norm,895a2892753d,0f6dcfdccd6e,PatchTST,DLinear,0.03,-0.08,5,5,flip
+model,norm,22a2dbf2c461,b14347859bb2,PatchTST,DLinear,0.05,0.08,5,5,same
+model,norm,d8ba2beb85b8,f0f59036e389,PatchTST,DLinear,0.03,0.14,1,1,same
+model,norm,84957162ca41,501ae5126444,PatchTST,DLinear,0.02,0.12,1,1,same
+model,norm,98f227b06141,2058ec149a4f,PatchTST,DLinear,0.34,1.25,5,5,same
+model,norm,510649e11166,b7582153b8a2,PatchTST,DLinear,0.40,0.47,5,5,same
+model,norm,c5e8a65154d0,003349aeb143,PatchTST,DLinear,0.35,0.46,5,5,same
+model,norm,23899803a1b6,c9767a4af481,PatchTST,DLinear,0.36,0.41,5,5,same
+model,norm,f373790724e0,046ba4b5c6bd,PatchTST,DLinear,0.01,0.08,5,5,same
+model,norm,5b76aa926df7,b3d273cb7bd5,PatchTST,DLinear,0.05,0.06,5,5,same
+model,norm,ef2caf529551,5c2ac3d690df,PatchTST,DLinear,0.03,0.00,5,5,reported_tie
+model,norm,ffb5557bb860,fd22d757a4ed,PatchTST,DLinear,0.07,-0.02,5,5,flip
+model,norm,6051675616ef,dcd15253cea2,PatchTST,DLinear,0.03,-0.07,5,5,flip
+model,norm,d47950e65878,140436e3d1ed,PatchTST,DLinear,0.05,0.07,5,5,same
+model,norm,dd40a591976b,c0f81383b702,PatchTST,DLinear,0.04,0.14,1,1,same
+model,norm,b6e37f3f9ec9,b888e98ae707,PatchTST,DLinear,0.03,0.13,1,1,same
+split,norm,06d61154fd53,98f227b06141,test1,test2,3.61,0.34,5,5,same
+split,norm,82acad9a6f6d,510649e11166,test1,test2,4.27,0.40,5,5,same
+split,norm,e5ac486aff1a,c5e8a65154d0,test1,test2,3.91,0.35,5,5,same
+split,norm,de0a35b39d56,23899803a1b6,test1,test2,4.16,0.36,5,5,same
+split,norm,f99b61d3a7cf,f373790724e0,test1,test2,0.01,0.01,5,5,same
+split,norm,1e310a090965,5b76aa926df7,test1,test2,0.06,0.05,5,5,same
+split,norm,1c0bb01652a6,ef2caf529551,test1,test2,0.04,0.03,5,5,same
+split,norm,e8f4c117ff0a,ffb5557bb860,test1,test2,0.07,0.07,5,5,same
+split,norm,895a2892753d,6051675616ef,test1,test2,0.03,0.03,5,5,same
+split,norm,22a2dbf2c461,d47950e65878,test1,test2,0.05,0.05,5,5,same
+split,norm,d8ba2beb85b8,dd40a591976b,test1,test2,0.03,0.04,1,1,same
+split,norm,84957162ca41,b6e37f3f9ec9,test1,test2,0.02,0.03,1,1,same
+split,norm,aa6a90d46305,2058ec149a4f,test1,test2,22.97,1.25,5,5,same
+split,norm,b3085b14660f,b7582153b8a2,test1,test2,5.82,0.47,5,5,same
+split,norm,8069d939fa99,003349aeb143,test1,test2,7.15,0.46,5,5,same
+split,norm,620cd2c6622c,c9767a4af481,test1,test2,6.55,0.41,5,5,same
+split,norm,edcd2e295a08,046ba4b5c6bd,test1,test2,0.09,0.08,5,5,same
+split,norm,559ba7194ca5,b3d273cb7bd5,test1,test2,0.06,0.06,5,5,same
+split,norm,900f223e4a33,5c2ac3d690df,test1,test2,0.00,0.00,5,5,reported_tie
+split,norm,fb91b5d935f9,fd22d757a4ed,test1,test2,-0.03,-0.02,5,5,same
+split,norm,0f6dcfdccd6e,dcd15253cea2,test1,test2,-0.08,-0.07,5,5,same
+split,norm,b14347859bb2,140436e3d1ed,test1,test2,0.08,0.07,5,5,same
+split,norm,f0f59036e389,c0f81383b702,test1,test2,0.14,0.14,1,1,same
+split,norm,501ae5126444,b888e98ae707,test1,test2,0.12,0.13,1,1,same

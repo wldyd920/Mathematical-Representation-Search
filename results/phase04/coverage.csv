@@ -1,0 +1,5 @@
+constraint,components,sizes
+lineage,4,48 15 12 8
+source,6,16 16 16 15 12 8
+family,2,48 35
+lineage+source+family,2,48 35

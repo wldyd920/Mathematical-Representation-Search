@@ -1,0 +1,5 @@
+rule,pairs,lineages,sources,up,tie,down
+direct,83,4,6,73,2,8
+explicit_steps_or_epochs,60,3,5,50,2,8
+explicit_budget_and_repeated,48,3,5,40,2,6
+reported_paired_training_seconds,0,0,0,0,0,0
