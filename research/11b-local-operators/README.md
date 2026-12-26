@@ -53,3 +53,21 @@ HouseTwenty에서는 한 간격이 1.68%p 높았다. SmoothSubspace는 길이가
 **한계** · 단일 간격 대비 개선은 확인됐으나 공개 강자 2개와의 평균 차이 구간은 모두 음수다. 후보 전체의 최고 성적, 세계 기록, 논문 학습의 기여는 입증하지 못했다. 다중 간격 필터가 유효하다는 결과와 주어진 자료에 적절한 수식을 자동으로 고르는 목표는 구분한다.
 
 [자료와 해시](../../results/phase11b/sources.csv) · [기본 분할 공개점수](../../results/phase11b/published.csv) · [계산 검증](../../src/phase11b/test_local.py) · [민감도](../../results/phase11b/sensitivity.csv)
+
+## 검토와 재사용
+
+**사후 점검** · ShapesAll은 훈련과 같은 입력이 시험에 두 건 있었다. 이 자료 전체를 빼도 단일 간격 대비 +5.01%p(95% 구간 +1.82~+9.10)였다. 다른 점검으로 개선이 가장 큰 BME와 ShapesAll을 빼면 +3.45%p(+1.19~+6.03)다. 전체 자료의 차이 중앙값은 +3.66%p, 동점을 뺀 양측 부호 검정 p값은 0.0117이다. [점검 코드](../../src/phase11b/review.py)
+
+같은 길이의 1차원 신호는 아래처럼 [분류기](../../src/phase11b/classifier.py)를 다시 쓸 수 있다. 신호 한 개를 한 행에 넣고 훈련할 때 수치형 또는 문자형 정답을 제공한다. 최소 길이는 9이며 결측이 없는 배열이 필요하다. 저장 파일에 훈련 클래스 이름이 포함된다.
+
+```python
+import sys
+sys.path.insert(0, "src/phase11b")
+from classifier import SignalClassifier
+
+model = SignalClassifier().fit(x_train, y_train)
+model.save("signal.npz")
+pred = SignalClassifier.load("signal.npz").predict(x_test)
+```
+
+[전체 재현 순서](../../src/README.md) · [연구 기록](../README.md)

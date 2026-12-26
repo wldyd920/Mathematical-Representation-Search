@@ -4,9 +4,18 @@
 
 MRS는 데이터에 적합한 수학적 표현과 모델 구조를 자동으로 탐색하는 연구다. 공개 논문의 실험 결과에서 수학적 연산과 모델 성능의 관계를 학습해, 유망한 후보를 먼저 고르고 탐색에 드는 훈련 시간을 줄인다. 최종 목표는 **주어진 데이터와 문제에 맞춰 빠르게 학습하고 기존 최고 성능을 뛰어넘는 모델을 수식과 함께 자동으로 설계하는 것**이다.
 
-**11 독립 평가** · [연구 결과](research/11-independent-evaluation/README.md) · [실험 계획](research/11-independent-evaluation/protocol.md)
+**첫 연구 주기 · 01–11 및 후속 실험 11B**　[계획과 결과 모음](research/README.md) · [재현 방법](src/README.md) · [실행 가능한 분류기](src/phase10/README.md)
 
-개발에 쓰지 않은 신호 12종에서 GP 77.36%, 고정 ReLU 78.54%, 공개 MR-Hydra 87.86%였다. 주가 방향 예측의 우위도 확인되지 않았다. 입력의 이웃 관계를 보존하는 수식으로 후속 검증한다.
+### 어떤 결과를 얻었나?
+
+| 질문 | 핵심 결과 |
+|---|---|
+| [논문과 수식으로 훈련 전에 성능을 맞힐 수 있나?](research/05-prediction/README.md) | 분류 자료 35종에서 추천한 두 수식은 최선에 평균 2.74%p 못 미쳤다. 무작위 두 개는 2.18%p였다. 논문을 추가하는 이점은 확인하지 못했다. |
+| [일부 수식을 시험하면 독립 자료에서도 유리한가?](research/11-independent-evaluation/README.md) | 새 신호 12종에서 통합 분류기 77.36%, 고정 ReLU 78.54%였다. [주가 등락](research/11-independent-evaluation/stock.md)에서도 우위를 확인하지 못했다. |
+| [이웃 패턴을 여러 간격에서 읽으면 달라지는가?](research/11b-local-operators/README.md) | 별도의 12종에서 한 간격 83.70% → 여러 간격 **89.90%**였다. 같은 크기의 특징 표현으로 10승 1무 1패를 기록했다. |
+| [공개 최고 수준에 도달했나?](results/phase11b/summary.csv) | 같은 추가 12종에서 공개 MR-Hydra 93.86%, HIVE-COTE 2 94.06%였다. 최고 성능 경신과 범용 자동 설계는 미달성이다. |
+
+두 독립 평가의 데이터셋은 서로 다르다. 후속 11B는 [MiniRocket](https://arxiv.org/abs/2012.08791) 원리를 활용한 고정 수식 실험이다. [신호 분류기 사용법](research/11b-local-operators/README.md#검토와-재사용)에서 직접 실행할 수 있다.
 
 [연구 원리](#연구-원리) · [전체 연구 계획](#전체-연구-계획) · [평가 기준](#평가-기준) · [관련 연구 분야](#관련-연구-분야)
 
@@ -49,7 +58,7 @@ $$
 
 탐색 범위를 **특징 추출 수식 → 모델 구조 → 손실 함수와 학습 규칙** 순으로 넓힌다. 각 단계에서 효과를 확인한 뒤 다음 단계로 넘어간다.
 
-| 단계 | 연구 질문 | 계획한 검증 |
+| 단계 | 연구 질문 | 검증 범위 |
 |---|---|---|
 | [01 · 선행 연구 ✓](research/01-foundations/README.md) | 기존 방법으로 어디까지 예측할 수 있을까? | [연구 공백](research/01-foundations/research-gaps.md), [비교 방법과 판정 기준](research/01-foundations/conclusions.md)을 정리했다. |
 | [02 · 수식 표현 ✓](research/02-mathematical-representation/README.md) | 수식의 의미·구조·동작을 어떻게 벡터화할까? | [검색·복원·효율 판정](research/02-mathematical-representation/07-evaluation/README.md)과 [새 연산의 학습 범위](research/02-mathematical-representation/06-latent-operations/operators.md)를 기록했다. |
@@ -62,6 +71,7 @@ $$
 | [09 · 역설계 · 결과](research/09-inverse-design/README.md) | 목표 성능이 같아도 전혀 다른 구조를 만들 수 있을까? | 성능 예측이 충분히 정밀해지면 파생 응용으로 검증한다. |
 | [10 · 통합 설계 · 결과](research/10-integration/README.md) | 데이터와 목표에서 실행 가능한 모델까지 생성할 수 있을까? | 수식, 모델 코드, 학습 설정과 검증 결과를 함께 산출한다. |
 | [11 · 독립 평가 · 결과](research/11-independent-evaluation/README.md) | 새 분야에서도 기존 최고 기록을 넘을 수 있을까? | 공개 벤치마크, 주가 예측, 분야 간 수식 전이에서 재현성을 확인한다. |
+| [11B · 이웃 패턴 · 결과](research/11b-local-operators/README.md) | 입력을 읽는 간격의 효과는 무엇인가? | 추가 신호 12종에서 특징 수와 분류기를 맞춰 검증했다. |
 
 탐색 후보에는 산술·미적분, 푸리에·웨이블릿·멜린 변환, 제타 함수 관련 연산, 선형대수와 통계 연산을 포함할 수 있다. 특정 수식이나 기존 모델을 필수로 두지 않는다. 예측 잔차를 이용한 탐색은 필요성이 확인되면 비교한다.
 
