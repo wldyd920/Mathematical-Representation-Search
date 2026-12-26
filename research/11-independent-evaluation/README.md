@@ -45,3 +45,5 @@
 - 개발 검증에서 수식 12개 중 최선에 가까웠던 사실만으로 독립 자료에서 더 좋은 분류기가 되지는 않았다. 고정폭 MLP가 활용하지 못한 이웃 관계를 보존하는 수식이 후속 검증 대상이다.
 
 [평가 코드](../../src/phase11/evaluate.py) · [출처별 원문](../../results/phase11/reference_sources.csv) · [자료 파일 해시](../../results/phase11/sources.csv) · [학습·선택 기록](../../results/phase11/performance.csv)
+
+**검토 메모** · GP와 고정 다양성 방식은 12종 중 11종에서 정확도가 같았다. 후보 순서를 미세 조정하기보다 입력을 처리하는 수식 자체의 범위를 넓힌다. [11B 독립 후속 계획](../11b-local-operators/protocol.md)
