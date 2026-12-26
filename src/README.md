@@ -1,4 +1,8 @@
-# 05–11B 재현 방법
+# MRS 재현 방법
+
+[두 번째 연구 주기 재현 및 단변량·다변량 분류기 사용법](cycle2/README.md)
+
+## 첫 연구 주기 05–11B
 
 [전체 연구](../README.md) · [연구별 계획과 검토](../research/README.md) · [통합 분류기 사용법](phase10/README.md)
 
