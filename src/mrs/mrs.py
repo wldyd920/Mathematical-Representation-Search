@@ -7,7 +7,7 @@ import numpy as np
 from signals import Signals,safe,line
 from circuits import ALPHA,mix
 from routing import route,screen_errors,subset
-from forecast import BASE,WIDE,RECIPES,branches,summaries
+from forecast import BASE,WIDE,RECIPES,branches,summaries,pilot
 from estimator import grid,after,DEFAULT
 from compiled import Layer,batches,block,compile_layer,train_block,extend
 from project import full,project
@@ -104,19 +104,34 @@ class MRSClassifier:
         _,targets=encode(y,len(x))
         return grid(x,targets,path=self.parameters)[0]
 
-    def fit(self,X,y):
+    def fit(self,X,y,*,include_estimates=True):
+        """Nonlearned controls may omit forecasts to avoid charging them AutoML overhead."""
+        if self.recipe=='auto' and not include_estimates:
+            raise ValueError('The learned selector requires estimates.')
+        if hasattr(self,'layers_'):
+            del self.layers_
         start=time.perf_counter()
         raw=raw_array(X)
         x=clean(raw)
         n=len(raw)
         self.shape_=raw.shape[1:]
         self.classes_,Y=encode(y,n)
-        self.candidates_,p=grid(x,Y,path=self.parameters)
-        k=choose(self.recipe,self.candidates_,p['short'])
+        if include_estimates:
+            self.candidates_,p=grid(x,Y,path=self.parameters)
+            k=choose(self.recipe,self.candidates_,p['short'])
+            selected=self.candidates_[RECIPES.index(k)]
+            for candidate,small in zip(self.candidates_,p['short']):
+                candidate['pilot_hit_pct']=float(small[0]*100)
+        else:
+            self.candidates_=[]
+            selected=None
+            k=self.recipe
+            p={'rows':0}
+            if k=='direct':
+                ix=subset(Y.argmax(1),96)
+                p['rows']=len(ix)
+                k=choose(k,[],pilot(x,Y,ix))
         self.recipe_=k
-        selected=self.candidates_[RECIPES.index(k)]
-        for candidate,small in zip(self.candidates_,p['short']):
-            candidate['pilot_hit_pct']=float(small[0]*100)
         before=time.perf_counter()
         self.budget_=WIDE if k.startswith('wide') else BASE
         nonlinear='radial' in k
@@ -139,7 +154,8 @@ class MRSClassifier:
         post=None
         if n==m:
             solution=full(merged.k,Y)
-            post=after(p,k,summaries(merged,Y),self.parameters)
+            if include_estimates:
+                post=after(p,k,summaries(merged,Y),self.parameters)
         else:
             L=np.empty((n,m))
             L[ii]=merged.k
@@ -266,7 +282,8 @@ if __name__=='__main__':
     with np.load(base/'model.npz',allow_pickle=False) as file:
         cfg=json.loads(file['spec'].item())
     with np.load(sys.argv[1],allow_pickle=False) as file:
-        m=MRSClassifier(d['strategy'],landmarks=cfg['limit'],batch=cfg['batch']).fit(file['X'],file['y'])
+        m=MRSClassifier(d['strategy'],landmarks=cfg['limit'],batch=cfg['batch'])
+        m.fit(file['X'],file['y'],include_estimates=d['forecast'] is not None)
     m.save(sys.argv[2])
 """
 

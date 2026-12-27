@@ -38,6 +38,7 @@ def run():
     start=time.perf_counter()
     m=MRSClassifier()
     expect_error(lambda:m.predict(v))
+    expect_error(lambda:m.fit(x,y,include_estimates=False))
     expect_error(lambda:MRSClassifier('abc'))
     expect_error(lambda:MRSClassifier(batch=0))
     expect_error(lambda:MRSClassifier(landmarks=-1))
@@ -56,6 +57,11 @@ def run():
                 assert z.report_['training_targets']==len(x)
                 assert z.report_['landmarks']==min(limit,len(x))
                 scores,gap=assert_predictions(z,v)
+                if mode!='auto':
+                    control=MRSClassifier(mode,landmarks=limit,batch=5).fit(x,y,include_estimates=False)
+                    assert control.report_['forecast'] is None and control.recipe_==z.recipe_
+                    assert mode=='direct' or control.report_['pilot_cases']==0
+                    np.testing.assert_allclose(control.decision_function(v),scores,atol=1.e-10)
                 file=root/f'model-{mode}-{limit}.npz'
                 z.save(file)
                 expect_error(lambda:z.save(file),FileExistsError)
