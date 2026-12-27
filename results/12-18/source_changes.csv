@@ -1,0 +1,9 @@
+analysis,field,initial,initial_groups,regrouped,regrouped_groups
+"paper sample, conditional",paper_near,4.183455572,44,5.240936786,41
+joint contribution regression,regret,4.789174326,92,4.469226566,88
+tree ranking,regret,4.324483903,92,3.987501235,88
+small pilot,regret,3.715178693,92,3.641408782,88
+paper unseen methods,mae,13.3429181,63,13.31613983,59
+formula without pilot,mae,17.41639626,92,17.09479237,88
+formula with pilot,mae,12.84173631,92,12.56686873,88
+task and formula additive,mae,13.34839039,92,13.08323498,88

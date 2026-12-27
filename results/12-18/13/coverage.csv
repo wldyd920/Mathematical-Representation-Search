@@ -5,12 +5,12 @@ Phoneme,Phoneme,16
 PigAirwayPressure,Pig,16
 Adiac,Adiac,16
 ArrowHead,ArrowHead,16
-BME,BME,16
+BME,bell-generator,16
 Beef,Beef,16
-BeetleFly,BeetleFly,16
+BeetleFly,shapes,16
 CBF,CBF,16
-Car,Car,16
-Chinatown,Chinatown,16
+Car,thakoor-silhouettes,16
+Chinatown,melbourne,16
 Coffee,Coffee,16
 CricketX,Cricket,16
 DiatomSizeReduction,DiatomSizeReduction,16
@@ -35,7 +35,7 @@ Meat,Meat,16
 MoteStrain,MoteStrain,16
 OSULeaf,OSULeaf,16
 OliveOil,OliveOil,16
-Plane,Plane,16
+Plane,thakoor-silhouettes,16
 PowerCons,PowerCons,16
 Rock,Rock,16
 ShapesAll,shapes,16
@@ -48,7 +48,7 @@ SyntheticControl,SyntheticControl,16
 ToeSegmentation1,ToeSegmentation,16
 Trace,Trace,16
 TwoLeadECG,ECG,16
-UMD,UMD,16
+UMD,bell-generator,16
 Wafer,Wafer,16
 Yoga,Yoga,16
 Haptics,Haptics,16
@@ -63,7 +63,7 @@ TwoPatterns,TwoPatterns,16
 UWaveGestureLibraryX,UWave,16
 Wine,Wine,16
 Worms,worms,16
-BirdChicken,BirdChicken,16
+BirdChicken,shapes,16
 CinCECGTorso,CinCECGTorso,16
 Computers,kitchen,16
 DistalPhalanxOutlineAgeGroup,hand-bones,16

@@ -9,7 +9,7 @@ UIPRMD-STS-C,11K,UIPRMD,36,100,100,0.4368469,blocks|motif|wavelet,36,100,0.41069
 BoneIntensitiesAgeGroup,11K,hand-bones,445,81.57303371,82.69662921,6.6297152,motif|edge|wavelet,368,82.69662921,6.1141511,motif|edge|wavelet,368,False
 BeijingPM10Quality_disc_nmv,11K,Beijing,5048,79.27892235,79.27892235,2.385152,blocks|motif|wavelet,4002,79.27892235,2.3448878,blocks|wavelet|motif,4002,False
 AsphaltRegularityCoordinates_eq,11K,Asphalt,751,98.80159787,98.93475366,2.1864692,blocks|frequency|lag,743,98.80159787,2.2942709,blocks|wavelet|frequency,742,True
-BirdChicken,11K,BirdChicken,20,80,90,0.0507163,motif|blocks|frequency,18,95,0.04864679999,covariance|motif|blocks,19,True
+BirdChicken,11K,shapes,20,80,90,0.0507163,motif|blocks|frequency,18,95,0.04864679999,covariance|motif|blocks,19,True
 CinCECGTorso,11K,CinCECGTorso,1380,91.23188406,96.30434783,2.687697,motif|frequency|wavelet,1329,93.55072464,5.6599402,motif|frequency|edge,1291,True
 Computers,11K,kitchen,250,73.6,73.6,0.5864347,motif|wavelet|blocks,184,74,0.9648919,motif|wavelet|edge,185,True
 DistalPhalanxOutlineAgeGroup,11K,hand-bones,139,75.53956835,74.10071942,0.4905235,motif|blocks|lag,103,74.10071942,0.4831444,motif|blocks|covariance,103,True
