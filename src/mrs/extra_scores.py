@@ -45,14 +45,20 @@ def collect(phase):
     for row in data.itertuples():
         d=row.dataset
         def add(other,model,value,condition,count=None):
-            attainable=abs(value*row.test-round(value*row.test))<1.e-4
+            # The author files round these fractions to six places. Retain
+            # the original value and infer a hit count only when unique.
+            tol=5.0001e-7 if model in ('QUANT-authors','TS-ICL-v2-auto') else 1.e-9
+            integer=int(round(value*row.test))
+            attainable=abs(value-integer/row.test)<=tol and tol*row.test<.5
             assert 0<=value<=1
             revision=d=='BenzeneConcentration_disc_nmv'
             if (count is not None and count!=row.test) or not attainable:
                 condition='check-test-count'
             elif revision:
                 condition='check-version'
-            external.append(dict(dataset=d,matched=other,method=model,accuracy=100*value,n_test=row.test,
+            ok=not condition.startswith('check')
+            external.append(dict(dataset=d,matched=other,method=model,reported_fraction=value,
+                                 unique_hits=integer if ok else None,accuracy=100*integer/row.test if ok else 100*value,n_test=row.test,
                                  reported_n=count,condition=condition,default_split=0))
         if row.channels==1:
             dq=d.replace('_eq','Eq').replace('_nmv','Nmv').replace('_disc','Discrete')

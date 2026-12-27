@@ -6,6 +6,7 @@ MRS는 데이터에 맞는 수식과 모델 구조를 미리 골라, 적은 실�
 
 ## 주요 연구
 
+- [수식 추천부터 모델 자동 설계까지 · 12–18](research/12-18/README.md)
 - [수식의 의미와 구조를 어떻게 벡터로 표현할까?](research/02-mathematical-representation/README.md)
 - [데이터를 보고 어떤 수식을 먼저 시험할지 예측할 수 있을까?](research/11i-k/README.md)
 - [뇌파로 눈을 뜨고 감은 상태를 구분할 때 어떤 수식이 도움이 됐을까?](research/11d-h/eye.md)

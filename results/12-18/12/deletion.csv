@@ -1,0 +1,9 @@
+method,min_without,max_without,remove_for_min,remove_for_max,most_influential,delta_in_group
+mrs12,0.03176786123,0.2435016,heartbeat,gesture-video,heartbeat,1.64835165
+corrected,-0.06127397297,1.631033719,IRDS,gesture-video,IRDS,20
+fixed,0,0,Aconity,Aconity,Aconity,0
+legacy,-0.3334130039,0.3484692153,IRDS,heartbeat,IRDS,6.66666666
+pilot,0.1753093092,1.026591361,UIPRMD,kitchen,UIPRMD,10
+full,0.2905622165,1.367485293,LowCost,UIPRMD,LowCost,9
+stop,0.03176786123,0.2435016,heartbeat,gesture-video,heartbeat,1.64835165
+random,-2.769979572,-0.3194301215,UIPRMD,wiimote,UIPRMD,20
