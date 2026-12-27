@@ -19,6 +19,7 @@ G=dict(SelfRegulationSCP1=11206265,SelfRegulationSCP2=11206269,StandWalkJump=112
        AsphaltObstaclesCoordinates_eq=18497270,**{'UIPRMD-DS-C':18511325,'SPHERE-WUS':18510936,
        'KINECAL-GGFV':18510901},BoneProbAgeGroup=18498595)
 H=dict(Cricket=11206185,UWaveGestureLibrary=11206282,JapaneseVowels_eq=18735628,CharacterTrajectories_eq=18723007)
+U=dict(ACSF1=11184893,FiftyWords=11191097,Phoneme=11197891,PigAirwayPressure=11197911)
 URL='https://raw.githubusercontent.com/time-series-machine-learning/tsml-repo/main/manifest/zenodo_files.jsonl'
 def save(rows,name):
     pd.DataFrame(rows).to_csv(OUT/(name+'.csv'),index=False,float_format='%.11g',lineterminator='\n')
@@ -70,4 +71,4 @@ def read(name,part,tag):
     return x,np.array([row[-1].strip() for row in rows])
 if __name__=='__main__':
     for key in sys.argv[1:]:
-        prepare({'g':G,'h':H}[key],key)
+        prepare({'g':G,'h':H,'u':U}[key],key)
