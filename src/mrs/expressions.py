@@ -74,7 +74,8 @@ def project(x,c=8,w=256):
         raise ValueError('3D signal with at least 5 time points is required')
     ix=np.linspace(0,x.shape[1]-1,min(c,x.shape[1]),dtype=int)
     it=np.linspace(0,x.shape[2]-1,min(w,x.shape[2]),dtype=int)
-    return x[:,ix][:,:,it]
+    # Preserve reduction order when a single case is replayed independently.
+    return np.ascontiguousarray(x[:,ix][:,:,it])
 
 
 def unit(x):
@@ -194,7 +195,11 @@ def solve_filters(c,r,seed):
 
 
 def pool(v,w):
-    f=(v.reshape(-1,5)@w).reshape(*v.shape[:-1],2)
+    # A GEMM kernel may change reduction order with batch size. At zero a
+    # different rounding changes the strict sign test, so use fixed ordering.
+    f=v[...,0,None]*w[0]
+    for j in range(1,5):
+        f+=v[...,j,None]*w[j]
     rows=[]
     for res in (1,2,4):
         for block in np.array_split(f,res,axis=2):

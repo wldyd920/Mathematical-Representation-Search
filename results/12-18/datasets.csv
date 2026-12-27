@@ -35,12 +35,12 @@ ButtonPress,ButtonPress,development
 Heartbeat,heartbeat,development
 Adiac,Adiac,development
 ArrowHead,ArrowHead,development
-BME,BME,development
+BME,bell-generator,development
 Beef,Beef,development
-BeetleFly,BeetleFly,development
+BeetleFly,shapes,development
 CBF,CBF,development
-Car,Car,development
-Chinatown,Chinatown,development
+Car,thakoor-silhouettes,development
+Chinatown,melbourne,development
 Coffee,Coffee,development
 CricketX,Cricket,development
 DiatomSizeReduction,DiatomSizeReduction,development
@@ -65,7 +65,7 @@ Meat,Meat,development
 MoteStrain,MoteStrain,development
 OSULeaf,OSULeaf,development
 OliveOil,OliveOil,development
-Plane,Plane,development
+Plane,thakoor-silhouettes,development
 PowerCons,PowerCons,development
 Rock,Rock,development
 ShapesAll,shapes,development
@@ -78,7 +78,7 @@ SyntheticControl,SyntheticControl,development
 ToeSegmentation1,ToeSegmentation,development
 Trace,Trace,development
 TwoLeadECG,ECG,development
-UMD,UMD,development
+UMD,bell-generator,development
 Wafer,Wafer,development
 Yoga,Yoga,development
 Haptics,Haptics,development
@@ -103,7 +103,7 @@ UIPRMD-STS-C,UIPRMD,development
 BoneIntensitiesAgeGroup,hand-bones,development
 BeijingPM10Quality_disc_nmv,Beijing,development
 AsphaltRegularityCoordinates_eq,Asphalt,development
-BirdChicken,BirdChicken,development
+BirdChicken,shapes,development
 CinCECGTorso,CinCECGTorso,development
 Computers,kitchen,development
 DistalPhalanxOutlineAgeGroup,hand-bones,development
@@ -186,7 +186,7 @@ MindReading,MindReading,sealed
 Colposcopy,Colposcopy,sealed
 Covid3Month_disc,Covid3Month_disc,sealed
 KeplerLightCurves,KeplerLightCurves,sealed
-MelbournePedestrian_nmv,MelbournePedestrian_nmv,sealed
+MelbournePedestrian_nmv,melbourne,sealed
 PLAID_eq,PLAID_eq,sealed
 Tools,Tools,sealed
 BenzeneConcentration_disc_nmv,BenzeneConcentration_disc_nmv,sealed

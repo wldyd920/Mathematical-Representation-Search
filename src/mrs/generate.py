@@ -8,7 +8,7 @@ from stats_mrs import contrast,interval
 from pathlib import Path
 import json
 
-FOLDER=CACHE/'expression-results-v1'
+FOLDER=CACHE/'expression-results-v3'
 FOLDER.mkdir(exist_ok=True)
 PRIMARY='generated8'
 MODES=['residual','labels','shuffle','random']
