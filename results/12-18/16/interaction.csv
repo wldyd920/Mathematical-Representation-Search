@@ -1,0 +1,3 @@
+shape,left,right,datasets,groups,task_mean,group_mean,low,high,group_wins,group_ties,group_losses,sign_p,task_wins,task_ties,task_losses
+R,interaction,zero,150,88,0.0330717842,0.02813187575,-0.2036938293,0.2589283671,18,51,19,1,24,97,29
+fixed,interaction,zero,150,88,-0.0286588037,0.06662499329,-0.2280683596,0.361756238,21,49,18,0.7492586248,37,85,28
