@@ -40,8 +40,15 @@ python src/series/check.py
 `operators.py`와 `compose.py`의 표현을 수정하면 임시 폴더 mrs-de의 해당 npz 캐시를 무효화한 후 재실행한다. 11F는 11E의 표본별 잔차를 읽는다. 11G와 11H는 각자 원본 훈련 자료부터 계산한다. 독립 평가 시 개발 캐시를 읽지 않는다. 저장소에 이미 있는 표를 검산하고 공개 선두 사례만 재학습하려면 아래 두 명령으로 충분하다.
 
 ```bash
-python src/series/dataio.py g
+python src/series/dataio.py eye
 python src/series/check.py
+```
+
+추가 검증은 위의 뇌파 자료와 ButtonPress, Heartbeat가 필요하다. 다음 순서로 고정한 공분산 수식과 자동 탐색을 비교한다.
+
+```bash
+python src/series/dataio.py eye transfer
+python src/series/transfer.py
 ```
 
 ## 수식 읽는 법

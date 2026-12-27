@@ -2,7 +2,7 @@
 from series_model import SeriesSearch,kernel
 from bench import run_model,data,metric,np,pd,atoms,extra,evaluate,OUT
 from compare import intervals
-from dataio import G,H,U
+from dataio import G,H,U,T
 from tempfile import TemporaryDirectory
 from pathlib import Path
 from scipy.stats import binomtest
@@ -44,7 +44,7 @@ def check_results():
     f=get('f')
     np.testing.assert_allclose(f.D,get('d')['all'],atol=1e-7)
     assert f[['D','E','top5','mix0','mix0.1','mix1']].mean().idxmax()=='mix0.1'
-    for tag,names in [('g',G),('h',H),('u',U)]:
+    for tag,names in [('g',G),('h',H),('u',U),('transfer',T)]:
         df=get(tag);ref=get(tag+'_reference');tab=get(tag+'_comparison')
         assert list(df.index)==list(ref.index)==list(names)
         assert df.index.intersection(f.index).empty
@@ -63,6 +63,9 @@ def check_results():
     p=[binomtest(30-both,55-2*both,.5).pvalue for both in range(13,26)]
     np.testing.assert_allclose([min(p),max(p)],[.0625,.45825831964612])
     assert get('table').table_changed.sum()==0
+    check=get('eye_fixed').loc['EyesOpenShut']
+    np.testing.assert_allclose([check.F,check.pair,check.triple],100*np.array([30,33,31])/42)
+    assert set(get('transfer').index).isdisjoint(set([*G,*H,*U]))
     print('Numerical summaries, ranks, intervals and weights OK')
 
 if __name__=='__main__':

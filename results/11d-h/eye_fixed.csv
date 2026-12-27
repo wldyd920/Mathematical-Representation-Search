@@ -1,0 +1,2 @@
+dataset,train,test,channels,length,classes,overlap,forms,pruned,bank_s,search_s,mix_s,seconds,peak_MiB,eff,steps,gap,C_expr,D_expr,E_expr,leading,C,D,E,F,raw_cov,raw_cov_alpha,pair,pair_alpha,triple,triple_alpha,cov_mass,cov_s
+EyesOpenShut,56,42,14,128,2,0,212,11,1.5587036,0.12504600012,0.053138199961,1.7368878,136.5703125,4.2234266566,1525,9.1917988221e-09,q(XS),PC,(C(diff)+C(unit)+bands(raw)),(C(diff)+C(unit)),47.619047619,61.904761905,73.80952381,71.428571429,61.904761905,0.01,78.571428571,0.001,73.80952381,1e-05,0.96575177445,0.026869500056

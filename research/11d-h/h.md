@@ -1,6 +1,6 @@
 # 11H · 같은 선택 규칙을 다른 입력에 적용했다
 
-[실행 전 계획](h-plan.md) · [EEG 추가 검증](eye.md) · [다음 검증 계획](transfer-plan.md)
+[실행 전 계획](h-plan.md) · [EEG 추가 검증](eye.md) · [공분산 검증 계획](transfer-plan.md) · [추가 2종 결과](transfer.md)
 
 | 영역 | 과제 | 11C | 고정 11F | 비교 |
 |---|---:|---:|---:|---|

@@ -20,6 +20,7 @@ G=dict(SelfRegulationSCP1=11206265,SelfRegulationSCP2=11206269,StandWalkJump=112
        'KINECAL-GGFV':18510901},BoneProbAgeGroup=18498595)
 H=dict(Cricket=11206185,UWaveGestureLibrary=11206282,JapaneseVowels_eq=18735628,CharacterTrajectories_eq=18723007)
 U=dict(ACSF1=11184893,FiftyWords=11191097,Phoneme=11197891,PigAirwayPressure=11197911)
+T=dict(ButtonPress=15522930,Heartbeat=11206229)
 URL='https://raw.githubusercontent.com/time-series-machine-learning/tsml-repo/main/manifest/zenodo_files.jsonl'
 def save(rows,name):
     pd.DataFrame(rows).to_csv(OUT/(name+'.csv'),index=False,float_format='%.11g',lineterminator='\n')
@@ -45,8 +46,11 @@ def download(item):
     return dict(file=fname,record=id,md5=md5,sha256=hashlib.sha256(p.read_bytes()).hexdigest())
 def prepare(tasks,tag):
     out=OUT/(tag+'_sources.csv')
+    ref=None
     if out.exists():
         ref=pd.read_csv(out,dtype={'md5':str}).to_dict('records')
+        ref=[r for r in ref if r['file'].rsplit('_',1)[0] in tasks]
+        assert len(ref)==len(tasks)*2
         items=[(r['file'],r['record'],r['md5']) for r in ref]
     else:
         r=requests.get(URL,timeout=60);r.raise_for_status()
@@ -58,8 +62,12 @@ def prepare(tasks,tag):
                 items.append((file,id,mf[id,file]))
     with ThreadPoolExecutor(2) as pool: data=list(pool.map(download,items))
     assert all(data) and len(data)==len(tasks)*2
-    if out.exists():assert ref==data
-    else:save(data,tag+'_sources')
+    if ref is not None:
+        assert ref==data
+    elif out.exists():
+        assert pd.read_csv(out,dtype={'md5':str}).to_dict('records')==data
+    else:
+        save(data,tag+'_sources')
 def read(name,part,tag):
     if tag=='dev':return load(name,part)
     src=CACHE/(name+'_'+part+'.ts')
@@ -71,4 +79,8 @@ def read(name,part,tag):
     return x,np.array([row[-1].strip() for row in rows])
 if __name__=='__main__':
     for key in sys.argv[1:]:
-        prepare({'g':G,'h':H,'u':U}[key],key)
+        if key=='eye':
+            if not (OUT/'g_sources.csv').exists():raise FileNotFoundError('Run dataio.py g first')
+            prepare({'EyesOpenShut':G['EyesOpenShut']},'g')
+            continue
+        prepare({'g':G,'h':H,'u':U,'transfer':T}[key],key)
