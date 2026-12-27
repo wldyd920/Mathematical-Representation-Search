@@ -35,11 +35,12 @@ python src/mrs/splits18.py test
 python src/mrs/lock18.py verify
 python src/mrs/batch18.py verify
 python src/mrs/check_storage18.py
+python src/mrs/check_blocks18.py
 python src/mrs/sources.py sealed oracle
 python src/mrs/check18.py
 ```
 
-첫 세 명령은 입력 데이터를 다시 받지 않고 해시와 사례 순서를 검사한다. 마지막 명령은 [독립 검산 코드](check18.py)로 파일과 원본 정답부터 다시 센다. 분류기를 호출하지 않는다. 운영체제나 라이브러리의 차이로 새로 학습한 경우와, 이미 발표된 예측을 재채점한 경우는 구분한다.
+처음 네 명령은 입력 데이터를 다시 받지 않고 해시와 사례 순서를 검사한다. 마지막 명령은 [독립 검산 코드](check18.py)로 파일과 원본 정답부터 다시 센다. 분류기를 호출하지 않는다. 운영체제나 라이브러리의 차이로 새로 학습한 경우와, 이미 발표된 예측을 재채점한 경우는 구분한다.
 
 ### 원래 분할에서 다시 훈련
 
@@ -52,14 +53,17 @@ python src/mrs/recover18.py
 python src/mrs/batch18.py
 python src/mrs/storage18.py test
 python src/mrs/storage18.py
+python src/mrs/block18.py test
+python src/mrs/block18.py
 python src/mrs/lock18.py
 python src/mrs/lock18.py verify
 python src/mrs/batch18.py verify
 python src/mrs/check_storage18.py
+python src/mrs/check_blocks18.py
 ```
 
 * [측정 코드](measure18.py)는 자료별 새 프로세스를 띄운다. `recover18.py`는 원래 `measure18.py reference`를 자료별로 호출하고 축소 실행까지 중단되면 사유를 기록한 뒤 다음 자료로 넘어간다. `measure18.py system`과 `recover18.py`를 서로 다른 터미널에서 동시 실행해도 된다. 실제 측정은 동시 CPU 작업을 최대 두 개로 제한했다. 적합 전 작은 예제로 예열한다. 같은 시드 0의 반복 3회는 시간 변동을 측정한다. 고정된 식은 한 번씩 실행한다.
-* MR-Hydra와 추천기의 입력 행 및 순서는 같다. 9 GiB 작업 한도와 시스템 8 GiB 여유 공간을 보호한다. 중단된 자료는 [메모리 대조 규칙](../../research/12-18/18-memory-plan.md)을 적용한다. 장비에 따라 완주한 과제가 달라질 수 있다. [회귀 행렬 복사만 줄인 검산](../../research/12-18/18-storage-plan.md)은 scikit-learn 1.4.1.post1의 고정 소스를 확인하고 전체 자료를 다시 실행한다. 이 결과는 주 검정에서 누락된 점수를 채워 넣지 않는다.
+* MR-Hydra와 추천기의 입력 행 및 순서는 같다. 9 GiB 작업 한도와 시스템 8 GiB 여유 공간을 보호한다. 중단된 자료는 [메모리 대조 규칙](../../research/12-18/18-memory-plan.md)을 적용한다. 장비에 따라 완주한 과제가 달라질 수 있다. [회귀 행렬 복사만 줄인 검산](../../research/12-18/18-storage-plan.md)은 scikit-learn 1.4.1.post1의 고정 소스를 확인하고 전체 자료를 다시 실행한다. [큰 입력의 행·열 분할](../../research/12-18/18-blocks-plan.md)은 훈련 1,536건 초과 전체에 적용한다. 보조 검산의 성적은 주 검정에서 누락된 점수를 채워 넣지 않는다.
 * [원래 계획](../../research/12-18/18-plan.md)에서 시험 정답을 이용하기 전에 예측을 고정했다. 독립적인 재실험도 여기에서 파일 묶음과 커밋을 별도로 남겨야 결과를 보고 모델을 선택한 경우와 구별할 수 있다. 공개 평가에서 이미 본 시험 자료를 다시 실행한 것은 새 독립 검증으로 세지 않는다.
 
 ### 채점과 공개 결과 대조
@@ -73,6 +77,7 @@ python src/mrs/survey18.py
 python src/mrs/versions18.py values
 python src/mrs/support18.py
 python src/mrs/check_storage18.py score
+python src/mrs/check_blocks18.py score
 python src/mrs/duplicate18.py
 python src/mrs/pems18.py
 python src/mrs/check18.py

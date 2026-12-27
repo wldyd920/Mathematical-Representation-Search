@@ -90,7 +90,9 @@ def analyze():
     verify()
     data=rd('predictions')
     q=rd('test_comparison')
-    aux=rd('storage_predictions')
+    from check_blocks18 import verify as preflight
+    _,aux,_,same=preflight()
+    assert same
     material=[];overlap=[];changes=[]
     for r in q[q.pool=='sealed'].itertuples():
         d=r.dataset
@@ -120,8 +122,9 @@ def analyze():
         extra=aux[aux.dataset==d].sort_values('case')
         if len(extra):
             assert np.array_equal(obs.case.values,extra.case.values)
-            obs['mrh_storage']=extra.mrh_storage.values
-        for k in ['mrs',*CONTROLS,'mrh_storage']:
+            obs['mrh_storage']=extra.storage.values
+            obs['mrh_all']=extra.preferred.values
+        for k in ['mrs',*CONTROLS,'mrh_storage','mrh_all']:
             if k not in obs or obs[k].isna().any():
                 continue
             correct=obs[k].to_numpy()==y
@@ -129,7 +132,7 @@ def analyze():
                      no_raw=masked(correct,~raw),no_projected=masked(correct,unexposed),
                      distinct=weighted(correct,test,unexposed),
                      seen=masked(correct,model),seen_n=int(model.sum()),seen_correct=int(correct[model].sum()))
-            if k!='mrh_storage':
+            if k not in ('mrh_storage','mrh_all'):
                 assert abs(row['original']-getattr(r,k))<1.e-7
                 np.testing.assert_allclose(row['no_projected'],getattr(r,k+'_clean'),atol=1.e-7,equal_nan=True)
             changes.append(row)
@@ -144,7 +147,7 @@ def analyze():
         x=b if col!='no_affected_task' else b[b.dataset.isin(clean)]
         key=col if col!='no_affected_task' else 'original'
         pivot=x.pivot(index=['dataset','group'],columns='method',values=key).reset_index()
-        for k in [*CONTROLS,'mrh_storage']:
+        for k in [*CONTROLS,'mrh_storage','mrh_all']:
             if k in pivot:
                 z=pivot.dropna(subset=['mrs',k])
                 if len(z):
@@ -152,7 +155,7 @@ def analyze():
     v=save(out,'18/identity_summary','%.14g')
     print(a[['n_test','equal_raw','rounded_input','only_after_projection','only_after_rounding',
              'labels_any_conflict','labels_all_conflict']].sum())
-    print(v[v.right=='mrh_storage'][['view','groups','mrs','other','group_mean']].round(3).to_string(index=False))
+    print(v[v.right=='mrh_all'][['view','groups','mrs','other','group_mean']].round(3).to_string(index=False))
 
 
 if __name__=='__main__':
