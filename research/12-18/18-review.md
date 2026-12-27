@@ -31,3 +31,9 @@
 
 * 주 평가 30종 중 29종과 보조 2종에서 파일의 배포 번호와 메타데이터가 일치한다. BenzeneConcentration은 [이전 배포](https://zenodo.org/records/18498580)와 [사용한 배포](https://zenodo.org/records/23060100)의 크기가 다르다. 점수 비교에서 제외하고 값·행·정답의 일치 여부를 따로 확인한다.
 * [TIGER의 로더](https://github.com/johannfaouzi/TIGER/blob/1a48aacfdade93fa6b30b90d6f3a40b0dd1762c8/src/experiments/common.py)는 길이와 결측을 정리한 파일을 우선한다. 이 설정을 적용하면 단변량 8종 모두 파일명도 일치한다. TS-ICL은 기본 파일을 부르므로 두 별칭을 같은 판본으로 간주하지 않는다. 어느 경우도 저자 컴퓨터의 실제 파일 해시까지 확인한 것은 아니다.
+
+### 부가적인 문헌 대조
+
+[Southampton의 142편 조사 초록](https://eprints.soton.ac.uk/512258/)과 [Multiverse에서 정리한 문헌별 표](https://github.com/aeon-toolkit/multiverse/tree/adc21c11e42c32ab981f7edb2b0d45e1a38f812a/published_results)를 확인했다. 조사 논문의 PDF는 해당 서버에서 열리지 않았다. [Multiverse 원문 6쪽과 24쪽](https://arxiv.org/pdf/2603.20352#page=6)이 설명하는 길이 처리·부분집합·재분할 차이를 적용한다. 그 원문 24쪽은 66종과 17개 방법을, [고정한 저장소의 안내](https://github.com/aeon-toolkit/multiverse/blob/adc21c11e42c32ab981f7edb2b0d45e1a38f812a/README.md)는 핵심 65종을 다룬다. 우리가 확인하는 32개 방법은 이 저장소에 있는 전체 자료별 결과 파일 기준이다. MRS의 22개 다변량 과제로 전체 순위를 매기지 않는다.
+
+채점 전에는 [118개 CSV의 목록과 파일 식별자](../../results/12-18/18/survey_files.csv)만 고정했다. 원래 분할 채점 이후 [대조 코드](../../src/mrs/survey18.py)로 관련 자료가 어느 표에 실렸는지 확인한다. 이 자료에는 저자의 새 방법과 타 논문에서 인용한 수치가 함께 실릴 수 있다. 행 이름이 같아도 평가 규약과 시험 수, 반올림 단위와 출처를 원문에서 대조하기 전에는 직접 비교나 기록 판정에 쓰지 않는다.
