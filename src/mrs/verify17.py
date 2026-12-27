@@ -18,7 +18,9 @@ def recompute(d):
     official=json.loads((DIR/'mrh'/f'{d}.json').read_text())
     x,y,v,t,meta=sample(d)
     assert all(meta[k]==official[k]==yrows['meta'][k] for k in meta)
-    u=np.array(official['predictions'])
+    # JSON has no dtype. np.argmax labels in this aeon run are 64-bit
+    # even where NumPy defaults to a 32-bit integer for a Python list.
+    u=np.asarray(official['predictions'],dtype=np.int64)
     assert digest(u)==official['hash'] and (t==u).sum()==official['correct']
     count=0
     maximum=0.
