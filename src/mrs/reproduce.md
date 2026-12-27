@@ -6,7 +6,7 @@
 
 ## 환경
 
-Windows 11, Ryzen 7 3700X, 메모리 32 GiB, CPython 3.10.14를 썼다. GPU는 사용하지 않았다. [연구 의존성](requirements-research.txt)은 이 실행의 수치 계산과 비교 모델 버전을 담았다. PyTorch는 CPU용을 사용할 수 있다. 추론용 폴더의 설치 목록은 SciPy 1.13.1을 사용하고 연구 측정은 1.13.0을 사용했다. 예제에서는 두 버전의 분류 결과가 같았다. 다른 자료와 운영체제에서는 수치 오차와 실행 시간의 차이가 생길 수 있다.
+Windows 11, Ryzen 7 3700X, 메모리 32 GiB, CPython 3.10.14를 썼다. GPU는 사용하지 않았다. [연구 의존성](requirements-research.txt)은 이 실행의 수치 계산과 비교 모델 버전을 담았다. PyTorch는 CPU용을 사용할 수 있다. 저장소와 실험 환경은 SciPy 1.13.0이다. 모델이 내보낸 추론 폴더의 `requirements.txt`에만 1.13.1이 적혀 있다. 예제에서는 두 버전의 분류 결과가 같았다. 다른 자료와 운영체제에서는 수치 오차와 실행 시간의 차이가 생길 수 있다.
 
 ```powershell
 python -m pip install -r src/mrs/requirements-research.txt
@@ -23,6 +23,7 @@ python src/mrs/test18_reports.py
 python src/mrs/splits18.py test
 python src/mrs/stability18.py test
 python src/mrs/test18_candidates.py
+python src/mrs/audit_candidates18.py test
 python src/mrs/explain18.py test
 ```
 
@@ -41,9 +42,10 @@ python src/mrs/check_storage18.py
 python src/mrs/check_blocks18.py
 python src/mrs/sources.py sealed oracle
 python src/mrs/check18.py
+python src/mrs/audit_forecasts18.py
 ```
 
-처음 네 명령은 입력 데이터를 다시 받지 않고 해시와 사례 순서를 검사한다. 마지막 명령은 [독립 검산 코드](check18.py)로 파일과 원본 정답부터 다시 센다. 분류기를 호출하지 않는다. 운영체제나 라이브러리의 차이로 새로 학습한 경우와, 이미 발표된 예측을 재채점한 경우는 구분한다.
+처음 네 명령은 입력 데이터를 다시 받지 않고 해시와 사례 순서를 검사한다. [독립 검산 코드](check18.py)는 파일과 원본 정답부터 다시 센다. [예측 검산](audit_forecasts18.py)은 7가지 예상 성적의 오차 분해와 두 식씩의 순위 일치를 하나씩 계산한다. 분류기를 호출하지 않는다. 운영체제나 라이브러리의 차이로 새로 학습한 경우와, 이미 발표된 예측을 재채점한 경우는 구분한다.
 
 ### 원래 분할에서 다시 훈련
 
@@ -89,6 +91,7 @@ python src/mrs/records18.py
 python src/mrs/explain18.py
 python src/mrs/specificity18.py
 python src/mrs/ceiling18.py
+python src/mrs/audit_forecasts18.py
 ```
 
 기본 비교표는 [방법별 URL과 해시](../../results/12-18/references.csv)를 사용한다. 보완 자료는 저자 저장소에서 고정한 버전을 읽는다. 시험 건수로 만들 수 없는 점수와 자료 판본이 다른 값은 분리한다. 누락된 비교 모델을 0점으로 기록하지 않는다. [검산 기준](../../research/12-18/18-checks.md)을 참조한다. [입력 중복 감사](../../research/12-18/18-duplicates-plan.md)는 원자료 전체를 다시 읽고 PEMS-SF를 UCI 원본과 비교한다.
@@ -104,8 +107,37 @@ python src/mrs/splits18.py
 python src/mrs/repeat18.py 0
 python src/mrs/repeat18.py 1
 python src/mrs/repeat18.py freeze
+# repeat_predictions.csv와 repeat_sha256.csv를 보존한 뒤 채점
 python src/mrs/repeat_scores18.py
+python src/mrs/audit_repeat18.py
 ```
+
+[별도 검산](audit_repeat18.py)은 원래 파일과 240개 훈련 목록을 읽어 420개 주 비교를 확인한다. aeon 함수로 훈련·시험을 복원하고 TIGER의 시험 순서는 정렬한 여집합으로 맞춘다. 자료에 있던 모든 채널과 모든 시점이 같은 입력을 뺀 결과도 따로 낸다. 공개 점수만 있는 상대의 중복 제외 정확도는 계산할 수 없다.
+
+### 기존 기록을 더 확인한 경우
+
+[추가 검증 계획](../../research/12-18/18-candidates-plan.md)에서 정한 3종만 사용한다. 원래 분할의 원자료와 채점 표를 먼저 준비한다. 각 `freeze`에서 예측 CSV와 SHA-256 목록을 보존한 뒤 해당 결과를 채점한다. 이미 발표한 예측만 확인한다면 각 `audit_candidates18.py`를 실행하면 된다. 조정 동작 분류 검산에는 `rehab_files18.py`가 받는 원본 파일도 필요하다.
+
+```powershell
+python src/mrs/rehab_files18.py
+python src/mrs/rehab_audit18.py
+python src/mrs/rehab_fit18.py test
+python src/mrs/rehab_fit18.py 0
+python src/mrs/rehab_fit18.py 1
+python src/mrs/rehab_fit18.py freeze
+python src/mrs/candidates_scores18.py rehab
+python src/mrs/audit_candidates18.py rehab
+
+python src/mrs/stability18.py 0
+python src/mrs/stability18.py 1
+python src/mrs/stability18.py freeze
+python src/mrs/candidates_scores18.py stability
+python src/mrs/audit_candidates18.py stability
+```
+
+* `rehab_files18.py`는 [원본과 코드 45개](../../results/12-18/18/rehab_files.csv)를 확인한다. `rehab_fit18.py`는 이 중 해시를 지정한 두 Python 파일에서 PatchMTSC를 불러온다. CPU의 단일 시드 실행이므로 다른 환경에서 완전히 같은 체크포인트가 선택된다고 보장할 수 없다.
+* 0번의 MRS와 고정식은 원본 훈련·시험의 입력과 정답 순서가 모두 일치할 때만 재사용한다. 행별 그룹 코드는 원자료에서 읽어 계산하며 집계만 공개한다.
+* `stability18.py`는 시드를 짝수와 홀수로 나눠 각 훈련 클래스에서 10%를 내림한 만큼 뺀다. 원래 시험 사례들은 매번 같아서 20회 결과가 새로운 시험 20개를 뜻하지 않는다.
 
 ## 12–17단계 개발 실험
 
@@ -121,6 +153,8 @@ python src/prior/inputs.py extra
 python src/mrs/sources.py reserve extra probe paper
 python src/mrs/tasks.py
 ```
+
+이전 과제와 새 시험의 입력 중복 검사에는 위의 개발 자료와 18단계 원본을 모두 준비하고 `python src/mrs/exposure18.py`를 실행한다. 이 검사는 새 모델을 훈련하지 않는다.
 
 아래는 `python src/mrs/파일명.py`에 넣을 실행 순서다. 괄호 속 인수는 파일명 뒤 공백을 두고 붙인다. 각 행은 앞 단계가 만든 수치 캐시와 공개 표를 참조한다.
 
