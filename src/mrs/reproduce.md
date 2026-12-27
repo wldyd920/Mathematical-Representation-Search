@@ -19,6 +19,7 @@ $env:PYTHONUTF8="1"
 python src/mrs/test_mrs.py
 python src/mrs/test18.py
 python src/mrs/test18_checks.py
+python src/mrs/test18_reports.py
 python src/mrs/splits18.py test
 ```
 
@@ -68,6 +69,7 @@ python src/mrs/survey18.py
 python src/mrs/versions18.py values
 python src/mrs/support18.py
 python src/mrs/check18.py
+python src/mrs/records18.py
 ```
 
 기본 비교표는 [방법별 URL과 해시](../../results/12-18/references.csv)를 사용한다. 보완 자료는 저자 저장소에서 고정한 버전을 읽는다. 시험 건수로 만들 수 없는 점수와 자료 판본이 다른 값은 분리한다. 누락된 비교 모델을 0점으로 기록하지 않는다. [검산 기준](../../research/12-18/18-checks.md)을 참조한다.
