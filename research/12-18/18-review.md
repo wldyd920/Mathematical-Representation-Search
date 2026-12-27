@@ -22,3 +22,12 @@
 3. [공개 점수 목록과 해시](../../results/12-18/references.csv)의 자료명·원자료 버전·분할·시험 수·점수 단위를 대조한다. 전체 문자열이 같아도 시험 수와 맞지 않으면 제외한다. 전처리판의 별칭, 사전학습, 공식 순위와 자체 재현, 측정 환경이 다른 시간은 구분한다. 후보 최고점은 개별 원문·코드와 후속 결과를 다시 찾는다.
 
 조회할 수 있었던 정정과 반론, 공식 저장소의 현재 버전에서 모든 신·구 방법을 동일 조건으로 매긴 단일 순위는 확인되지 않았다. 사전논문은 저자 보고로 표시한다. [17단계](17-plan.md)의 원리와 가까운 표본 실측, 자동 선택, 다중 커널, 회귀, 투영에는 선례가 있다. 이들을 조합했다는 사실만으로 세계 최초를 주장하지 않는다.
+
+### 배포 버전 확인
+
+[대조 코드](../../src/mrs/versions18.py) · [64개 파일의 배포 번호와 크기](../../results/12-18/18/version_check.csv) · [메모리 한도 보조 실험](18-memory-plan.md) · [검산 범위](18-checks.md)
+
+[TIGER 환경 파일](https://github.com/johannfaouzi/TIGER/blob/1a48aacfdade93fa6b30b90d6f3a40b0dd1762c8/requirements.txt)이 지정한 aeon 1.6.0의 [배포 번호](https://github.com/aeon-toolkit/aeon/blob/b694b1c03c0a753cc844dcb9ee357d77ca6bda6b/aeon/datasets/tsc_datasets.py)와 [불러오기 코드](https://github.com/aeon-toolkit/aeon/blob/b694b1c03c0a753cc844dcb9ee357d77ca6bda6b/aeon/datasets/_data_loaders.py)를 [자료 목록](../../src/mrs/sources.py)과 대조했다. 여기서 1.6.0은 자료 버전 확인용이다. 직접 실행한 MR-Hydra는 1.3.0이다.
+
+* 주 평가 30종 중 29종과 보조 2종에서 파일의 배포 번호와 메타데이터가 일치한다. BenzeneConcentration은 [이전 배포](https://zenodo.org/records/18498580)와 [사용한 배포](https://zenodo.org/records/23060100)의 크기가 다르다. 점수 비교에서 제외하고 값·행·정답의 일치 여부를 따로 확인한다.
+* [TIGER의 로더](https://github.com/johannfaouzi/TIGER/blob/1a48aacfdade93fa6b30b90d6f3a40b0dd1762c8/src/experiments/common.py)는 길이와 결측을 정리한 파일을 우선한다. 이 설정을 적용하면 단변량 8종 모두 파일명도 일치한다. TS-ICL은 기본 파일을 부르므로 두 별칭을 같은 판본으로 간주하지 않는다. 어느 경우도 저자 컴퓨터의 실제 파일 해시까지 확인한 것은 아니다.
