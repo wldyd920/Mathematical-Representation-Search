@@ -1,14 +1,26 @@
 # 18단계 평가 자료 읽기
 
-[연구 목차](../../../research/12-18/README.md) · [판정 기준](../../../research/12-18/18-plan.md) · [재현 명령](../../../src/mrs/reproduce.md) · [사용법](../../../src/mrs/README.md)
+[결론](../../../research/12-18/18.md) · [연구 목차](../../../research/12-18/README.md) · [판정 기준](../../../research/12-18/18-plan.md) · [재현 명령](../../../src/mrs/reproduce.md) · [사용법](../../../src/mrs/README.md)
 
 ## 채점 전 공개한 기록
 
 * [원래 분할의 예측과 측정](https://github.com/wldyd920/Mathematical-Representation-Search/tree/271a340/results/12-18/18) · 주 평가 30종과 보조 2종, 시험 48,438건. [예측표](predictions.csv)와 [실행표](commitments.csv)는 서로 다른 단위다.
 * [128건씩 처리한 비교 모델](https://github.com/wldyd920/Mathematical-Representation-Search/tree/a609cf4/results/12-18/18) · 원본과 대조한 2종 및 메모리 한도에 걸린 9종. [처리 기록](batch_log.csv) · [예측](batch_predictions.csv)
 * [회귀 배열을 덜 복사한 검산](https://github.com/wldyd920/Mathematical-Representation-Search/tree/1339916/results/12-18/18) · 32종에 적용해 31종을 완료했다. [처리 기록](storage_log.csv) · [예측](storage_predictions.csv)
+* [큰 행렬을 나눈 검산](https://github.com/wldyd920/Mathematical-Representation-Search/tree/8a98733/results/12-18/18) · 12종 중 11종 완료. [원기록](block_log.csv) · [사례별 예측](block_predictions.csv)
 
-### 어떤 파일에 무엇이 있나?
+## 채점 후 읽을 표
+
+| 질문 | 파일 |
+|---|---|
+| 어느 식을 골랐나? | [과제별 주 결과](test_comparison.csv) · [모든 방법](test_metrics.csv) · [집계](summary.csv) · [대응 차이와 구간](contrasts.csv) |
+| 어떤 정보를 더해야 유용한가? | [예상과 실제](forecast.csv) · [예측 오차](forecast_summary.csv) · [비교 구간](forecast_contrasts.csv) · [시간 오차](forecast_timing.csv) |
+| 빨라졌나? | [비용](cost.csv) · [여덟 식 실행 대비](search_cost.csv) · [실행 순서](order_checks.csv) · [시간비 범위](timing_checks.csv) |
+| 어떤 경우에 달라지나? | [입력 크기 등](sensitivity.csv) · [수식 요소](fixed_effects.csv) · [중복](identity.csv) · [중복 제외 결과](identity_summary.csv) |
+| 메모리 제한의 영향은? | [축소 또는 배치](memory_pairs.csv) · [저장 방식](storage_agreement.csv) · [행렬 분할](block_agreement.csv) · [전체 훈련 기준 29종](available_summary.csv) |
+| 공개표의 최댓값은? | [기본 성적](test_public.csv) · [참고값 포함](all_public.csv) · [자료별 최대](leader_check.csv) · [반복 분할 차이](split_summary.csv) |
+
+### 채점 전 어떤 파일을 고정했나?
 
 | 파일 | 읽는 법 |
 |---|---|

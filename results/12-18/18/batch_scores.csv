@@ -1,0 +1,6 @@
+dataset,pool,group,role,train,test,hit,accuracy,mrs,difference,agreement,full_mrh,seconds,mrs_seconds
+HandOutlines,sealed,hand-bones,control-univariate,1000,370,353,95.40540541,94.59459459,-0.8108108108,1,95.40540541,175.1850391,52.8755393
+MindReading,sealed,MindReading,control-multivariate,727,653,356,54.51761103,54.51761103,3.126388037e-13,1,54.51761103,28.974986,13.9950245
+MixedShapesRegularTrain,sealed,shapes,stopped,500,2425,2382,98.22680412,97.40206186,-0.824742268,,,163.4449118,5.8267375
+TactileTextureRecognition,sealed,TactileTextureRecognition,stopped,1586,681,680,99.85315712,100,0.1468428781,,,421.696022,108.2118818
+StarLightCurves,oracle,StarLightCurves,stopped,1000,8236,8083,98.14230209,98.21515299,0.07285089849,,,417.3268699,15.2600547

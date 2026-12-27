@@ -1,0 +1,15 @@
+dataset,group,primary,ts_icl,extra_python,folds,different_class_count,python_set,python_order,python_test_order,java_set,java_order,java_test_order,file_zero
+HandOutlines,hand-bones,tiger,shape,False,29,0,29,29,0,0,0,0,True
+MixedShapesRegularTrain,shapes,tiger,shape,False,29,0,29,29,0,0,0,0,True
+Colposcopy,Colposcopy,tiger,absent,False,29,0,29,29,0,0,0,0,True
+Covid3Month_disc,Covid3Month_disc,tiger,absent,False,29,0,29,29,0,0,0,0,True
+KeplerLightCurves,KeplerLightCurves,tiger,absent,False,29,0,29,29,0,0,0,0,True
+MelbournePedestrian_nmv,melbourne,tiger,different-n_train,False,29,0,29,29,0,0,0,0,True
+PLAID_eq,PLAID_eq,tiger,alias,False,29,0,29,29,0,0,0,0,True
+Tools,Tools,tiger,absent,False,29,0,29,29,0,0,0,0,True
+DuckDuckGeese,DuckDuckGeese,python,shape,False,29,0,29,29,29,0,0,0,
+EigenWorms,worms,python,shape,False,29,0,29,29,29,0,0,0,
+FaceDetection,Face,python,shape,False,29,0,29,29,29,0,0,0,
+MotorImagery,MotorImagery,python,shape,False,29,0,29,29,29,0,0,0,
+PEMS-SF,PEMS-SF,python,shape,False,29,0,29,29,29,0,0,0,
+PenDigits,PenDigits,python,shape,False,29,0,29,29,29,0,0,0,
