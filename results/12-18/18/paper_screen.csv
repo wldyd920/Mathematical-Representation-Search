@@ -1,0 +1,400 @@
+category,source,blob,row,dataset,alias,method,value,units,reported_pct,screen_over_mrs
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),DA-Net,48.9,percent,48.9,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),TapNet,48.9,percent,48.9,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),OC-CNN,41.4,percent,41.4,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),XCM,43.5,percent,43.5,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),ShapeNet,87.8,percent,87.8,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),ConvTran,59.3,percent,59.3,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),FCN,54.7,percent,54.7,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),FCN+GTA,56.5,percent,56.5,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),FCN+TPS,70.2,percent,70.2,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),FCN+TPS+PE,62.6,percent,62.6,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),ResNet,50.6,percent,50.6,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),ResNet+GTA,55.0,percent,55,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),ResNet+TPS,59.5,percent,59.5,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),ResNet+TPS+PE,53.4,percent,53.4,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),InceptionTime,76.3,percent,76.3,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),InceptionTime+GTA,84.0,percent,84,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),InceptionTime+TPS,93.9,percent,93.9,False
+Convolutional,Abbasi2024TPS,4ece3b8826aeabaeb612881596fe1f64a6af4575,8,EigenWorms,EigenWorms (EW),InceptionTime+TPS+PE,95.4,percent,95.4,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,RNN,0.57,fraction,57,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,GRU,0.5,fraction,50,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,LSTM,0.66,fraction,66,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,MTEX,0.57,fraction,57,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,CNN,0.9,fraction,90,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,ResNet,0.92,fraction,92,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,InceptionT,0.82,fraction,82,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,cCNN,0.71,fraction,71,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,cResNet,0.92,fraction,92,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,cInceptionT,0.73,fraction,73,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,dCNN,0.92,fraction,92,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,dResNet,0.92,fraction,92,False
+Convolutional,Boniol2022dCAM,1d0a21a0f80009271d697d004ddacffafb43644b,22,EigenWorms,EigenWorms,dInceptionT,0.81,fraction,81,False
+Convolutional,Fauvel2021XCM,3a7b9b76c0f7c44ec1305aef5386be653cd5c643,8,EigenWorms,Eigen Worms,XC,43.5,percent,43.5,False
+Convolutional,Fauvel2021XCM,3a7b9b76c0f7c44ec1305aef5386be653cd5c643,8,EigenWorms,Eigen Worms,XC_Seq,45.0,percent,45,False
+Convolutional,Fauvel2021XCM,3a7b9b76c0f7c44ec1305aef5386be653cd5c643,8,EigenWorms,Eigen Worms,MC,41.9,percent,41.9,False
+Convolutional,Fauvel2021XCM,3a7b9b76c0f7c44ec1305aef5386be653cd5c643,8,EigenWorms,Eigen Worms,MF,80.9,percent,80.9,False
+Convolutional,Fauvel2021XCM,3a7b9b76c0f7c44ec1305aef5386be653cd5c643,8,EigenWorms,Eigen Worms,WM,89.0,percent,89,False
+Convolutional,Fauvel2021XCM,3a7b9b76c0f7c44ec1305aef5386be653cd5c643,8,EigenWorms,Eigen Worms,ED,55.0,percent,55,False
+Convolutional,Fauvel2021XCM,3a7b9b76c0f7c44ec1305aef5386be653cd5c643,8,EigenWorms,Eigen Worms,DWI,60.3,percent,60.3,False
+Convolutional,Fauvel2021XCM,3a7b9b76c0f7c44ec1305aef5386be653cd5c643,8,EigenWorms,Eigen Worms,DWD,61.8,percent,61.8,False
+Convolutional,Fauvel2021XCM,3a7b9b76c0f7c44ec1305aef5386be653cd5c643,8,EigenWorms,Eigen Worms,ED_n,54.9,percent,54.9,False
+Convolutional,Fauvel2021XCM,3a7b9b76c0f7c44ec1305aef5386be653cd5c643,8,EigenWorms,Eigen Worms,DWD_n,61.8,percent,61.8,False
+Convolutional,Foumani2021DisjointCNN,c8eba4576ee62f564b23e184e6a1c481c3abeff5,7,EigenWorms,EW,Disjoint-CNN,59.34,percent,59.34,False
+Convolutional,Foumani2021DisjointCNN,c8eba4576ee62f564b23e184e6a1c481c3abeff5,7,EigenWorms,EW,InceptionTime,19.7,percent,19.7,False
+Convolutional,Foumani2021DisjointCNN,c8eba4576ee62f564b23e184e6a1c481c3abeff5,7,EigenWorms,EW,ResNet,45.45,percent,45.45,False
+Convolutional,Foumani2021DisjointCNN,c8eba4576ee62f564b23e184e6a1c481c3abeff5,7,EigenWorms,EW,TapNet,21,percent,21,False
+Convolutional,Foumani2021DisjointCNN,c8eba4576ee62f564b23e184e6a1c481c3abeff5,7,EigenWorms,EW,MLSTM,50.4,percent,50.4,False
+Convolutional,Foumani2021DisjointCNN,c8eba4576ee62f564b23e184e6a1c481c3abeff5,7,EigenWorms,EW,ROCKET,90.69,percent,90.69,False
+Convolutional,Foumani2021DisjointCNN,c8eba4576ee62f564b23e184e6a1c481c3abeff5,7,EigenWorms,EW,CIF,90.34,percent,90.34,False
+Convolutional,Foumani2021DisjointCNN,c8eba4576ee62f564b23e184e6a1c481c3abeff5,7,EigenWorms,EW,HIVE-COTE,78.33,percent,78.33,False
+Convolutional,Foumani2021DisjointCNN,c8eba4576ee62f564b23e184e6a1c481c3abeff5,7,EigenWorms,EW,STC,65.61,percent,65.61,False
+Convolutional,Foumani2021DisjointCNN,c8eba4576ee62f564b23e184e6a1c481c3abeff5,7,EigenWorms,EW,DTW D,64.59,percent,64.59,False
+Convolutional,IsmailFawaz2025LITETime,2ad264ca4725192858acdbbab2ba9aac55365dc0,21,EigenWorms,EigenWorms,LITEMVTime,93.89,percent,93.89,False
+Convolutional,IsmailFawaz2025LITETime,2ad264ca4725192858acdbbab2ba9aac55365dc0,21,EigenWorms,EigenWorms,LITETime,95.42,percent,95.42,False
+Convolutional,IsmailFawaz2025LITETime,2ad264ca4725192858acdbbab2ba9aac55365dc0,21,EigenWorms,EigenWorms,ConvTran,59.34,percent,59.34,False
+Convolutional,IsmailFawaz2025LITETime,2ad264ca4725192858acdbbab2ba9aac55365dc0,21,EigenWorms,EigenWorms,InceptionTime,52.67,percent,52.67,False
+Convolutional,IsmailFawaz2025LITETime,2ad264ca4725192858acdbbab2ba9aac55365dc0,21,EigenWorms,EigenWorms,Disjoint-CNN,59.34,percent,59.34,False
+Convolutional,IsmailFawaz2025LITETime,2ad264ca4725192858acdbbab2ba9aac55365dc0,21,EigenWorms,EigenWorms,FCN,41.98,percent,41.98,False
+Convolutional,IsmailFawaz2025LITETime,2ad264ca4725192858acdbbab2ba9aac55365dc0,21,EigenWorms,EigenWorms,ResNet,41.98,percent,41.98,False
+Convolutional,uea_30_datasets_accuracy_table_conv_25plus,723cf01ea115bfae42cb26c88f225c942f86e494,8,EigenWorms,EigenWorms,Disjoint-CNN,59.34,percent,59.34,False
+Convolutional,uea_30_datasets_accuracy_table_conv_25plus,723cf01ea115bfae42cb26c88f225c942f86e494,8,EigenWorms,EigenWorms,XCM,43.5,percent,43.5,False
+Convolutional,uea_30_datasets_accuracy_table_conv_25plus,723cf01ea115bfae42cb26c88f225c942f86e494,8,EigenWorms,EigenWorms,TPS (IT+TPS+PE),95.4,percent,95.4,False
+Convolutional,uea_30_datasets_accuracy_table_conv_25plus,723cf01ea115bfae42cb26c88f225c942f86e494,8,EigenWorms,EigenWorms,LITEMVTime,93.89,percent,93.89,False
+Deep Other,Gao2024FDNet,11b60f5d1ebb64329d8c14cb788a8c47486f2fd0,6,EigenWorms,EigenWorms,MCTNet,0.702,fraction,70.2,False
+Deep Other,Gao2024FDNet,11b60f5d1ebb64329d8c14cb788a8c47486f2fd0,6,EigenWorms,EigenWorms,TapNet,0.489,fraction,48.9,False
+Deep Other,Gao2024FDNet,11b60f5d1ebb64329d8c14cb788a8c47486f2fd0,6,EigenWorms,EigenWorms,ShapeNet,0.878,fraction,87.8,False
+Deep Other,Gao2024FDNet,11b60f5d1ebb64329d8c14cb788a8c47486f2fd0,6,EigenWorms,EigenWorms,MLSTM-FCN,0.504,fraction,50.4,False
+Deep Other,Gao2024FDNet,11b60f5d1ebb64329d8c14cb788a8c47486f2fd0,6,EigenWorms,EigenWorms,WEASEL+MUSE,0.89,fraction,89,False
+Deep Other,Gao2024FDNet,11b60f5d1ebb64329d8c14cb788a8c47486f2fd0,6,EigenWorms,EigenWorms,NS,0.878,fraction,87.8,False
+Deep Other,Gao2024FDNet,11b60f5d1ebb64329d8c14cb788a8c47486f2fd0,6,EigenWorms,EigenWorms,MiniRocket,0.954,fraction,95.4,False
+Deep Other,Gao2024FDNet,11b60f5d1ebb64329d8c14cb788a8c47486f2fd0,6,EigenWorms,EigenWorms,ED-1NN,0.55,fraction,55,False
+Deep Other,Gao2024FDNet,11b60f5d1ebb64329d8c14cb788a8c47486f2fd0,6,EigenWorms,EigenWorms,DTW-INN-I,0.603,fraction,60.3,False
+Deep Other,Gao2024FDNet,11b60f5d1ebb64329d8c14cb788a8c47486f2fd0,6,EigenWorms,EigenWorms,DTW-INN-D,0.618,fraction,61.8,False
+Deep Other,Gao2024FDNet,11b60f5d1ebb64329d8c14cb788a8c47486f2fd0,6,EigenWorms,EigenWorms,FDNet,0.733,fraction,73.3,False
+Deep Other,Jeong2024DECM,dc497820bd1d0793a406c58835e8f0ea35c7c0b1,8,EigenWorms,EigenWorms,EDI,0.549,fraction,54.9,False
+Deep Other,Jeong2024DECM,dc497820bd1d0793a406c58835e8f0ea35c7c0b1,8,EigenWorms,EigenWorms,DTWD,0.618,fraction,61.8,False
+Deep Other,Jeong2024DECM,dc497820bd1d0793a406c58835e8f0ea35c7c0b1,8,EigenWorms,EigenWorms,MLSTM-FCNs,0.504,fraction,50.4,False
+Deep Other,Jeong2024DECM,dc497820bd1d0793a406c58835e8f0ea35c7c0b1,8,EigenWorms,EigenWorms,WEASEL+MUSE,0.89,fraction,89,False
+Deep Other,Jeong2024DECM,dc497820bd1d0793a406c58835e8f0ea35c7c0b1,8,EigenWorms,EigenWorms,NS,0.878,fraction,87.8,False
+Deep Other,Jeong2024DECM,dc497820bd1d0793a406c58835e8f0ea35c7c0b1,8,EigenWorms,EigenWorms,TapNet,0.489,fraction,48.9,False
+Deep Other,Jeong2024DECM,dc497820bd1d0793a406c58835e8f0ea35c7c0b1,8,EigenWorms,EigenWorms,ShapeNet,0.878,fraction,87.8,False
+Deep Other,Jeong2024DECM,dc497820bd1d0793a406c58835e8f0ea35c7c0b1,8,EigenWorms,EigenWorms,TST,0.748,fraction,74.8,False
+Deep Other,Jeong2024DECM,dc497820bd1d0793a406c58835e8f0ea35c7c0b1,8,EigenWorms,EigenWorms,TS2Vec,0.847,fraction,84.7,False
+Deep Other,Jeong2024DECM,dc497820bd1d0793a406c58835e8f0ea35c7c0b1,8,EigenWorms,EigenWorms,ODE-RGRU,0.847,fraction,84.7,False
+Deep Other,Kim2023FEAT,37fa8869021a0c85f78c5ec66e98dd6b0498724a,8,EigenWorms,EigenWorms,FEAT,0.811,fraction,81.1,False
+Deep Other,Kim2023FEAT,37fa8869021a0c85f78c5ec66e98dd6b0498724a,8,EigenWorms,EigenWorms,TS2Vec,0.847,fraction,84.7,False
+Deep Other,Kim2023FEAT,37fa8869021a0c85f78c5ec66e98dd6b0498724a,8,EigenWorms,EigenWorms,T-Loss,0.84,fraction,84,False
+Deep Other,Kim2023FEAT,37fa8869021a0c85f78c5ec66e98dd6b0498724a,8,EigenWorms,EigenWorms,TNC,0.84,fraction,84,False
+Deep Other,Kim2023FEAT,37fa8869021a0c85f78c5ec66e98dd6b0498724a,8,EigenWorms,EigenWorms,TS-TCC,0.779,fraction,77.9,False
+Deep Other,Kim2023FEAT,37fa8869021a0c85f78c5ec66e98dd6b0498724a,8,EigenWorms,EigenWorms,TST,0.748,fraction,74.8,False
+Deep Other,Kim2023FEAT,37fa8869021a0c85f78c5ec66e98dd6b0498724a,8,EigenWorms,EigenWorms,DTW,0.618,fraction,61.8,False
+Deep Other,Li2021ShapeNet,e26807c34619b8115cbd318bab41e57129f7f50f,8,EigenWorms,EigenWorms,EDI,0.549,fraction,54.9,False
+Deep Other,Li2021ShapeNet,e26807c34619b8115cbd318bab41e57129f7f50f,8,EigenWorms,EigenWorms,DTWD,0.618,fraction,61.8,False
+Deep Other,Li2021ShapeNet,e26807c34619b8115cbd318bab41e57129f7f50f,8,EigenWorms,EigenWorms,MLSTM-FCNs,0.504,fraction,50.4,False
+Deep Other,Li2021ShapeNet,e26807c34619b8115cbd318bab41e57129f7f50f,8,EigenWorms,EigenWorms,WEASEL+MUSE,0.89,fraction,89,False
+Deep Other,Li2021ShapeNet,e26807c34619b8115cbd318bab41e57129f7f50f,8,EigenWorms,EigenWorms,NS,0.878,fraction,87.8,False
+Deep Other,Li2021ShapeNet,e26807c34619b8115cbd318bab41e57129f7f50f,8,EigenWorms,EigenWorms,TapNet,0.489,fraction,48.9,False
+Deep Other,Li2021ShapeNet,e26807c34619b8115cbd318bab41e57129f7f50f,8,EigenWorms,EigenWorms,ShapeNet,0.878,fraction,87.8,False
+Deep Other,Li2026WaveState,d1ae5667b8ca0104eff4431a0bcf8b87cccd5fb2,3,EigenWorms,EigenWorms,ConvTran,0.593,fraction,59.3,False
+Deep Other,Li2026WaveState,d1ae5667b8ca0104eff4431a0bcf8b87cccd5fb2,3,EigenWorms,EigenWorms,WaveState,0.708,fraction,70.8,False
+Deep Other,Liang2025TCFNet,c0857e8dc5fefc50d01e9a572c266af21ee15b89,7,EigenWorms,EigenWorms,ED-1NN,0.55,fraction,55,False
+Deep Other,Liang2025TCFNet,c0857e8dc5fefc50d01e9a572c266af21ee15b89,7,EigenWorms,EigenWorms,DTW,0.618,fraction,61.8,False
+Deep Other,Liang2025TCFNet,c0857e8dc5fefc50d01e9a572c266af21ee15b89,7,EigenWorms,EigenWorms,DTW-1NN-I,0.603,fraction,60.3,False
+Deep Other,Liang2025TCFNet,c0857e8dc5fefc50d01e9a572c266af21ee15b89,7,EigenWorms,EigenWorms,DTW-1NN-D,0.618,fraction,61.8,False
+Deep Other,Liang2025TCFNet,c0857e8dc5fefc50d01e9a572c266af21ee15b89,7,EigenWorms,EigenWorms,FCN,0.4198,fraction,41.98,False
+Deep Other,Liang2025TCFNet,c0857e8dc5fefc50d01e9a572c266af21ee15b89,7,EigenWorms,EigenWorms,Disjoint-CNN,0.5934,fraction,59.34,False
+Deep Other,Liang2025TCFNet,c0857e8dc5fefc50d01e9a572c266af21ee15b89,7,EigenWorms,EigenWorms,IT,0.53,fraction,53,False
+Deep Other,Liang2025TCFNet,c0857e8dc5fefc50d01e9a572c266af21ee15b89,7,EigenWorms,EigenWorms,ResNet,0.4198,fraction,41.98,False
+Deep Other,Liang2025TCFNet,c0857e8dc5fefc50d01e9a572c266af21ee15b89,7,EigenWorms,EigenWorms,TapNet,0.489,fraction,48.9,False
+Deep Other,Liang2025TCFNet,c0857e8dc5fefc50d01e9a572c266af21ee15b89,7,EigenWorms,EigenWorms,TST,0.4503,fraction,45.03,False
+Deep Other,Liang2025TCFNet,c0857e8dc5fefc50d01e9a572c266af21ee15b89,7,EigenWorms,EigenWorms,TCFNet,0.6556,fraction,65.56,False
+Deep Other,Lin2025RFACL,c38be81b82d4470ef6fe464dda816dbb452dbe0d,4,EigenWorms,EigenWorms,BYOL,60.31,percent,60.31,False
+Deep Other,Lin2025RFACL,c38be81b82d4470ef6fe464dda816dbb452dbe0d,4,EigenWorms,EigenWorms,GTN,49.12,percent,49.12,False
+Deep Other,Lin2025RFACL,c38be81b82d4470ef6fe464dda816dbb452dbe0d,4,EigenWorms,EigenWorms,TS-TCC,57.58,percent,57.58,False
+Deep Other,Lin2025RFACL,c38be81b82d4470ef6fe464dda816dbb452dbe0d,4,EigenWorms,EigenWorms,Disjoint,41.98,percent,41.98,False
+Deep Other,Lin2025RFACL,c38be81b82d4470ef6fe464dda816dbb452dbe0d,4,EigenWorms,EigenWorms,TS2Vec,80.15,percent,80.15,False
+Deep Other,Lin2025RFACL,c38be81b82d4470ef6fe464dda816dbb452dbe0d,4,EigenWorms,EigenWorms,MF-Net,45.83,percent,45.83,False
+Deep Other,Lin2025RFACL,c38be81b82d4470ef6fe464dda816dbb452dbe0d,4,EigenWorms,EigenWorms,TodyNet,42.92,percent,42.92,False
+Deep Other,Lin2025RFACL,c38be81b82d4470ef6fe464dda816dbb452dbe0d,4,EigenWorms,EigenWorms,Time-MIL,35.32,percent,35.32,False
+Deep Other,Lin2025RFACL,c38be81b82d4470ef6fe464dda816dbb452dbe0d,4,EigenWorms,EigenWorms,FCSTGNN,59.54,percent,59.54,False
+Deep Other,Lin2025RFACL,c38be81b82d4470ef6fe464dda816dbb452dbe0d,4,EigenWorms,EigenWorms,TS-GAC,65.25,percent,65.25,False
+Deep Other,Lin2025RFACL,c38be81b82d4470ef6fe464dda816dbb452dbe0d,4,EigenWorms,EigenWorms,RFACL,71.62,percent,71.62,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,UnNorm_EDI,0.550,fraction,55,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,UnNorm_DTWI,0.603,fraction,60.3,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,UnNorm_DTWD,0.618,fraction,61.8,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,Norm_EDI,0.549,fraction,54.9,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,Norm_DTWD,0.618,fraction,61.8,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,MLSTM-FCN,0.504,fraction,50.4,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,WEASEL+MUSE,0.890,fraction,89,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,TapNet,0.489,fraction,48.9,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,ShapeNet,0.878,fraction,87.8,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,TS2Vec_supervised,0.840,fraction,84,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,MICOS,0.901,fraction,90.1,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,TST,0.748,fraction,74.8,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,TS-TCC,0.779,fraction,77.9,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,TNC,0.840,fraction,84,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,T-Loss,0.840,fraction,84,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,TS2Vec_selfsupervised,0.847,fraction,84.7,False
+Deep Other,Liu2024DSDCLNet,c61065f0b2a1878315fcda07d34412b408bd3c26,9,EigenWorms,EigenWorms,DSDCLNet,0.856,fraction,85.6,False
+Deep Other,Wang2023WHEN,4ea14abf50454d38965f35eba75c4c9169205a91,8,EigenWorms,EigenWorms,DTWD,0.618,fraction,61.8,False
+Deep Other,Wang2023WHEN,4ea14abf50454d38965f35eba75c4c9169205a91,8,EigenWorms,EigenWorms,WEASEL+MUSE,0.89,fraction,89,False
+Deep Other,Wang2023WHEN,4ea14abf50454d38965f35eba75c4c9169205a91,8,EigenWorms,EigenWorms,TapNet,0.824,fraction,82.4,False
+Deep Other,Wang2023WHEN,4ea14abf50454d38965f35eba75c4c9169205a91,8,EigenWorms,EigenWorms,LCEM,0.527,fraction,52.7,False
+Deep Other,Wang2023WHEN,4ea14abf50454d38965f35eba75c4c9169205a91,8,EigenWorms,EigenWorms,CMFMTS+RF,0.885,fraction,88.5,False
+Deep Other,Wang2023WHEN,4ea14abf50454d38965f35eba75c4c9169205a91,8,EigenWorms,EigenWorms,mWDN,0.817,fraction,81.7,False
+Deep Other,Wang2023WHEN,4ea14abf50454d38965f35eba75c4c9169205a91,8,EigenWorms,EigenWorms,TST,0.794,fraction,79.4,False
+Deep Other,Wang2023WHEN,4ea14abf50454d38965f35eba75c4c9169205a91,8,EigenWorms,EigenWorms,MINIROCKET,0.962,fraction,96.2,False
+Deep Other,Wang2023WHEN,4ea14abf50454d38965f35eba75c4c9169205a91,8,EigenWorms,EigenWorms,WaveAtt,0.863,fraction,86.3,False
+Deep Other,Wang2023WHEN,4ea14abf50454d38965f35eba75c4c9169205a91,8,EigenWorms,EigenWorms,DTWAtt,0.901,fraction,90.1,False
+Deep Other,Wang2023WHEN,4ea14abf50454d38965f35eba75c4c9169205a91,8,EigenWorms,EigenWorms,WHEN,0.893,fraction,89.3,False
+Deep Other,Wen2024VQShape,3572fe2f35c78abca49f2bc1cfd1c1c4e3c9bd6b,9,EigenWorms,EigenWorms,DTW,0.618,fraction,61.8,False
+Deep Other,Wen2024VQShape,3572fe2f35c78abca49f2bc1cfd1c1c4e3c9bd6b,9,EigenWorms,EigenWorms,STRF,0.672,fraction,67.2,False
+Deep Other,Wen2024VQShape,3572fe2f35c78abca49f2bc1cfd1c1c4e3c9bd6b,9,EigenWorms,EigenWorms,DLinear,0.321,fraction,32.1,False
+Deep Other,Wen2024VQShape,3572fe2f35c78abca49f2bc1cfd1c1c4e3c9bd6b,9,EigenWorms,EigenWorms,Autoformer,0.504,fraction,50.4,False
+Deep Other,Wen2024VQShape,3572fe2f35c78abca49f2bc1cfd1c1c4e3c9bd6b,9,EigenWorms,EigenWorms,TS-TCC,0.779,fraction,77.9,False
+Deep Other,Wen2024VQShape,3572fe2f35c78abca49f2bc1cfd1c1c4e3c9bd6b,9,EigenWorms,EigenWorms,TST,0.618,fraction,61.8,False
+Deep Other,Wen2024VQShape,3572fe2f35c78abca49f2bc1cfd1c1c4e3c9bd6b,9,EigenWorms,EigenWorms,T-Rep,0.884,fraction,88.4,False
+Deep Other,Wen2024VQShape,3572fe2f35c78abca49f2bc1cfd1c1c4e3c9bd6b,9,EigenWorms,EigenWorms,TS2Vec,0.847,fraction,84.7,False
+Deep Other,Wen2024VQShape,3572fe2f35c78abca49f2bc1cfd1c1c4e3c9bd6b,9,EigenWorms,EigenWorms,MOMENT,0.809,fraction,80.9,False
+Deep Other,Wen2024VQShape,3572fe2f35c78abca49f2bc1cfd1c1c4e3c9bd6b,9,EigenWorms,EigenWorms,UniTS,0.710,fraction,71,False
+Deep Other,Wen2024VQShape,3572fe2f35c78abca49f2bc1cfd1c1c4e3c9bd6b,9,EigenWorms,EigenWorms,VQShape,0.603,fraction,60.3,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,Existing_SOTA,0.749,fraction,74.9,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,Best_DTW,0.517,fraction,51.7,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,Best_DTWN,0.618,fraction,61.8,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,Best_EDN,0.55,fraction,55,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,LCEM,0.527,fraction,52.7,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,XGBM,0.55,fraction,55,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,RFM,1,fraction,100,True
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,WM,0.89,fraction,89,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,CBOSS,0.511,fraction,51.1,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,MLCN,0.33,fraction,33,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,RISE,0.626,fraction,62.6,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,TSF,0.712,fraction,71.2,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,TapNet,0.489,fraction,48.9,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,MF,0.809,fraction,80.9,False
+Deep Other,Xiao2021RTFN,f6c47fa6baccd6527665bda1d00aa6894705400a,8,EigenWorms,EigenWorms,Ours,0.685,fraction,68.5,False
+Deep Other,Yuan2025Contrastive,2c892ed37bafcf733f3372198505ce4a46884640,16,EigenWorms,EW,RTF,0.855,fraction,85.5,False
+Deep Other,Yuan2025Contrastive,2c892ed37bafcf733f3372198505ce4a46884640,16,EigenWorms,EW,ED,0.549,fraction,54.9,False
+Deep Other,Yuan2025Contrastive,2c892ed37bafcf733f3372198505ce4a46884640,16,EigenWorms,EW,M-FCN,0.504,fraction,50.4,False
+Deep Other,Yuan2025Contrastive,2c892ed37bafcf733f3372198505ce4a46884640,16,EigenWorms,EW,MUSE,0.890,fraction,89,False
+Deep Other,Yuan2025Contrastive,2c892ed37bafcf733f3372198505ce4a46884640,16,EigenWorms,EW,TapNet,0.489,fraction,48.9,False
+Deep Other,Yuan2025Contrastive,2c892ed37bafcf733f3372198505ce4a46884640,16,EigenWorms,EW,ShapeNet,0.878,fraction,87.8,False
+Deep Other,Yuan2025Contrastive,2c892ed37bafcf733f3372198505ce4a46884640,16,EigenWorms,EW,Rocket,0.863,fraction,86.3,False
+Deep Other,Yuan2025Contrastive,2c892ed37bafcf733f3372198505ce4a46884640,16,EigenWorms,EW,THAT,0.592,fraction,59.2,False
+Deep Other,Yuan2025Contrastive,2c892ed37bafcf733f3372198505ce4a46884640,16,EigenWorms,EW,SVP-T,0.802,fraction,80.2,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,GAT-g,86.3,percent,86.3,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,GAT-v1,84.7,percent,84.7,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,GAT-v2,84.0,percent,84,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,SVP-T,92.3,percent,92.3,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,RL,90.8,percent,90.8,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,MR,96.2,percent,96.2,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,Rocket,86.3,percent,86.3,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,SN,87.8,percent,87.8,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,TN,48.9,percent,48.9,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,SRL,87.8,percent,87.8,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,WM,89,percent,89,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,MF,50.4,percent,50.4,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,DTWD,61.8,percent,61.8,False
+Deep Other,Yue2025TVNet,28d0e6b6eed7e670995aba2ed903915d20177424,9,EigenWorms,EW,EDI,54.9,percent,54.9,False
+Deep Other,Zhang2024CTNet,eb6b9441cfa259d4f53840a5afa2dd05a6cdf94c,9,EigenWorms,EigenWorms,TS2Vec,0.847,fraction,84.7,False
+Deep Other,Zhang2024CTNet,eb6b9441cfa259d4f53840a5afa2dd05a6cdf94c,9,EigenWorms,EigenWorms,TNC,0.840,fraction,84,False
+Deep Other,Zhang2024CTNet,eb6b9441cfa259d4f53840a5afa2dd05a6cdf94c,9,EigenWorms,EigenWorms,TS-TCC,0.779,fraction,77.9,False
+Deep Other,Zhang2024CTNet,eb6b9441cfa259d4f53840a5afa2dd05a6cdf94c,9,EigenWorms,EigenWorms,TST,0.748,fraction,74.8,False
+Deep Other,Zhang2024CTNet,eb6b9441cfa259d4f53840a5afa2dd05a6cdf94c,9,EigenWorms,EigenWorms,TapNet,0.489,fraction,48.9,False
+Deep Other,Zhang2024CTNet,eb6b9441cfa259d4f53840a5afa2dd05a6cdf94c,9,EigenWorms,EigenWorms,MICOS,0.901,fraction,90.1,False
+Deep Other,Zhang2024CTNet,eb6b9441cfa259d4f53840a5afa2dd05a6cdf94c,9,EigenWorms,EigenWorms,DKN,0.628,fraction,62.8,False
+Deep Other,Zhang2024CTNet,eb6b9441cfa259d4f53840a5afa2dd05a6cdf94c,9,EigenWorms,EigenWorms,Formertime,0.618,fraction,61.8,False
+Deep Other,Zhang2024CTNet,eb6b9441cfa259d4f53840a5afa2dd05a6cdf94c,9,EigenWorms,EigenWorms,FEAT,0.811,fraction,81.1,False
+Deep Other,Zhang2024CTNet,eb6b9441cfa259d4f53840a5afa2dd05a6cdf94c,9,EigenWorms,EigenWorms,CTNet,0.840,fraction,84,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,DTWD,0.618,fraction,61.8,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,ED,0.549,fraction,54.9,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,MLSTM-FCNs,0.504,fraction,50.4,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,MiniRocket,0.79,fraction,79,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,NS,0.878,fraction,87.8,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,Rocket,0.65,fraction,65,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,ShapeNet,0.878,fraction,87.8,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,TARNet,0.42,fraction,42,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,TNC,0.84,fraction,84,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,TS-TCC,0.779,fraction,77.9,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,TS2Vec,0.847,fraction,84.7,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,TST,0.72,fraction,72,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,TapNet,0.489,fraction,48.9,False
+Foundation,Chowdhury2022TARNet,4fe4700b33da111e3d22a7d94efa7e4a9a4e8fd8,9,EigenWorms,EigenWorms,WEASEL-MUSE,0.89,fraction,89,False
+Foundation,Karmarti2024LPTM,34c58c3e42bd12993a4e36880f7ba45346e1006a,9,EigenWorms,EigenWorms,Autoformer,0.62,fraction,62,False
+Foundation,Karmarti2024LPTM,34c58c3e42bd12993a4e36880f7ba45346e1006a,9,EigenWorms,EigenWorms,CRT,0.79,fraction,79,False
+Foundation,Karmarti2024LPTM,34c58c3e42bd12993a4e36880f7ba45346e1006a,9,EigenWorms,EigenWorms,Informer,0.49,fraction,49,False
+Foundation,Karmarti2024LPTM,34c58c3e42bd12993a4e36880f7ba45346e1006a,9,EigenWorms,EigenWorms,LPTM,0.94,fraction,94,False
+Foundation,Karmarti2024LPTM,34c58c3e42bd12993a4e36880f7ba45346e1006a,9,EigenWorms,EigenWorms,SimMTM,0.82,fraction,82,False
+Foundation,Karmarti2024LPTM,34c58c3e42bd12993a4e36880f7ba45346e1006a,9,EigenWorms,EigenWorms,TARNet,0.89,fraction,89,False
+Foundation,Karmarti2024LPTM,34c58c3e42bd12993a4e36880f7ba45346e1006a,9,EigenWorms,EigenWorms,TS-TCC,0.77,fraction,77,False
+Foundation,Karmarti2024LPTM,34c58c3e42bd12993a4e36880f7ba45346e1006a,9,EigenWorms,EigenWorms,TS2Vec,0.84,fraction,84,False
+Foundation,Karmarti2024LPTM,34c58c3e42bd12993a4e36880f7ba45346e1006a,9,EigenWorms,EigenWorms,TST,0.72,fraction,72,False
+Foundation,Karmarti2024LPTM,34c58c3e42bd12993a4e36880f7ba45346e1006a,9,EigenWorms,EigenWorms,TimesNet,0.73,fraction,73,False
+Foundation,Liu2024TimesURL,afd4d491f0e6dfee945f0fceeea2cfc67c9fa9d2,8,EigenWorms,EigenWorms,TimesURL,0.870,fraction,87,False
+Foundation,Liu2024TimesURL,afd4d491f0e6dfee945f0fceeea2cfc67c9fa9d2,8,EigenWorms,EigenWorms,InfoTS,0.733,fraction,73.3,False
+Foundation,Liu2024TimesURL,afd4d491f0e6dfee945f0fceeea2cfc67c9fa9d2,8,EigenWorms,EigenWorms,TS2Vec,0.847,fraction,84.7,False
+Foundation,Liu2024TimesURL,afd4d491f0e6dfee945f0fceeea2cfc67c9fa9d2,8,EigenWorms,EigenWorms,T-Loss,0.840,fraction,84,False
+Foundation,Liu2024TimesURL,afd4d491f0e6dfee945f0fceeea2cfc67c9fa9d2,8,EigenWorms,EigenWorms,TNC,0.840,fraction,84,False
+Foundation,Liu2024TimesURL,afd4d491f0e6dfee945f0fceeea2cfc67c9fa9d2,8,EigenWorms,EigenWorms,TS-TCC,0.779,fraction,77.9,False
+Foundation,Liu2024TimesURL,afd4d491f0e6dfee945f0fceeea2cfc67c9fa9d2,8,EigenWorms,EigenWorms,TST,0.748,fraction,74.8,False
+Foundation,Liu2024TimesURL,afd4d491f0e6dfee945f0fceeea2cfc67c9fa9d2,8,EigenWorms,EigenWorms,DTW,0.618,fraction,61.8,False
+Foundation,Yue2022TS2Vec2,8ab3d566f905427ea547eba9cd6cb89513054b97,8,EigenWorms,EigenWorms,TS2Vec,0.847,fraction,84.7,False
+Foundation,Yue2022TS2Vec2,8ab3d566f905427ea547eba9cd6cb89513054b97,8,EigenWorms,EigenWorms,T-Loss,0.84,fraction,84,False
+Foundation,Yue2022TS2Vec2,8ab3d566f905427ea547eba9cd6cb89513054b97,8,EigenWorms,EigenWorms,TNC,0.84,fraction,84,False
+Foundation,Yue2022TS2Vec2,8ab3d566f905427ea547eba9cd6cb89513054b97,8,EigenWorms,EigenWorms,TS-TCC,0.779,fraction,77.9,False
+Foundation,Yue2022TS2Vec2,8ab3d566f905427ea547eba9cd6cb89513054b97,8,EigenWorms,EigenWorms,TST,0.748,fraction,74.8,False
+Foundation,Yue2022TS2Vec2,8ab3d566f905427ea547eba9cd6cb89513054b97,8,EigenWorms,EigenWorms,DTW,0.618,fraction,61.8,False
+MachineLearning,Bahri2022RT,a52a344f76c05565c75a5232357f1eaccaea0dbf,7,EigenWorms,EigenWorms,ST,0.5344,fraction,53.44,False
+MachineLearning,Bahri2022RT,a52a344f76c05565c75a5232357f1eaccaea0dbf,7,EigenWorms,EigenWorms,RT_100,0.5878,fraction,58.78,False
+MachineLearning,Bahri2022RT,a52a344f76c05565c75a5232357f1eaccaea0dbf,7,EigenWorms,EigenWorms,RT_50,0.5954,fraction,59.54,False
+MachineLearning,Bahri2022RT,a52a344f76c05565c75a5232357f1eaccaea0dbf,7,EigenWorms,EigenWorms,RT_20,0.6031,fraction,60.31,False
+MachineLearning,Bahri2022RT,a52a344f76c05565c75a5232357f1eaccaea0dbf,7,EigenWorms,EigenWorms,RT_10,0.6031,fraction,60.31,False
+MachineLearning,Bahri2022RT,a52a344f76c05565c75a5232357f1eaccaea0dbf,7,EigenWorms,EigenWorms,RT_5,0.5573,fraction,55.73,False
+MachineLearning,Bahri2022RT,a52a344f76c05565c75a5232357f1eaccaea0dbf,7,EigenWorms,EigenWorms,RT_1,0.5267000000000001,fraction,52.67,False
+MachineLearning,Bahri2022RT,a52a344f76c05565c75a5232357f1eaccaea0dbf,7,EigenWorms,EigenWorms,RT_0_1,0.45799999999999996,fraction,45.8,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,CMFM_C5B,0.847,fraction,84.7,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,CMFM_RF,0.895,fraction,89.5,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,CMFM_SVM,0.847,fraction,84.7,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,CMFM_1NN_ED,0.779,fraction,77.9,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,LCEM,0.527,fraction,52.7,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,XGBM,0.55,fraction,55,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,RFM,1.0,fraction,100,True
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,MLSTM_FCN,0.809,fraction,80.9,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,WEASEL_MUSE,0.89,fraction,89,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,ED_1NN,0.55,fraction,55,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,DTW_1NN_I,0.603,fraction,60.3,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,DTW_1NN_D,0.618,fraction,61.8,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,ED_1NN_NORM,0.5489999999999999,fraction,54.9,False
+MachineLearning,Baldan2021CMFMTS,b56fdac38667a66c7240de762e5f8881d344e126,8,EigenWorms,EigenWorms,DTW_1NN_D_NORM,0.618,fraction,61.8,False
+MachineLearning,CIF_accuracy,2f167a5ae7e26d7aca9cba438aa997c6657841b4,8,EigenWorms,EigenWorms,CIF_accuracy,0.916030534351145,fraction,91.6030534351,False
+MachineLearning,DTW-D_accuracy,f0566768122c11fa3af0b8f5c0c8aecd5d161945,8,EigenWorms,EigenWorms,DTW-D_accuracy,0.6183206106870229,fraction,61.8320610687,False
+MachineLearning,Feremans2022PETSC,8e5ee33520551b16bba7bfde02a494934d025241,8,EigenWorms,EigenWorms,MR-PETSC,0.771,fraction,77.1,False
+MachineLearning,Feremans2022PETSC,8e5ee33520551b16bba7bfde02a494934d025241,8,EigenWorms,EigenWorms,1-NN-ED,0.55,fraction,55,False
+MachineLearning,Feremans2022PETSC,8e5ee33520551b16bba7bfde02a494934d025241,8,EigenWorms,EigenWorms,1-NN-DTWI,0.55,fraction,55,False
+MachineLearning,Feremans2022PETSC,8e5ee33520551b16bba7bfde02a494934d025241,8,EigenWorms,EigenWorms,1-NN-DTWD,0.618,fraction,61.8,False
+MachineLearning,HC1_accuracy,9b111ae030f11810e26d6aec17889afc74a8a55f,8,EigenWorms,EigenWorms,HC1_accuracy,0.6335877862595419,fraction,63.358778626,False
+MachineLearning,HC2_accuracy,547d62b1fb0273f5cbdbaeacae9cd1abd534ccb3,8,EigenWorms,EigenWorms,HC2_accuracy,0.9465648854961832,fraction,94.6564885496,False
+MachineLearning,Spinnato2024BORF,84fc5e871c64617a028f72963c826817ec29bd0c,43,EigenWorms,EigenWorms,BORF,0.870,fraction,87,False
+MachineLearning,Spinnato2024BORF,84fc5e871c64617a028f72963c826817ec29bd0c,43,EigenWorms,EigenWorms,DRCIF,0.931,fraction,93.1,False
+MachineLearning,Spinnato2024BORF,84fc5e871c64617a028f72963c826817ec29bd0c,43,EigenWorms,EigenWorms,HYDRA,0.985,fraction,98.5,False
+MachineLearning,Spinnato2024BORF,84fc5e871c64617a028f72963c826817ec29bd0c,43,EigenWorms,EigenWorms,IT,0.725,fraction,72.5,False
+MachineLearning,Spinnato2024BORF,84fc5e871c64617a028f72963c826817ec29bd0c,43,EigenWorms,EigenWorms,MINIROCKET,0.939,fraction,93.9,False
+MachineLearning,Spinnato2024BORF,84fc5e871c64617a028f72963c826817ec29bd0c,43,EigenWorms,EigenWorms,MRHYDRA,0.962,fraction,96.2,False
+MachineLearning,Spinnato2024BORF,84fc5e871c64617a028f72963c826817ec29bd0c,43,EigenWorms,EigenWorms,MRSQM,0.809,fraction,80.9,False
+MachineLearning,Spinnato2024BORF,84fc5e871c64617a028f72963c826817ec29bd0c,43,EigenWorms,EigenWorms,RDST,0.908,fraction,90.8,False
+MachineLearning,Spinnato2024BORF,84fc5e871c64617a028f72963c826817ec29bd0c,43,EigenWorms,EigenWorms,ROCKET,0.916,fraction,91.6,False
+MachineLearning,Spinnato2024BORF,84fc5e871c64617a028f72963c826817ec29bd0c,43,EigenWorms,EigenWorms,RSTSF,0.954,fraction,95.4,False
+MachineLearning,Spinnato2024BORF,84fc5e871c64617a028f72963c826817ec29bd0c,43,EigenWorms,EigenWorms,ST,0.779,fraction,77.9,False
+MachineLearning,Spinnato2024BORF,84fc5e871c64617a028f72963c826817ec29bd0c,43,EigenWorms,EigenWorms,W+MUSE,0.947,fraction,94.7,False
+Transformer,Du2025MDFormer,019a5cad767016751d5787d03fd0117e6c78253c,8,EigenWorms,EigenWorms,ED,0.549,fraction,54.9,False
+Transformer,Du2025MDFormer,019a5cad767016751d5787d03fd0117e6c78253c,8,EigenWorms,EigenWorms,MLSTM-FCNs,0.504,fraction,50.4,False
+Transformer,Du2025MDFormer,019a5cad767016751d5787d03fd0117e6c78253c,8,EigenWorms,EigenWorms,WEASEL+MUSE,0.89,fraction,89,False
+Transformer,Du2025MDFormer,019a5cad767016751d5787d03fd0117e6c78253c,8,EigenWorms,EigenWorms,ROCKET,0.65,fraction,65,False
+Transformer,Du2025MDFormer,019a5cad767016751d5787d03fd0117e6c78253c,8,EigenWorms,EigenWorms,ConvTran,0.593,fraction,59.3,False
+Transformer,Du2025MDFormer,019a5cad767016751d5787d03fd0117e6c78253c,8,EigenWorms,EigenWorms,DTW-D,0.618,fraction,61.8,False
+Transformer,Du2025MDFormer,019a5cad767016751d5787d03fd0117e6c78253c,8,EigenWorms,EigenWorms,TapNet,0.489,fraction,48.9,False
+Transformer,Du2025MDFormer,019a5cad767016751d5787d03fd0117e6c78253c,8,EigenWorms,EigenWorms,ShapeNet,0.878,fraction,87.8,False
+Transformer,Du2025MDFormer,019a5cad767016751d5787d03fd0117e6c78253c,8,EigenWorms,EigenWorms,TST,0.72,fraction,72,False
+Transformer,Du2025MDFormer,019a5cad767016751d5787d03fd0117e6c78253c,8,EigenWorms,EigenWorms,TARNet,0.42,fraction,42,False
+Transformer,Du2025MDFormer,019a5cad767016751d5787d03fd0117e6c78253c,8,EigenWorms,EigenWorms,MD-Former,0.901,fraction,90.1,False
+Transformer,Foumani2024ConvTran,d81c3f65cc77880a30fda0a020c15066f1c1043f,21,EigenWorms,EigenWorms,ConvTran,0.5934,fraction,59.34,False
+Transformer,Foumani2024ConvTran,d81c3f65cc77880a30fda0a020c15066f1c1043f,21,EigenWorms,EigenWorms,TST,0.4503,fraction,45.03,False
+Transformer,Foumani2024ConvTran,d81c3f65cc77880a30fda0a020c15066f1c1043f,21,EigenWorms,EigenWorms,InceptionTime,0.5267,fraction,52.67,False
+Transformer,Foumani2024ConvTran,d81c3f65cc77880a30fda0a020c15066f1c1043f,21,EigenWorms,EigenWorms,DisjointCNN,0.5934,fraction,59.34,False
+Transformer,Foumani2024ConvTran,d81c3f65cc77880a30fda0a020c15066f1c1043f,21,EigenWorms,EigenWorms,FCN,0.4198,fraction,41.98,False
+Transformer,Foumani2024ConvTran,d81c3f65cc77880a30fda0a020c15066f1c1043f,21,EigenWorms,EigenWorms,ResNet,0.4198,fraction,41.98,False
+Transformer,Le2024ShapeFormer,1cdfd539a650e4bfeb857894f88c6bf7ef3ad0b8,9,EigenWorms,EigenWorms,EDI,0.549,fraction,54.9,False
+Transformer,Le2024ShapeFormer,1cdfd539a650e4bfeb857894f88c6bf7ef3ad0b8,9,EigenWorms,EigenWorms,DTWD,0.618,fraction,61.8,False
+Transformer,Le2024ShapeFormer,1cdfd539a650e4bfeb857894f88c6bf7ef3ad0b8,9,EigenWorms,EigenWorms,WEASEL+MUSE,0.89,fraction,89,False
+Transformer,Le2024ShapeFormer,1cdfd539a650e4bfeb857894f88c6bf7ef3ad0b8,9,EigenWorms,EigenWorms,MiniRocket,0.962,fraction,96.2,False
+Transformer,Le2024ShapeFormer,1cdfd539a650e4bfeb857894f88c6bf7ef3ad0b8,9,EigenWorms,EigenWorms,LCEM,0.527,fraction,52.7,False
+Transformer,Le2024ShapeFormer,1cdfd539a650e4bfeb857894f88c6bf7ef3ad0b8,9,EigenWorms,EigenWorms,MLSTM-FCN,0.504,fraction,50.4,False
+Transformer,Le2024ShapeFormer,1cdfd539a650e4bfeb857894f88c6bf7ef3ad0b8,9,EigenWorms,EigenWorms,TapNet,0.489,fraction,48.9,False
+Transformer,Le2024ShapeFormer,1cdfd539a650e4bfeb857894f88c6bf7ef3ad0b8,9,EigenWorms,EigenWorms,ShapeNet,0.878,fraction,87.8,False
+Transformer,Le2024ShapeFormer,1cdfd539a650e4bfeb857894f88c6bf7ef3ad0b8,9,EigenWorms,EigenWorms,WHEN,0.893,fraction,89.3,False
+Transformer,Le2024ShapeFormer,1cdfd539a650e4bfeb857894f88c6bf7ef3ad0b8,9,EigenWorms,EigenWorms,ConvTran,0.593,fraction,59.3,False
+Transformer,Le2024ShapeFormer,1cdfd539a650e4bfeb857894f88c6bf7ef3ad0b8,9,EigenWorms,EigenWorms,SVP-T,0.925,fraction,92.5,False
+Transformer,Le2024ShapeFormer,1cdfd539a650e4bfeb857894f88c6bf7ef3ad0b8,9,EigenWorms,EigenWorms,ShapeFormer,0.925,fraction,92.5,False
+Transformer,Qiu2025CSTFormer,3f2476158c429e9014f62ffc8a876248fa88489b,8,EigenWorms,EigenWorms (EW),Base,48.9,percent,48.9,False
+Transformer,Qiu2025CSTFormer,3f2476158c429e9014f62ffc8a876248fa88489b,8,EigenWorms,EigenWorms (EW),DA-Net,48.9,percent,48.9,False
+Transformer,Qiu2025CSTFormer,3f2476158c429e9014f62ffc8a876248fa88489b,8,EigenWorms,EigenWorms (EW),Tap-Net,41.4,percent,41.4,False
+Transformer,Qiu2025CSTFormer,3f2476158c429e9014f62ffc8a876248fa88489b,8,EigenWorms,EigenWorms (EW),OC-CNN,43.5,percent,43.5,False
+Transformer,Qiu2025CSTFormer,3f2476158c429e9014f62ffc8a876248fa88489b,8,EigenWorms,EigenWorms (EW),XCM_SN,87.8,percent,87.8,False
+Transformer,Qiu2025CSTFormer,3f2476158c429e9014f62ffc8a876248fa88489b,8,EigenWorms,EigenWorms (EW),CSTFormer,95.7,percent,95.7,False
+Transformer,Tang2025Hformer,4814109fb9fbe18fad420cf1b85746b2b09ed1bb,8,EigenWorms,EigenWorm,TapNet,0.489,fraction,48.9,False
+Transformer,Tang2025Hformer,4814109fb9fbe18fad420cf1b85746b2b09ed1bb,8,EigenWorms,EigenWorm,ResNet,0.420,fraction,42,False
+Transformer,Tang2025Hformer,4814109fb9fbe18fad420cf1b85746b2b09ed1bb,8,EigenWorms,EigenWorm,FCN,0.420,fraction,42,False
+Transformer,Tang2025Hformer,4814109fb9fbe18fad420cf1b85746b2b09ed1bb,8,EigenWorms,EigenWorm,Disjoint-CNN,0.593,fraction,59.3,False
+Transformer,Tang2025Hformer,4814109fb9fbe18fad420cf1b85746b2b09ed1bb,8,EigenWorms,EigenWorm,IT,0.527,fraction,52.7,False
+Transformer,Tang2025Hformer,4814109fb9fbe18fad420cf1b85746b2b09ed1bb,8,EigenWorms,EigenWorm,TST,0.450,fraction,45,False
+Transformer,Tang2025Hformer,4814109fb9fbe18fad420cf1b85746b2b09ed1bb,8,EigenWorms,EigenWorm,DA-Net,0.489,fraction,48.9,False
+Transformer,Tang2025Hformer,4814109fb9fbe18fad420cf1b85746b2b09ed1bb,8,EigenWorms,EigenWorm,DKN,0.628,fraction,62.8,False
+Transformer,Tang2025Hformer,4814109fb9fbe18fad420cf1b85746b2b09ed1bb,8,EigenWorms,EigenWorm,ConvTran,0.593,fraction,59.3,False
+Transformer,Tang2025Hformer,4814109fb9fbe18fad420cf1b85746b2b09ed1bb,8,EigenWorms,EigenWorm,Hformer,0.867,fraction,86.7,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,HC2,0.946,fraction,94.6,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,ROCKET,0.870,fraction,87,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,Disjoint-CNN,0.593,fraction,59.3,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,FCN,0.419,fraction,41.9,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,ResNet,0.419,fraction,41.9,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,IT,0.526,fraction,52.6,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,TST,0.450,fraction,45,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,Auto-former,0.504,fraction,50.4,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,DLinear,0.321,fraction,32.1,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,Conv Tran,0.593,fraction,59.3,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,DKN,0.628,fraction,62.8,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,KATN,0.733,fraction,73.3,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,SupCon-TSC,0.885,fraction,88.5,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,RTF,0.855,fraction,85.5,False
+Transformer,Wei2025PatchMTSC,797945c005e39c2171baf925354e4f20eb234c0d,21,EigenWorms,EigenWorms,Patch MTSC,0.557,fraction,55.7,False
+Transformer,Wu2023MCTNet,50b3addedfb00144358ed9e45bc6fcc62401ac5f,7,EigenWorms,EigenWorms,MCTNet,0.702,fraction,70.2,False
+Transformer,Wu2023MCTNet,50b3addedfb00144358ed9e45bc6fcc62401ac5f,7,EigenWorms,EigenWorms,TapNet,0.489,fraction,48.9,False
+Transformer,Wu2023MCTNet,50b3addedfb00144358ed9e45bc6fcc62401ac5f,7,EigenWorms,EigenWorms,ShapeNet,0.878,fraction,87.8,False
+Transformer,Wu2023MCTNet,50b3addedfb00144358ed9e45bc6fcc62401ac5f,7,EigenWorms,EigenWorms,MLSTM-FCN,0.504,fraction,50.4,False
+Transformer,Wu2023MCTNet,50b3addedfb00144358ed9e45bc6fcc62401ac5f,7,EigenWorms,EigenWorms,WEASEL+MUSE,0.89,fraction,89,False
+Transformer,Wu2023MCTNet,50b3addedfb00144358ed9e45bc6fcc62401ac5f,7,EigenWorms,EigenWorms,NS,0.878,fraction,87.8,False
+Transformer,Wu2023MCTNet,50b3addedfb00144358ed9e45bc6fcc62401ac5f,7,EigenWorms,EigenWorms,MiniRocket,0.954,fraction,95.4,False
+Transformer,Wu2023MCTNet,50b3addedfb00144358ed9e45bc6fcc62401ac5f,7,EigenWorms,EigenWorms,ED-1NN,0.55,fraction,55,False
+Transformer,Wu2023MCTNet,50b3addedfb00144358ed9e45bc6fcc62401ac5f,7,EigenWorms,EigenWorms,DTW-1NN-I,0.603,fraction,60.3,False
+Transformer,Wu2023MCTNet,50b3addedfb00144358ed9e45bc6fcc62401ac5f,7,EigenWorms,EigenWorms,DTW-1NN-D,0.618,fraction,61.8,False
+Transformer,Wu2024MSTformer,544a0a5700b7905138b4351c079c152b2a6613f7,8,EigenWorms,EigenWorms,DA-Net,48.9,percent,48.9,False
+Transformer,Wu2024MSTformer,544a0a5700b7905138b4351c079c152b2a6613f7,8,EigenWorms,EigenWorms,Tap-Net,48.9,percent,48.9,False
+Transformer,Wu2024MSTformer,544a0a5700b7905138b4351c079c152b2a6613f7,8,EigenWorms,EigenWorms,OC-CNN,41.4,percent,41.4,False
+Transformer,Wu2024MSTformer,544a0a5700b7905138b4351c079c152b2a6613f7,8,EigenWorms,EigenWorms,XCM,43.5,percent,43.5,False
+Transformer,Wu2024MSTformer,544a0a5700b7905138b4351c079c152b2a6613f7,8,EigenWorms,EigenWorms,SN,87.8,percent,87.8,False
+Transformer,Wu2024MSTformer,544a0a5700b7905138b4351c079c152b2a6613f7,8,EigenWorms,EigenWorms,MSTformer,95.7,percent,95.7,False
+Transformer,Xiao2025KATN,0b6596762b917b88782e41acc4c25e32f4eeca76,8,EigenWorms,EW,VanTrans,0.618,fraction,61.8,False
+Transformer,Xiao2025KATN,0b6596762b917b88782e41acc4c25e32f4eeca76,8,EigenWorms,EW,SwinTrans,0.847,fraction,84.7,False
+Transformer,Xiao2025KATN,0b6596762b917b88782e41acc4c25e32f4eeca76,8,EigenWorms,EW,Linformer,0.489,fraction,48.9,False
+Transformer,Xiao2025KATN,0b6596762b917b88782e41acc4c25e32f4eeca76,8,EigenWorms,EW,FMLA,0.954,fraction,95.4,False
+Transformer,Xiao2025KATN,0b6596762b917b88782e41acc4c25e32f4eeca76,8,EigenWorms,EW,DualAggTrans,0.733,fraction,73.3,False
+Transformer,Xiao2025KATN,0b6596762b917b88782e41acc4c25e32f4eeca76,8,EigenWorms,EW,DualAttTrans,0.628,fraction,62.8,False
+Transformer,Xiao2025KATN,0b6596762b917b88782e41acc4c25e32f4eeca76,8,EigenWorms,EW,KATN,0.733,fraction,73.3,False
+Transformer,Zhang2024CTNet,981f363d2d76bfd066ec288dbeac929458acdf39,8,EigenWorms,EigenWorms,TS2Vec,0.847,fraction,84.7,False
+Transformer,Zhang2024CTNet,981f363d2d76bfd066ec288dbeac929458acdf39,8,EigenWorms,EigenWorms,TNC,0.840,fraction,84,False
+Transformer,Zhang2024CTNet,981f363d2d76bfd066ec288dbeac929458acdf39,8,EigenWorms,EigenWorms,TS-TCC,0.779,fraction,77.9,False
+Transformer,Zhang2024CTNet,981f363d2d76bfd066ec288dbeac929458acdf39,8,EigenWorms,EigenWorms,TST,0.748,fraction,74.8,False
+Transformer,Zhang2024CTNet,981f363d2d76bfd066ec288dbeac929458acdf39,8,EigenWorms,EigenWorms,TapNet,0.489,fraction,48.9,False
+Transformer,Zhang2024CTNet,981f363d2d76bfd066ec288dbeac929458acdf39,8,EigenWorms,EigenWorms,MICOS,0.901,fraction,90.1,False
+Transformer,Zhang2024CTNet,981f363d2d76bfd066ec288dbeac929458acdf39,8,EigenWorms,EigenWorms,DKN,0.628,fraction,62.8,False
+Transformer,Zhang2024CTNet,981f363d2d76bfd066ec288dbeac929458acdf39,8,EigenWorms,EigenWorms,Formertime,0.618,fraction,61.8,False
+Transformer,Zhang2024CTNet,981f363d2d76bfd066ec288dbeac929458acdf39,8,EigenWorms,EigenWorms,FEAT,0.811,fraction,81.1,False
+Transformer,Zhang2024CTNet,981f363d2d76bfd066ec288dbeac929458acdf39,8,EigenWorms,EigenWorms,CTNet,0.840,fraction,84,False
+Transformer,Zhang2024STIFormer,d218ad17c720e1c2607e2838c49c34b961675620,9,EigenWorms,EigenWorms,WEASEL+MUSE,0.89,fraction,89,False
+Transformer,Zhang2024STIFormer,d218ad17c720e1c2607e2838c49c34b961675620,9,EigenWorms,EigenWorms,MiniRocket,0.962,fraction,96.2,False
+Transformer,Zhang2024STIFormer,d218ad17c720e1c2607e2838c49c34b961675620,9,EigenWorms,EigenWorms,LCEM,0.527,fraction,52.7,False
+Transformer,Zhang2024STIFormer,d218ad17c720e1c2607e2838c49c34b961675620,9,EigenWorms,EigenWorms,Disjoint-CNN,0.593,fraction,59.3,False
+Transformer,Zhang2024STIFormer,d218ad17c720e1c2607e2838c49c34b961675620,9,EigenWorms,EigenWorms,ShapeNet,0.878,fraction,87.8,False
+Transformer,Zhang2024STIFormer,d218ad17c720e1c2607e2838c49c34b961675620,9,EigenWorms,EigenWorms,ConvTran,0.593,fraction,59.3,False
+Transformer,Zhang2024STIFormer,d218ad17c720e1c2607e2838c49c34b961675620,9,EigenWorms,EigenWorms,SVP-T,0.925,fraction,92.5,False
+Transformer,Zhang2024STIFormer,d218ad17c720e1c2607e2838c49c34b961675620,9,EigenWorms,EigenWorms,STIFormer,0.648,fraction,64.8,False
+Transformer,transformer_25plus_combined_results,788d92623a28582e7fc1965b029a2b8ec16cf084,8,EigenWorms,EigenWorms,MCTNet,0.702,fraction,70.2,False
+Transformer,transformer_25plus_combined_results,788d92623a28582e7fc1965b029a2b8ec16cf084,8,EigenWorms,EigenWorms,MDFormer,0.901,fraction,90.1,False
+Transformer,transformer_25plus_combined_results,788d92623a28582e7fc1965b029a2b8ec16cf084,8,EigenWorms,EigenWorms,ConvTran,0.5934,fraction,59.34,False
+Transformer,transformer_25plus_combined_results,788d92623a28582e7fc1965b029a2b8ec16cf084,8,EigenWorms,EigenWorms,ShapeFormer,0.925,fraction,92.5,False
+Transformer,transformer_25plus_combined_results,788d92623a28582e7fc1965b029a2b8ec16cf084,8,EigenWorms,EigenWorms,CSTFormer,0.9570000000000001,fraction,95.7,False
+Transformer,transformer_25plus_combined_results,788d92623a28582e7fc1965b029a2b8ec16cf084,8,EigenWorms,EigenWorms,Hformer,0.867,fraction,86.7,False
+Transformer,transformer_25plus_combined_results,788d92623a28582e7fc1965b029a2b8ec16cf084,8,EigenWorms,EigenWorms,PatchMTSC,0.557,fraction,55.7,False
+Transformer,transformer_25plus_combined_results,788d92623a28582e7fc1965b029a2b8ec16cf084,8,EigenWorms,EigenWorms,MSTformer,0.9570000000000001,fraction,95.7,False
+Transformer,transformer_25plus_combined_results,788d92623a28582e7fc1965b029a2b8ec16cf084,8,EigenWorms,EigenWorms,KATN,0.733,fraction,73.3,False
+Transformer,transformer_25plus_combined_results,788d92623a28582e7fc1965b029a2b8ec16cf084,8,EigenWorms,EigenWorms,STIFormer,0.648,fraction,64.8,False

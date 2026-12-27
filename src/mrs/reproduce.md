@@ -74,6 +74,7 @@ python src/mrs/performance18.py
 python src/mrs/extra_scores.py 18
 python src/mrs/supplement18.py
 python src/mrs/survey18.py
+python src/mrs/papers18.py
 python src/mrs/versions18.py values
 python src/mrs/support18.py
 python src/mrs/check_storage18.py score

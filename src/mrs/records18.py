@@ -37,9 +37,10 @@ def tables(board,q,summary,records):
         '[전체 기록](README.md) · [연구 결과](../research/12-18/18.md) · [판정 기준](../research/12-18/18-plan.md) · [원표](../results/12-18/18)','',
         '**원래 분할에서 추천기가 고른 식 한 개의 성적을 보여 주는 결과다.** 비교용으로 학습한 여덟 식 중 시험에서 잘 나온 식으로 바꾸지 않았다. 주 평가 30종과 앞선 연구에 노출된 보조 2종을 구분한다.','',
         '## 정확도','',
-        '자료명은 원본 배포 페이지로 연결된다. 공개 최고는 기본 분할에서 비교한 대조표에 별칭·외부 사전학습·이전 연구까지 포함한 [확장표](../results/12-18/18/all_public.csv)의 최대다. 조건이 다른 값도 포함한 참고치다. 세계 기록 판정은 [별도 검토](../research/12-18/18.md)를 따른다. 차이는 %p, 상대 변화는 차이를 상대 정확도로 나눈 백분율이다.','']
+        '자료명은 원본 배포 페이지로 연결된다. 비교표 최고는 기본 분할에서 별칭·외부 사전학습·이전 연구까지 포함한 [확장표](../results/12-18/18/all_public.csv)의 최대다. 조건이 다른 값도 포함한 참고치다. 세계 기록 판정은 [별도 검토](../research/12-18/18.md)를 따른다. 차이는 %p, 상대 변화는 차이를 상대 정확도로 나눈 백분율이다.','',
+        '**추가 문헌 확인** · EigenWorms는 [XEM 논문 표 7](https://arxiv.org/pdf/2005.03645#page=22)의 RFM 100%와 비교하면 **−0.76%p**다. 표에 적힌 +1.53%p는 아래에 사용한 비교표 안에서의 차이다. [자료와 판본 검토](../research/12-18/18-audit.md)','']
     for name,v in groups:
-        out+=['### '+name,'','| 자료 | 적중 / 시험 | MRS | 공개 최고 · 방법 | 차이 | 상대 변화 |',
+        out+=['### '+name,'','| 자료 | 적중 / 시험 | MRS | 비교표 최고 · 방법 | 차이 | 상대 변화 |',
                              '|---|---:|---:|---|---:|---:|']
         for r in v.itertuples():
             assert r.correct==q.loc[r.dataset,'mrs_correct']
@@ -65,7 +66,7 @@ def tables(board,q,summary,records):
         out.append(f'| {r.dataset} | {num(x.mrs_s)} | {num(x.mrh_s)} | {num(ratio,"배")} | '
                    f'{num(a,"%p",True)} | {num(saving,"",True)} |')
     out+=['','원본 MR-Hydra가 [메모리 제한](../results/12-18/18/exclusions.csv)에 걸린 경우 해당 값은 비워 두었다. '
-           '양쪽 훈련 사례 수를 줄인 결과와 128개씩 변환한 결과는 [보조 검사](../results/12-18/18/memory_pairs.csv)에서 확인할 수 있다. '
+           '양쪽 훈련 사례 수를 줄인 결과와 128개씩 변환한 결과는 [보조 검사](../results/12-18/18/memory_pairs.csv), 저장 방식을 바꿔 완주한 경우의 정확도는 [29종 비교](../results/12-18/18/available_scores.csv)에서 확인할 수 있다. '
            '각 시간은 실행별 합계를 낸 뒤 중앙값을 취했다. [반복별 시간과 메모리](../results/12-18/18/commitments.csv) · '
            '[보수적 속도비](../results/12-18/18/timing_checks.csv) · [전체 성적](../results/12-18/18/test_metrics.csv)','']
     return '\n'.join(out)

@@ -1,0 +1,2 @@
+dataset,method,article,reference,protocol_page,table,same_archive_split,train,test,reported_pct,mrs_pct,difference_pp,input_hash_confirmed,locally_reproduced
+EigenWorms,RFM,"Fauvel et al., XEM",https://arxiv.org/pdf/2005.03645v5#page=22,16,7,"author statement, counts match",128,131,100,99.236641221374,-0.763358778626,False,False

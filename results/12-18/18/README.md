@@ -20,6 +20,8 @@
 | 메모리 제한의 영향은? | [축소 또는 배치](memory_pairs.csv) · [저장 방식](storage_agreement.csv) · [행렬 분할](block_agreement.csv) · [전체 훈련 기준 29종](available_summary.csv) |
 | 공개표의 최댓값은? | [기본 성적](test_public.csv) · [참고값 포함](all_public.csv) · [자료별 최대](leader_check.csv) · [반복 분할 차이](split_summary.csv) |
 
+[추가 논문 대조](../../../research/12-18/18-audit.md) · [표 출처](survey_files.csv) · [원표 해시](survey_sha256.csv) · [이름 대조](paper_matches.csv) · [후보 수치](paper_screen.csv) · [원문에서 확인한 값](literature_check.csv) · [UCI와 행별 대조](pems_identity.csv) · [판본별 크기](version_comparison.csv)
+
 ### 채점 전 어떤 파일을 고정했나?
 
 | 파일 | 읽는 법 |

@@ -1,0 +1,3 @@
+dataset,partition,n,url,source_sha256,archive_sha256,same_row,same_label,max_difference,source_matches,projected_matches,zero_all,zero_selected,constant_selected
+PEMS-SF,TRAIN,267,https://archive.ics.uci.edu/static/public/204/pems+sf.zip,371d15048b5401026396d4587e5f9be79792e06d74f7a42a0ec84975e692147e,1f84939377b2c16ef0df6d135154bfcf684a76d86a4095b43900df75adf64f78,267,267,0,0,0,0,0,0
+PEMS-SF,TEST,173,https://archive.ics.uci.edu/static/public/204/pems+sf.zip,371d15048b5401026396d4587e5f9be79792e06d74f7a42a0ec84975e692147e,4f0306cc5943674a9b6531cff4d24e8e4c0360480ada8838bbf4015cdf26608b,173,173,0,79,79,0,0,0
