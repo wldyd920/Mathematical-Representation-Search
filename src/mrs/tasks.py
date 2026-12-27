@@ -18,7 +18,7 @@ from operators import labels
 
 FIXED = ('motif', 'blocks', 'wavelet')
 DEVELOPMENT = [*pd.read_csv(inputs.OUT/'history.csv').dataset.unique(),
-               *inputs.TASKS, *inputs.L, *POOLS['extra']]
+               *(d for d in inputs.TASKS if d!='Fungi'), *inputs.L, *POOLS['extra'], *POOLS['reserve']]
 OTHER = {d:p for p in ['probe','sealed','paper','oracle'] for d in POOLS[p]}
 assert len(DEVELOPMENT) == len(set(DEVELOPMENT)) == 150
 assert not set(DEVELOPMENT) & OTHER.keys()
@@ -116,7 +116,7 @@ def lines(p):
 
 def new(d, split='TRAIN', nchan=24, width=2048):
     """Reads per-example features. Only TRAIN returns labels."""
-    pool = OTHER.get(d,'extra')
+    pool = OTHER.get(d,'reserve' if d in POOLS['reserve'] else 'extra')
     p = _path(pool,d,split)
     a, b = [], []
     missing = 0
@@ -157,7 +157,7 @@ def training_loaders():
 def dev(d):
     if d not in DEVELOPMENT:
         raise ValueError('not a development task')
-    if d in POOLS['extra']:
+    if d in POOLS['extra'] or d in POOLS['reserve']:
         x,y,meta = new(d)
     elif d in inputs.TASKS or d in inputs.L:
         x,y,_ = raw(d,'TRAIN','sources' if d in inputs.TASKS else 'l_sources')

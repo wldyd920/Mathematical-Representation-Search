@@ -63,7 +63,12 @@ def features(key,x):
 def build(key,x,v):
     return average([gram(a,b).scale() for a,b in zip(features(key,x),features(key,v))])
 
-def summary_proxies(x):
+def summary_proxies(x,*,case_aligned=False):
+    """The default preserves the published 11K feature layout for replication.
+
+    New training and inference must both use case_aligned=True. Otherwise
+    the covariance approximation flattens two batches along the sample axis.
+    """
     z=units(x)
     dx=np.diff(z)
     sp=np.abs(np.fft.rfft(z,axis=-1))[...,1:]
@@ -78,10 +83,10 @@ def summary_proxies(x):
     def lags(a):
         return np.stack([(a[...,i:]*a[...,:-i]).mean(-1) for i in [1,2,4,8] if i<a.shape[-1]],axis=-1)
     return [coarse(x),coarse(z),coarse(z.cumsum(-1)),norms(x),coarse(sp),norms(np.diff(x)),
-            lags(z),np.stack([cc(z),cc(dx)]),cc(x-x.mean(-1,keepdims=True)),
+            lags(z),np.stack([cc(z),cc(dx)],axis=1 if case_aligned else 0),cc(x-x.mean(-1,keepdims=True)),
             rough(z-uniform_filter1d(z,5,axis=-1)),rough(np.diff(dx)),coarse(angle(x))]
 
-def sketch(x,y):
+def sketch(x,y,*,case_aligned=False):
     """No candidate bank construction, KRR fit, or validation set is needed here."""
     a=sample(y,80)
     z=limit_channels(x[a],10)
@@ -96,7 +101,7 @@ def sketch(x,y):
         u=u-u.mean();v=v-v.mean()
         return (u@v)/max(1.e-10,np.linalg.norm(u)*np.linalg.norm(v))
     rows=[]
-    for u in summary_proxies(z):
+    for u in summary_proxies(z,case_aligned=case_aligned):
         f=u.reshape(len(a),-1)
         f=(f-f.mean(0))/np.maximum(1e-12,f.std(0))
         g=(f@f.T)/f.shape[1]

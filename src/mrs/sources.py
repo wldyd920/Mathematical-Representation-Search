@@ -84,7 +84,7 @@ def fetch(meta):
 def prepare(pool):
     ref = catalogue()
     todo = [ref[d+'_'+part+'.ts'] for d in POOLS[pool]
-            for part in (['TRAIN'] if pool == 'extra' else ['TRAIN', 'TEST'])]
+            for part in (['TRAIN'] if pool in ('extra','reserve') else ['TRAIN', 'TEST'])]
     assert not any(set(POOLS[pool]) & set(v) for k, v in POOLS.items() if k != pool)
     with ThreadPoolExecutor(max_workers=3) as e:
         rows = list(e.map(fetch, todo))

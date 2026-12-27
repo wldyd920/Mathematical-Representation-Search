@@ -1,4 +1,7 @@
 {
+  "reserve": [
+    "AsphaltRegularityUni_eq"
+  ],
   "extra": [
     "CricketY",
     "CricketZ",
