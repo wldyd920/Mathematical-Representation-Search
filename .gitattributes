@@ -1,0 +1,4 @@
+# Stage 18 hashes use LF on every platform, including Windows.
+src/mrs/*.py text eol=lf
+src/mrs/*.json text eol=lf
+results/12-18/18/*.csv text eol=lf

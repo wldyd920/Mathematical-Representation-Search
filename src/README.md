@@ -1,6 +1,6 @@
 # MRS 재현 방법
 
-[17단계 통합 분류기 · 설치, 예제, 내 데이터에서 실행](mrs/README.md)
+[17단계 통합 분류기 · 설치, 예제, 내 데이터에서 실행](mrs/README.md) · [12–18 실험 재현과 독립 검산](mrs/reproduce.md)
 
 [11I–11L 수식 추천기 학습 및 재사용](prior/README.md)
 
