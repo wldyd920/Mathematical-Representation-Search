@@ -1,0 +1,17 @@
+method,group,attributes
+ROCKET,filter,convolution random dilation multiscale pooled linear threshold max
+MiniROCKET,filter,convolution fixed dilation multiscale pooled linear threshold
+MR,filter,convolution fixed dilation multiscale pooled linear threshold differences
+Hydra,filter,convolution random dilation multiscale pooled linear differences competition
+TSF,interval,random multiscale pooled tree ensemble moments
+CIF,interval,random multiscale pooled tree ensemble moments catch22
+DrCIF,interval,random multiscale pooled tree ensemble moments catch22 differences fourier
+QUANT,interval,fixed multiscale pooled tree ensemble differences fourier quantiles
+BOSS,dictionary,fourier symbolic histogram multiscale nearest ensemble
+TDE,dictionary,fourier symbolic histogram multiscale nearest ensemble bigram
+WEASEL-1,dictionary,fourier symbolic histogram multiscale linear bigram
+WEASEL-2,dictionary,fourier symbolic histogram multiscale linear differences dilation
+CNN,network,convolution learned pooled neural
+ResNet,network,convolution learned pooled neural residual
+InceptionTime,network,convolution learned pooled neural residual multiscale ensemble max
+H-InceptionTime,network,convolution learned pooled neural residual multiscale ensemble max fixed
