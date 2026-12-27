@@ -1,0 +1,5 @@
+dataset,second,third,correct,n,accuracy,errors_by_class,leading,weight,approx_train_acc
+IRDS-SAR,lag,blocks,16,33,48.48484848,0|17,quad(blocks),0.2389214082,96.33027523
+IRDS-SAR,lag,wavelet,6,33,18.18181818,0|27,lin(lag),0.2612585057,95.87155963
+IRDS-SAR,covariance,blocks,14,33,42.42424242,0|19,quad(blocks),0.2727564133,96.33027523
+IRDS-SAR,covariance,wavelet,4,33,12.12121212,0|29,lin(covariance),0.3198170244,95.87155963

@@ -1,5 +1,7 @@
 # 11I–11L · 수식을 먼저 추천하는 분류기
 
+> 여기는 과거 결과를 재현하는 구현이다. [표본 축 교정 결과](../../research/12-18/12-correction.md)를 확인해야 한다. 새 추천기에는 훈련·예측 모두 `case_aligned=True`를 적용한 [구현](../mrs/correction.py)과 [학습표](../../results/12-18/12/aligned_history.csv)를 쓴다.
+
 [연구 결과](../../research/11i-k/README.md) · [성능 개선 기록 · 정확도, 속도, 메모리](../../records/README.md)
 
 ## 내 데이터에 적용
