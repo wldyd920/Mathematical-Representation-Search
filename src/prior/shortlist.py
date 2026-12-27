@@ -5,24 +5,25 @@ from library import NAMES,sketch,build
 from compose import average,solve_grid,Fit,ALPHAS
 from mix import predict,fit_weights,detail
 
-def solve(formula,g,y):
+def solve(formula,g,y,params=None):
     loss,a,e,dual,mu=solve_grid(g.k,y,ALPHAS)
+    if params is not None:params[formula]=(dual,mu)
     return Fit(formula,'prior',a,loss,e,g.l@dual+mu)
 
-def views(name,g,y):
-    return [solve(tag+'('+name+')',kernel,y)
+def views(name,g,y,params=None):
+    return [solve(tag+'('+name+')',kernel,y,params)
             for tag,kernel in [('lin',g),('rad',g.rbf()),('cos',g.norm()),('quad',g.quad())]]
 
-def ensemble(bank,y,basic=None):
+def ensemble(bank,y,basic=None,params=None):
     candidates=[]
-    if basic is None:basic={k:views(k,g,y) for k,g in bank.items()}
+    if basic is None:basic={k:views(k,g,y,params) for k,g in bank.items()}
     ordered=sorted(bank,key=lambda k:(min(f.loss for f in basic[k]),k))
     for k in ordered:candidates.extend(basic[k])
     for count in sorted({2,3,len(ordered)}):
         group=ordered[:count]
-        candidates.extend(views('+'.join(group),average([bank[k] for k in group]),y))
+        candidates.extend(views('+'.join(group),average([bank[k] for k in group]),y,params))
     a,b=ordered[:2]
-    candidates.append(solve(a+'*'+b,bank[a].multiply(bank[b]).center(),y))
+    candidates.append(solve(a+'*'+b,bank[a].multiply(bank[b]).center(),y,params))
     w,_,gap=fit_weights(candidates,(.1,))['mix0.1']
     assert np.isfinite(w).all() and abs(w.sum()-1.)<1e-8
     return predict(candidates,w),candidates,w,gap
