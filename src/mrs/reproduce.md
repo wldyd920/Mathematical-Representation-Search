@@ -47,14 +47,14 @@ python src/mrs/sources.py sealed oracle
 python src/mrs/versions18.py
 python src/mrs/folds18.py
 python src/mrs/measure18.py system
-python src/mrs/measure18.py reference
+python src/mrs/recover18.py
 python src/mrs/batch18.py
 python src/mrs/lock18.py
 python src/mrs/lock18.py verify
 python src/mrs/batch18.py verify
 ```
 
-* [측정 코드](measure18.py)는 자료별 새 프로세스를 띄운다. system과 reference를 서로 다른 터미널에서 동시 실행해도 된다. 실제 측정은 동시 CPU 작업을 최대 두 개로 제한했다. 적합 전 작은 예제로 예열한다. 같은 시드 0의 반복 3회는 시간 변동을 측정한다. 고정된 식은 한 번씩 실행한다.
+* [측정 코드](measure18.py)는 자료별 새 프로세스를 띄운다. `recover18.py`는 원래 `measure18.py reference`를 자료별로 호출하고 축소 실행까지 중단되면 사유를 기록한 뒤 다음 자료로 넘어간다. `measure18.py system`과 `recover18.py`를 서로 다른 터미널에서 동시 실행해도 된다. 실제 측정은 동시 CPU 작업을 최대 두 개로 제한했다. 적합 전 작은 예제로 예열한다. 같은 시드 0의 반복 3회는 시간 변동을 측정한다. 고정된 식은 한 번씩 실행한다.
 * MR-Hydra와 추천기의 입력 행 및 순서는 같다. 9 GiB 작업 한도와 시스템 8 GiB 여유 공간을 보호한다. 중단된 자료는 [메모리 대조 규칙](../../research/12-18/18-memory-plan.md)을 적용한다. 장비에 따라 완주한 과제가 달라질 수 있다.
 * [원래 계획](../../research/12-18/18-plan.md)에서 시험 정답을 이용하기 전에 예측을 고정했다. 독립적인 재실험도 여기에서 파일 묶음과 커밋을 별도로 남겨야 결과를 보고 모델을 선택한 경우와 구별할 수 있다. 공개 평가에서 이미 본 시험 자료를 다시 실행한 것은 새 독립 검증으로 세지 않는다.
 

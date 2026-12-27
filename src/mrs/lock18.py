@@ -54,9 +54,24 @@ def lock(names):
                 issues.append(reason)
                 assert arm=='reference'
                 if len(x)>1536:
+                    from routing import subset
+                    ids=subset(y,1536,1704)
+                    secondary=file(d,'stop-limited.json')
+                    if secondary.exists():
+                        record=json.loads(secondary.read_text())
+                        assert record['dataset']==d and record['arm']=='reference' and record['limited']
+                        assert record['reason'] in ['9GiB-worker','8GiB-system-reserve']
+                        assert not result_file(d,'mrh',0,True).exists()
+                        issues.append(record)
                     for m in ['mrs','mrh']:
-                        q,p=load(result_file(d,m,0,True))
+                        src=result_file(d,m,0,True)
+                        if not src.exists() and secondary.exists():
+                            continue
+                        q,p=load(src)
                         assert q['limited'] and q['hash']==digest(p['pred'])
+                        assert q['dataset']==d and q['method']==m and q['fit']==len(ids)
+                        assert q['xhash']==digest(x[ids]) and q['yhash']==digest(y[ids])
+                        assert q['vhash']==info['vhash'] and p['pred'].shape==(len(v),)
                         preds[m+'_limited']=p['pred']
                         rows.append(q)
             for position,(m,r) in enumerate(order(arm,i)):
@@ -100,7 +115,7 @@ def lock(names):
     save(performance,'18/initialization')
     save(grids,'18/estimates','%.15g')
     save([dict(path='src/mrs/'+f,sha256=cal) for f,cal in (state|{x:hashes(HERE/x)[0] for x in
-                                ['measure18.py','lock18.py','cohorts.json']}).items()],'18/code')
+                                ['measure18.py','lock18.py','recover18.py','batch18.py','cohorts.json']}).items()],'18/code')
     save([dict(file=k+'.csv',sha256=hashes(PHASE/(k+'.csv'))[0]) for k in COMMIT],'18/sha256')
     verify()
 
