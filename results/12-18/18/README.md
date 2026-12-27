@@ -22,6 +22,8 @@
 
 [추가 논문 대조](../../../research/12-18/18-audit.md) · [표 출처](survey_files.csv) · [원표 해시](survey_sha256.csv) · [이름 대조](paper_matches.csv) · [후보 수치](paper_screen.csv) · [원문에서 확인한 값](literature_check.csv) · [UCI와 행별 대조](pems_identity.csv) · [판본별 크기](version_comparison.csv)
 
+[왜 추천이 뒤졌나?](../../../research/12-18/18-explanation.md) · [선택과 효과](decision_effects.csv) · [오차의 두 성분](error_parts.csv) · [자료별 순위](alignment_tasks.csv) · [임의 배정과 비교](alignment.csv) · [개발과 평가](alignment_effects.csv)
+
 ### 채점 전 어떤 파일을 고정했나?
 
 | 파일 | 읽는 법 |

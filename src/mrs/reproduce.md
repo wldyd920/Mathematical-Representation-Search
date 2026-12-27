@@ -21,6 +21,9 @@ python src/mrs/test18.py
 python src/mrs/test18_checks.py
 python src/mrs/test18_reports.py
 python src/mrs/splits18.py test
+python src/mrs/stability18.py test
+python src/mrs/test18_candidates.py
+python src/mrs/explain18.py test
 ```
 
 위 검사는 모의 입력을 사용한다. 기본 원자료 캐시는 시스템 임시 디렉터리의 `mrs-12-18`이다. `MRS_DATA`로 바꿀 수 있다. 구형 자료 로더는 별도의 임시 폴더를 쓴다. 파일 해시는 바이트 단위이고, 18단계 커밋한 코드와 표는 LF를 사용한다. 시험 라벨의 순서는 TRAIN의 소문자 문자열을 오름차순으로 정렬한 0부터의 번호다.
@@ -83,9 +86,14 @@ python src/mrs/duplicate18.py
 python src/mrs/pems18.py
 python src/mrs/check18.py
 python src/mrs/records18.py
+python src/mrs/explain18.py
+python src/mrs/specificity18.py
+python src/mrs/ceiling18.py
 ```
 
 기본 비교표는 [방법별 URL과 해시](../../results/12-18/references.csv)를 사용한다. 보완 자료는 저자 저장소에서 고정한 버전을 읽는다. 시험 건수로 만들 수 없는 점수와 자료 판본이 다른 값은 분리한다. 누락된 비교 모델을 0점으로 기록하지 않는다. [검산 기준](../../research/12-18/18-checks.md)을 참조한다. [입력 중복 감사](../../research/12-18/18-duplicates-plan.md)는 원자료 전체를 다시 읽고 PEMS-SF를 UCI 원본과 비교한다.
+
+주 결과 그림은 선택 사항이다. Matplotlib 3.8.4와 맑은 고딕 또는 Noto Sans CJK KR 등 한글 글꼴이 있을 때 `python src/mrs/figure18.py`로 재생성한다. [판정 규약](../../research/12-18/18-plan.md)과 [관측 후 분석](../../research/12-18/18-explanation-plan.md)을 구분한다.
 
 ### 같은 자료를 다시 나누는 경우
 
