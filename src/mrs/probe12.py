@@ -8,7 +8,7 @@ import json
 import psutil
 from collections import defaultdict
 
-STAGE=CACHE/'probe-v1'
+STAGE=CACHE/'probe-v2'
 STAGE.mkdir(exist_ok=True)
 LOCKED = ('mrs12','fixed','legacy','full')
 AUX = ('stop','corrected','pilot','random')

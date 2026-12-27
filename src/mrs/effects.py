@@ -105,6 +105,9 @@ def summarize():
             with np.load(path(d,seed),allow_pickle=False) as z:
                 keys = 'dataset group seed rows fit validation classes channels length fit_hash validation_hash seconds yhash xhash ytrain'.split()
                 meta = {k:z[k].item() for k in keys}
+                # Origin changes affect only grouped analyses, never the numerical task split.
+                from tasks import origin
+                meta['group']=origin(d)
                 tasks.append(meta)
                 y,p=z['truth'],z['predictions']
                 ok = (y==p).sum(1)

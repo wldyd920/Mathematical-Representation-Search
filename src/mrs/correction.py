@@ -91,6 +91,8 @@ def evaluate():
             rows.append(r)
             import json
             file.write_text(json.dumps(r))
+    for r in rows:
+        r['group']=origin(r['dataset'])
     df = save(rows,'12/layout_check')
     tests = []
     for tag,block in df.groupby('series'):

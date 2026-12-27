@@ -26,6 +26,15 @@ assert not set(DEVELOPMENT) & OTHER.keys()
 
 def origin(d):
     # Conservative groupings; group is not a claim of subject identity.
+    # Additional source relationships verified against UCR provenance audit 5b7a587.
+    if d in ('Chinatown','MelbournePedestrian_nmv','MelbournePedestrian'):
+        return 'melbourne'
+    if d in ('BME','UMD'):
+        return 'bell-generator'
+    if d in ('Car','Plane'):
+        return 'thakoor-silhouettes'
+    if d in ('BeetleFly','BirdChicken'):
+        return 'shapes'
     for alias, bits in {
         'hand-bones': ('Phalan','HandOutlines','BoneIntensities','BoneProb'),
         'kitchen': ('Kitchen','ScreenType','Refrigeration','ElectricDevices','ElectricDeviceDetection','Computers'),
