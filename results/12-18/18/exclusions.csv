@@ -1,0 +1,11 @@
+dataset,arm,reason,peak_mib,limited
+MixedShapesRegularTrain,reference,9GiB-worker,9245.558594,False
+FaceDetection,reference,9GiB-worker,9948.140625,False
+Locust2022,reference,9GiB-worker,9229.734375,False
+SpokenArabicDigits_eq,reference,9GiB-worker,9343.125,False
+TactileTextureRecognition,reference,9GiB-worker,9263.160156,False
+TactileTextureRecognition,reference,9GiB-worker,9387.46875,True
+UCIActivity,reference,9GiB-worker,9295.125,False
+WISDM,reference,9GiB-worker,9391.804688,False
+PenDigits,reference,9GiB-worker,9410.59375,False
+StarLightCurves,reference,9GiB-worker,9817.367188,False
