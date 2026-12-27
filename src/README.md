@@ -1,5 +1,7 @@
 # MRS 재현 방법
 
+[17단계 통합 분류기 · 설치, 예제, 내 데이터에서 실행](mrs/README.md)
+
 [11I–11L 수식 추천기 학습 및 재사용](prior/README.md)
 
 [11D–11H 시계열 수식 탐색기 훈련, 저장, 독립 검산](series/README.md)

@@ -2,7 +2,7 @@
 
 MRS는 데이터에 맞는 수식과 모델 구조를 미리 골라, 적은 실험으로 정확도 높은 모델을 설계하는 방법을 연구한다.
 
-**[성능 기록 · 정확도, 속도, 메모리](records/README.md)**　·　[직접 사용하기](src/prior/README.md)　·　[전체 연구 계획](research/overview.md#전체-연구-계획)
+**[성능 기록 · 정확도, 속도, 메모리](records/README.md)**　·　[직접 사용하기](src/mrs/README.md)　·　[전체 연구 계획](research/overview.md#전체-연구-계획)
 
 ## 주요 연구
 

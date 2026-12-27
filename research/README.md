@@ -4,7 +4,7 @@
 
 **11I–11L**　[수식 추천과 탐색 생략](11i-k/README.md) · [성능 개선 기록 · 정확도, 속도, 메모리](../records/README.md)
 
-[메인](../README.md) · [실험 재현](../src/README.md) · [통합 분류기 실행](../src/phase10/README.md)
+[메인](../README.md) · [실험 재현](../src/README.md) · [최신 분류기 실행](../src/mrs/README.md) · [10단계 구현](../src/phase10/README.md)
 
 **11D–11H**　[수식 탐색과 결합](11d-h/README.md) · [독립 평가](11d-h/g.md) · [뇌파 분류 검증](11d-h/eye.md) · [입력별 이전 실험](11d-h/h.md)
 
