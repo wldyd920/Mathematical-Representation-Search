@@ -4,7 +4,7 @@
 
 | 영역 | 과제 | 11C | 고정 11F | 비교 |
 |---|---:|---:|---:|---|
-| [다변량](../../results/11d-h/h_comparison.csv) | 4 | 97.682% | 97.681% | [공개 RDST](../../results/11d-h/h_summary.csv) 97.91% |
+| [다변량](../../results/11d-h/h_comparison.csv) | 4 | 97.682% | 97.681% | [공개 RDST](../../results/11d-h/h_summary.csv) 97.92% |
 | [단변량](../../results/11d-h/u_comparison.csv) | 4 | 68.42% | 72.19% | [11B 68.42%, HC2 77.26%](../../results/11d-h/u_summary.csv) |
 
 - 다변량은 3승 1패였고 평균 차이는 −0.002%p다. Cricket은 72개 중 하나만 틀렸다. CharacterTrajectories의 길이 보정판에서 99.44%를 기록했다. 길이를 보정한 2종은 공개본과 이름이 달라 참고로만 해석한다. 가장 긴 실행은 117초였고 최대 작업 집합은 약 1.11 GiB였다.

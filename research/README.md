@@ -2,6 +2,8 @@
 
 [메인](../README.md) · [실험 재현](../src/README.md) · [통합 분류기 실행](../src/phase10/README.md)
 
+**11D–11H**　[수식 탐색과 결합](11d-h/README.md) · [독립 평가](11d-h/g.md) · [뇌파 분류 검증](11d-h/eye.md) · [입력별 이전 실험](11d-h/h.md)
+
 **응용 연구**　[11B 주가 방향 예측 사전 계획](11b-stocks/plan.md) · [일별·주별 평가](11b-stocks/README.md)
 
 **두 번째 연구 주기**　[04B부터 11C까지 계획과 결과](cycle2/README.md) · [다변량 후속 연구](cycle2/11c-results.md)

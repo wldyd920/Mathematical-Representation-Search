@@ -75,7 +75,7 @@ def solve_grid(k,y,alphas):
         if best is None or cost<best[0]:best=cost,a,e,dual,offsets[i]
     return best
 
-def evaluate(bank,y,alphas=ALPHAS,temporal=True,audit=None):
+def evaluate(bank,y,alphas=ALPHAS,temporal=True,audit=None,coefficients=None):
     candidates_seen={}
     pool=[]
     pruned=0
@@ -87,6 +87,7 @@ def evaluate(bank,y,alphas=ALPHAS,temporal=True,audit=None):
             return candidates_seen[key]
         loss,a,e,dual,mu=solve_grid(g.k,y,grid)
         entry=Fit(name,group,a,loss,e,g.l@dual+mu)
+        if coefficients is not None:coefficients[name]=(dual,mu)
         if audit is not None:audit(entry,g)
         candidates_seen[key]=entry
         pool.append(entry)
