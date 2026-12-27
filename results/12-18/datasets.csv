@@ -108,7 +108,6 @@ CinCECGTorso,CinCECGTorso,development
 Computers,kitchen,development
 DistalPhalanxOutlineAgeGroup,hand-bones,development
 EOGHorizontalSignal,EOG,development
-Fungi,Fungi,development
 Lightning2,Lightning,development
 RefrigerationDevices,kitchen,development
 ToeSegmentation2,ToeSegmentation,development
@@ -149,6 +148,7 @@ UWaveGestureLibraryY,UWave,development
 UWaveGestureLibraryZ,UWave,development
 AsphaltObstaclesUni_eq,Asphalt,development
 BeijingPM25Quality_disc_nmv,Beijing,development
+AsphaltRegularityUni_eq,Asphalt,development
 SmallKitchenAppliances,kitchen,probe
 AconityMINIPrinterLarge_eq,Aconity,probe
 AconityMINIPrinterSmall_eq,Aconity,probe

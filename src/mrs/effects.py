@@ -126,7 +126,7 @@ def summarize():
 if __name__=='__main__':
     validate()
     for i,d in enumerate(DEVELOPMENT):
-        if d in POOLS['extra'] and not (RES/'extra_files.csv').exists():
+        if any(d in POOLS[pool] and not (RES/(pool+'_files.csv')).exists() for pool in ('extra','reserve')):
             print('waiting for extra files, resume later')
             break
         start = time.perf_counter()
