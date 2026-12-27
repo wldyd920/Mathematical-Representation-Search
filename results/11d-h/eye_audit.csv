@@ -1,0 +1,2 @@
+repeat,C,D,E,F,drop,kkt_max_err,check_count,subset_max_err,merged_max_err,wins,losses,paired_p,tn,fp,fn,tp,wilson_low,wilson_high
+-1,47.619047619,61.904761905,73.80952381,71.428571429,47.619047619,1.6648016299e-11,212,8.3266726847e-17,3.6747271892e-12,14,4,0.030883789062,13,8,4,17,0.56432790732,0.82832975374

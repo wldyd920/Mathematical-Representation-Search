@@ -1,0 +1,5 @@
+dataset,test,overlap,C,F,methods,incompatible_counts,alias,best,leaders,gap,rank,ties,gain
+ACSF1,100,0,86,88,8,0,False,95,H-InceptionTime,-7,8,0,2
+FiftyWords,455,0,81.098901099,83.296703297,8,0,False,85.714285714,MR-Hydra,-2.4175824173,4,3,2.197802198
+Phoneme,1896,0,29.641350211,33.333333333,8,0,False,38.713080169,QUANT,-5.3797468358,8,0,3.691983122
+PigAirwayPressure,208,0,76.923076923,84.134615385,8,0,False,98.076923077,HC2,-13.942307692,4,0,7.211538462

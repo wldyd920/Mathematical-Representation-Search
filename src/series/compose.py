@@ -75,7 +75,7 @@ def solve_grid(k,y,alphas):
         if best is None or cost<best[0]:best=cost,a,e,dual,offsets[i]
     return best
 
-def evaluate(bank,y,alphas=ALPHAS):
+def evaluate(bank,y,alphas=ALPHAS,temporal=True,audit=None):
     candidates_seen={}
     pool=[]
     pruned=0
@@ -87,6 +87,7 @@ def evaluate(bank,y,alphas=ALPHAS):
             return candidates_seen[key]
         loss,a,e,dual,mu=solve_grid(g.k,y,grid)
         entry=Fit(name,group,a,loss,e,g.l@dual+mu)
+        if audit is not None:audit(entry,g)
         candidates_seen[key]=entry
         pool.append(entry)
         return entry
@@ -95,16 +96,17 @@ def evaluate(bank,y,alphas=ALPHAS):
         radial=consider('rbf('+name+')',g.rbf(),family)
         return min(linear.loss,radial.loss)
     # D recipes are explicitly retained with their original grid.
-    for expr,kind,_ in candidates():
+    for expr,kind,_ in (candidates() if temporal else []):
         g=average([bank[j] for j in expr])
         consider(expr,g,'C' if kind=='base' else 'D',ALPHAS)
         consider('q('+expr+')',g.quad(),'C' if kind=='base' else 'D',ALPHAS)
-    base=min(pool,key=lambda z:z.loss)
-    baseline=min((z for z in pool if z.family=='C'),key=lambda z:z.loss)
+    base=min(pool,key=lambda z:z.loss,default=None)
+    baseline=min((z for z in pool if z.family=='C'),key=lambda z:z.loss,default=None)
     primitive=[]
     for name,g in bank.items():
         r=variants(name,g,'atom')
         q=consider('cos('+name+')',g.norm(),'atom')
+        if not temporal:consider('q('+name+')',g.quad(),'atom')
         primitive.append((min(r,q.loss),name))
     top=[n for _,n in sorted(primitive)[:5]]
     pairs=[]

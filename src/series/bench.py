@@ -1,7 +1,8 @@
 """Predict without access to held-out targets. Reuse the frozen rule across tasks."""
 from compose import atoms,extra,evaluate,data,np,pd,metric,OUT,time,save,hashlib
 from mix import fit_weights,predict,detail,peak
-from dataio import G,H
+from dataio import G,H,U
+from local import fit_score
 import sys,gc
 
 def overlap(x,v):
@@ -34,6 +35,9 @@ def benchmark(names,tag,out=None):
     for d in names:
         x,Y,v,t=data(d,tag)
         p,r,det=run_model(d,x,Y,v)
+        if tag=='u':
+            pred,_=fit_score(x[:,0],Y.argmax(1),v[:,0],'multi')
+            r['B']=100*(pred==t).mean()
         r.update({k:metric(z,t) for k,z in p.items()})
         rows.append(r);weights.extend(det)
         print(d,'C / F',round(r['C'],3),round(r['F'],3),r['leading'],round(r['seconds'],1),flush=True)
@@ -43,4 +47,4 @@ def benchmark(names,tag,out=None):
 
 if __name__=='__main__':
     for tag in sys.argv[1:]:
-        benchmark({'g':G,'h':H}[tag],tag)
+        benchmark({'g':G,'h':H,'u':U}[tag],tag)

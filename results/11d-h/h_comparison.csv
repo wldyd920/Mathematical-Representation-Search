@@ -1,0 +1,5 @@
+dataset,test,overlap,C,F,methods,incompatible_counts,alias,best,leaders,gap,rank,ties,gain
+Cricket,72,0,97.222222222,98.611111111,32,0,False,100,1NN-DTW|Arsenal|HC2|MUSE|RDST|ROCKET,-1.388888889,7,10,1.388888889
+UWaveGestureLibrary,320,0,95.625,93.75,32,0,False,94.0625,Arsenal|HC2|ROCKET,-0.3125,4,0,-1.875
+JapaneseVowels_eq,370,0,98.648648649,98.918918919,32,0,True,99.459459459,LITETime-MV|LiteTIME,-0.54054054046,5,2,0.27027027
+CharacterTrajectories_eq,1436,0,99.233983287,99.442896936,32,0,True,99.582172702,H-InceptionTime|LITETime-MV|LiteTIME,-0.13927576595,4,0,0.208913649

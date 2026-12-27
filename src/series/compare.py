@@ -50,7 +50,7 @@ def compare(tag,uni=False):
     save(ref.reset_index(),tag+'_reference')
     common=ref.dropna().index
     summary=[]
-    for name,s in pd.concat([df[['C','D','E','F']],ref],axis=1).items():
+    for name,s in pd.concat([df[[c for c in 'BCDEF' if c in df]],ref],axis=1).items():
         g=(df.F-s).dropna()
         summary.append(dict(method=name,tasks=len(g),mean=s.mean(),paired_F=df.F[g.index].mean(),
                            win=(g>1e-6).sum(),tie=(g.abs()<=1e-6).sum(),loss=(g<-1e-6).sum(),
