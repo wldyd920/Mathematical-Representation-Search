@@ -1,0 +1,3 @@
+left,right,datasets,groups,task_mean,group_mean,low,high,group_wins,group_ties,group_losses,sign_p,task_wins,task_ties,task_losses
+measured_global,combined_global,48,44,0.2450980392,0.2673796791,0,0.8021390374,1,43,0,1,1,47,0
+measured_near,combined_near,48,44,-0.9246314571,-1.008688862,-2.779723634,0.5803927432,2,37,5,0.453125,2,41,5
