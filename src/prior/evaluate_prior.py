@@ -9,9 +9,9 @@ import gc
 # Related problem names and alternative versions of the same recordings.
 EXCLUDE=[*TASKS,'FiftyWords','LargeKitchenAppliances','MiddlePhalanxTW','ProximalPhalanxTW']
 
-def raw(d,part):
+def raw(d,part,stem='sources'):
     src=CACHE/f'{d}_{part}.ts'
-    sha=pd.read_csv(OUT/'sources.csv').set_index('file').loc[src.name,'sha256']
+    sha=pd.read_csv(OUT/(stem+'.csv')).set_index('file').loc[src.name,'sha256']
     assert hashlib.sha256(src.read_bytes()).hexdigest()==sha
     lines=src.read_text(encoding='latin1').lower().split('@data')[-1].strip().splitlines()
     rows=[s.strip().split(':') for s in lines if s.strip() and not s.startswith('#')]

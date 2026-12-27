@@ -1,5 +1,7 @@
 # MRS 재현 방법
 
+[11I–11L 수식 추천기 학습 및 재사용](prior/README.md)
+
 [11D–11H 시계열 수식 탐색기 훈련, 저장, 독립 검산](series/README.md)
 
 [두 번째 연구 주기 재현 및 단변량·다변량 분류기 사용법](cycle2/README.md)
