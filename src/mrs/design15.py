@@ -1,4 +1,4 @@
-"""Stage 15: selective search over input-matched kernel circuits, with two outer TRAIN splits."""
+"""Stage 15: search over input-matched kernel circuits, with two outer TRAIN splits."""
 from tasks import (np,pd,RES,CACHE,save,origin,DEVELOPMENT,digest,split,internal,time,FIXED,NAMES)
 from effects import SEEDS,GROUPS,path
 from signals import Budget,Signals,FAMILIES
