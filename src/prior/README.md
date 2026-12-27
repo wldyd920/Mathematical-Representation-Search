@@ -1,6 +1,6 @@
 # 11I–11L · 수식을 먼저 추천하는 분류기
 
-[연구 결과](../../research/11i-k/README.md) · [정확도 기록](../../records/README.md) · [실행 시간과 메모리](../../records/engineering.md)
+[연구 결과](../../research/11i-k/README.md) · [성능 개선 기록 · 정확도, 속도, 메모리](../../records/README.md)
 
 ## 내 데이터에 적용
 

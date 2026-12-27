@@ -1,32 +1,64 @@
-# MRS 성능 기록
+# MRS 성능 개선 기록
 
-**[학습 시간·예측 속도·메모리 개선표](engineering.md)** · [전체 연구](../README.md) · [11I–11L](../research/11i-k/README.md)
+[11K 신규 20종](../research/11i-k/k.md)에서 수식 추천을 적용하자 기존 11F보다 **평균 정확도는 1.02%p 높았고, 실행 속도는 중앙값 기준 5.73배 빨랐다.** 20종 모두 시간이 줄었고, 그중 12종은 정확도도 유지되거나 올랐다.
 
-신규 주 평가 20종과 후속 12종에서 지정한 공개 비교표를 넘은 것은 **Lightning2 한 건**이다. 추가 논문에 더 높은 점수가 있어 세계 기록 경신으로 분류하지 않았다. 공개 최고점 동률은 5건이었다. 이 중 다수는 같은 원천에서 파생된 운동 분류 과제다.
+## 데이터셋별 정확도와 연산 비용
 
-## 공개 비교표의 기존 최고점보다 높았던 기록
+**정확도 차이**는 같은 기본 분할의 공개 비교표 최고점 대비다. **속도와 메모리**는 같은 컴퓨터에서 측정한 기존 MRS 11F 대비다. 대시는 해당 조건으로 비교한 기록이 없는 경우다.
 
-| 과제와 근거 | 모델 | 비교표 최고 | MRS | 정확도 차이 | 해석 |
-|---|---|---:|---:|---:|---|
-| [EyesOpenShut](../research/11d-h/eye.md) | 11F | 59.52% · STSF, TimesNet | **71.43%** (30/42) | **+11.90%p** | 32개 비교법 중 최고보다 5건 우세. 한 사람의 뇌파 |
-| [UWaveGestureLibrary](../results/11d-h/h_comparison.csv) | 11C | 94.06% · Arsenal, HC2, ROCKET | **95.63%** (306/320) | **+1.56%p** | 32개 방법과 비교. 11H의 대조군 성과이며 주 모델 11F는 93.75% |
-| [Lightning2](../results/11i-k/comparison.csv) | 11K | 86.89% · PF | **91.80%** (56/61) | **+4.92%p** | 8개 비교법보다 3건 우세. [추가 논문](https://arxiv.org/pdf/2510.01658#page=20)은 93.4% |
+| 데이터셋 · 모델 | MRS 정확도 | 공개 최고점 | 차이 | 11F 대비 속도 | 최대 메모리 변화 |
+|---|---:|---:|---:|---|---:|
+| [EyesOpenShut · 11F](../research/11d-h/eye.md) | 71.43% | 59.52% | **+11.90%p** | — | — |
+| [Lightning2 · 11K](../results/11i-k/uni.csv) | 91.80% | 86.89% | **+4.92%p** | 전체 5.64배 | — |
+| [UWaveGestureLibrary · 11C](../results/11d-h/h_comparison.csv) | 95.63% | 94.06% | **+1.56%p** | — | — |
+| [ButtonPress · 고정식](../research/11d-h/transfer.md) | 100% | 100% | 0%p | 전체 **48.24배** | — |
+| [Heartbeat · 고정식](../research/11d-h/transfer.md) | 74.63% | 78.54% | −3.90%p | 전체 **25.49배** | — |
+| [IRDS-EFL · 11K](../results/11i-k/engineering.csv) | 61.54% | 88.46% | −26.92%p | 학습 **15.58배** · 예측 **17.84배** | **38.4% 감소** |
+| [EOGHorizontalSignal · 11K](../results/11i-k/engineering.csv) | 66.57% | 69.61% | −3.04%p | 학습 6.65배 · 예측 4.15배 | 18.5% 감소 |
+| [BirdChicken · 11K](../results/11i-k/engineering.csv) | 90.00% | 100% | −10.00%p | 학습 6.22배 · 예측 6.47배 | 1.8% 증가 |
+| [UIPRMD-HS-C · 11K](../results/11i-k/multi.csv) | 100% | 100% | 0%p | 전체 15.81배 | — |
+| [UIPRMD-STS-C · 11K](../results/11i-k/multi.csv) | 100% | 100% | 0%p | 전체 21.40배 | — |
+| [UIPRMD-IL-C · 11L](../results/11i-k/l_comparison.csv) | 94.44% | 94.44% | 0%p | — | — |
+| [UIPRMD-SSA-C · 11L](../results/11i-k/l_comparison.csv) | 100% | 100% | 0%p | — | — |
+| [UIPRMD-SSS-C · 11L](../results/11i-k/l_comparison.csv) | 100% | 100% | 0%p | — | — |
+
+전체 속도는 수식 계산부터 학습과 시험 예측까지 포함한다. 11K의 과제별 전체 실행은 1회, 학습·예측 분리 측정과 고정식 비교는 3회다. 11L은 11F와 직접 시간을 비교하지 않았다. [12계열 전체와 비교](../results/11i-k/l_summary.csv)하면 11L은 중앙 3.34배 빨랐다.
+
+### 공개 최고점과 비교할 때
+
+- **EyesOpenShut**은 32개 방법 중 STSF와 TimesNet이 25/42, 11F가 30/42였다. 한 사람의 뇌파여서 다른 사람에게도 우위가 유지될지는 알 수 없다.
+- **Lightning2**는 8개 방법 중 PF가 53/61, 11K가 56/61이었다. [추가 논문](https://arxiv.org/pdf/2510.01658#page=20)에 93.4%가 보고돼 세계 기록 경신으로 분류하지 않았다.
+- **UWaveGestureLibrary**는 32개 방법 중 Arsenal·HC2·ROCKET이 301/320, 11C가 306/320이었다. 11C는 11H의 대조군이었고 주 모델인 11F는 93.75%였다.
+- 신규 20종과 [후속 12종](../research/11i-k/l.md)에서 **공동 최고점은 5건**이었다. 각 과제는 17개 공개 방법과 비교했다. 위 표의 UIPRMD 순서로 18/18, 36/36, 17/18, 18/18, 18/18을 맞혔다. 11L 세 건은 고정 경로를 사용했다. 이전 [BasicMotions·Epilepsy](../research/cycle2/11c-results.md)도 100% 공동 최고점이었다.
 
 [Multiverse 기본 분할](https://github.com/aeon-toolkit/multiverse/tree/adc21c11e42c32ab981f7edb2b0d45e1a38f812a/results/multiverse)과 [Bake Off 최고 방법 모음](https://github.com/time-series-machine-learning/tsc-bakeoff-2024/tree/dd42ab72a5ade8f7fdacc36e66eb9fb23d7fbe62/results/best)의 0번 분할에서 비교했다. 차이는 반올림 전 정확도에서 계산했다. 이 표는 각 자료의 확인 가능한 비교 범위를 명시하며, 모든 논문을 포함한 세계 순위 인증을 뜻하지 않는다.
 
 [EEG 분류 연구](https://data.mlr.press/assets/pdf/v03-8.pdf#page=25)에서 EyesOpenShut의 가장 높은 정확도는 57.14%였다. 더 높은 Multiverse 점수를 기준으로 썼다. 표본이 작아 5건 차이의 통계적 우위는 확정하지 못했다. 사후에 공분산 두 표현을 따로 평가한 78.57%도 경신 항목에서 제외했다.
 
-## 신규 자료의 공동 최고점
+## 정확도와 시간의 변화
 
-| 과제 | 단계 | 공개 최고와 MRS | 차이 | 시험 정답 | 공개 방법 수 |
-|---|---|---:|---:|---:|---:|
-| [UIPRMD-HS-C](../results/11i-k/multi.csv) | 11K | 100% | 0%p | 18/18 | 17 |
-| [UIPRMD-STS-C](../results/11i-k/multi.csv) | 11K | 100% | 0%p | 36/36 | 17 |
-| [UIPRMD-IL-C](../results/11i-k/l_comparison.csv) | 11L 고정 경로 | 94.44% | 0%p | 17/18 | 17 |
-| [UIPRMD-SSA-C](../results/11i-k/l_comparison.csv) | 11L 고정 경로 | 100% | 0%p | 18/18 | 17 |
-| [UIPRMD-SSS-C](../results/11i-k/l_comparison.csv) | 11L 고정 경로 | 100% | 0%p | 18/18 | 17 |
+| 비교 기준 → 11K 추천 | 평균 정확도 | 차이 | 20종 시간 합계 | 과제별 중앙 배율 |
+|---|---:|---:|---:|---:|
+| [11F 전체 탐색](../results/11i-k/summary.csv) | 78.97 → 79.99% | +1.02%p | 180.20 → 22.56초 | **5.73배** |
+| [같은 목록의 12계열 전부](../results/11i-k/summary.csv) | 80.69 → 79.99% | −0.70%p | 61.49 → 22.56초 | **2.42배** |
+| [3계열 고정](../results/11i-k/comparison.csv) | 80.57 → 79.99% | −0.58%p | 20.18 → 22.56초 | 0.94배 |
 
-이전 연구의 공동 최고 사례로 [BasicMotions·Epilepsy](../research/cycle2/11c-results.md)와 [ButtonPress](../research/11d-h/transfer.md)도 100%를 기록했다.
+[추천기](../src/prior/shortlist.py)는 12계열 중 3계열만 계산해 후보식을 61개에서 21개로 줄였다. 반면 국소 패턴·구간 통계·웨이블릿을 고정한 방식은 추천보다 평균 정확도가 높고 시간도 짧았다. 11F 대비 평균 차이의 95% 구간은 −2.38~+5.10%p다.
+
+자료 읽기와 최초 추천기 준비를 제외하고 입력 요약, 전처리, 학습과 예측을 측정했다. 단변량과 다변량은 각각 별도 프로세스에서 수치 연산 한 스레드로 실행했다. 11F 대비 전체 합계의 비율은 7.99배다.
+
+## 학습과 예측을 분리한 측정
+
+| 과제 | 11F 대비 정확도 | 학습 시간 | 예측 시간 | 최대 메모리 |
+|---|---:|---:|---:|---:|
+| IRDS-EFL | +7.69%p | 8.480 → 0.544초 | 8.021 → 0.450초 | 325.6 → 200.7 MiB |
+| EOGHorizontalSignal | +2.49%p | 5.216 → 0.784초 | 3.862 → 0.931초 | 207.1 → 168.7 MiB |
+| BirdChicken | −10.00%p | 0.319 → 0.051초 | 0.179 → 0.028초 | 139.6 → 142.1 MiB |
+
+[별도 프로세스로 3회씩 측정한 중앙값](../research/11i-k/engineering.md)이다. 메모리는 Windows 프로세스 전체의 최대 작업 집합이다. BirdChicken은 최초 추천기 준비까지 합치면 0.498 → 0.607초로 더 오래 걸렸다.
+
+- **추천기 재사용**은 [5회 측정](../results/11i-k/reuse.csv)에서 준비 시간이 0.516 → 0.020초로 줄어 **26.11배** 빨랐다. 94개 과제의 1,128개 점수를 비교해 추천 순서가 같음을 확인했다. [과거 학습표 생성](../results/11i-k/offline.csv)에 59.10초, 1.31 MB 트리 내보내기에 0.102초가 한 번 들었다.
+- **고정 공분산 수식**은 [3회 반복](../results/11i-k/repeat.csv)에서 ButtonPress 34.296 → 0.711초, Heartbeat 54.345 → 2.132초였다. 11F와 고정 비교식 세 모델 전체를 번갈아 실행했다. 상단 표는 세 표현의 평균식을 사용한 정확도와 시간비의 중앙값을 표시한다. 두 과제 모두 11F와 정답 수가 같았다.
 
 ## 빠짐없이 보기
 

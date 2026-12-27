@@ -1,6 +1,6 @@
 # MRS 연구 기록과 진행 원칙
 
-**11I–11L**　[수식 추천과 탐색 생략](11i-k/README.md) · [정확도 기록](../records/README.md) · [속도와 메모리](../records/engineering.md)
+**11I–11L**　[수식 추천과 탐색 생략](11i-k/README.md) · [성능 개선 기록 · 정확도, 속도, 메모리](../records/README.md)
 
 [메인](../README.md) · [실험 재현](../src/README.md) · [통합 분류기 실행](../src/phase10/README.md)
 
