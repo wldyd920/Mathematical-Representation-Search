@@ -16,6 +16,7 @@ OUT = ROOT / "results" / "19-25"
 MV = "adc21c11e42c32ab981f7edb2b0d45e1a38f812a"
 MV_URL = "https://raw.githubusercontent.com/aeon-toolkit/multiverse/" + MV + "/"
 WORK.mkdir(exist_ok=True, parents=True)
+os.environ.setdefault("NUMBA_CACHE_DIR",str(WORK/"numba"))
 sys.dont_write_bytecode = True
 for key in ("MKL_NUM_THREADS","OMP_NUM_THREADS","NUMEXPR_NUM_THREADS",
             "OPENBLAS_NUM_THREADS","NUMBA_NUM_THREADS"):
