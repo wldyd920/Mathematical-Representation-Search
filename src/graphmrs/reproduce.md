@@ -129,6 +129,7 @@ design은 TRAIN만 사용하고 seal은 TEST의 각 행에서 정답 필드를 �
 python src/graphmrs/score25.py
 python src/graphmrs/rescore25.py
 python src/graphmrs/references25.py compare
+python src/graphmrs/sensitivity25.py
 python src/graphmrs/monster25.py fetch
 python src/graphmrs/monster25.py compare
 python src/graphmrs/audit.py --cells --final --save
