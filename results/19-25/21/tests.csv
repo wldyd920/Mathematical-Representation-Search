@@ -1,0 +1,20 @@
+test,error,tolerance
+15625 cells: independent path expansion and serialization,0,0
+reindexing,1.41561031342e-07,1e-05
+padding,3.57627868652e-07,1e-05
+ordered argument swap detected,0,0
+commutative input swap,0,1e-05
+cached and recomputed subexpression have distinct graphs,0,0
+edge reversal detected,0,0
+identical counts different connections,0,0
+bag control,1.78813934326e-07,1e-05
+euclid symmetry,0,1e-05
+euclid self distance with epsilon,7.27595761418e-12,1e-05
+euclid finite gradients,0,0
+product symmetry,0,1e-05
+product self distance with epsilon,7.27595761418e-12,1e-05
+product finite gradients,0,0
+poincare symmetry,0,1e-05
+poincare self distance with epsilon,7.27595761418e-12,1e-05
+poincare finite gradients,0,0
+hyperbolic radial distance,1.19209289551e-07,1e-05

@@ -5,3 +5,6 @@ results/12-18/18/*.csv text eol=lf
 src/graphmrs/* text eol=lf
 results/19-25/** text eol=lf
 research/19-25/*.md text eol=lf
+results/19-25/**/*.gz binary
+src/graphmrs/*.npz binary
+src/graphmrs/*.gz binary
