@@ -145,7 +145,7 @@ def main():
                      original=100*hit.mean(),clean=100*hit[keep].mean(),
                      difference=100*(hit[keep].mean()-hit.mean())))
         g=report.loc[d].sort_index()
-        near([r.mrs,r.reference_mean,r.delta,r.no_original,r.median,r.minimum,r.maximum],
+        near([r.mrs,r.reference_mean,r.delta,r.no_original,r['median'],r.minimum,r.maximum],
              [g.mrs.mean(),g.external.mean(),g.gap.mean(),g.iloc[1:].gap.mean(),
               g.gap.median(),g.gap.min(),g.gap.max()])
         print('verified',d,flush=True)

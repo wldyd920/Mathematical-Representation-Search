@@ -16,6 +16,7 @@
 | 질문 | 파일 |
 |---|---|
 | 조정 동작 분류 결과가 유지됐나? | [입력과 그룹 검사](rehab_audit.csv) · [5개 분할](rehab_scores.csv) · [12개 방법의 성적](rehab_comparisons.csv) · [집계](rehab_summary.csv) · [그룹별 차이](rehab_groups.csv) |
+| 원자료 중복에 민감한가? | [420분할의 원래 입력](repeat_identity.csv) · [반복 평균 변화](repeat_clean.csv) · [과거 시험 자료와 겹치는 경우](history_pairs.csv) · [영향](history_summary.csv) |
 | 30회 평균이 달라졌나? | [반복 관측](repeats.csv) · [자료별 평균](repeat_means.csv) · [출처별 차이](repeat_summary.csv) · [분할 일치 여부](split_summary.csv) |
 | 예상 순위가 왜 틀렸나? | [선택에 따른 점수 차이](decision_effects.csv) · [회귀식 상한](ceilings.csv) · [구성 항](expectation_terms.csv) · [순위 배정 검사](alignment.csv) |
 | 이전 자료와 겹쳤나? | [개발 자료와의 대조](exposures.csv) · [비교한 각 조합](exposure_pairs.csv) · [원래 훈련과 시험](identity.csv) |

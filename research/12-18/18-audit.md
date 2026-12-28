@@ -49,6 +49,19 @@ MelbournePedestrian의 훈련 7건과 시험 13건이 Chinatown의 훈련 자료
 
 **2026-12-28 보충 확인 계획.** 위 13건을 발견한 뒤 원본 크기와 실제 모델 입력이 같은지 확인하고, 모양이 맞는 과거 개발 자료 중 이전에 시험에 사용한 파일이 남아 있는 7종도 검사한다. 과거 훈련 또는 시험 자료와 같은 입력을 빼고 원래 예측의 적중 수를 다시 센다. 이 분석은 탐색적이며 미리 정한 26종의 출처 제외 결과를 대체하지 않는다.
 
+#### 보충 확인 결과
+
+[Chinatown](https://www.timeseriesclassification.com/description.php?Dataset=Chinatown)은 한 센서의 평일·주말을, [MelbournePedestrian](https://www.timeseriesclassification.com/description.php?Dataset=MelbournePedestrian)은 보행자 수를 기록한 센서 위치를 분류한다. **입력은 같고 묻는 질문과 정답은 다르다.** 하루의 24개 숫자를 직접 대조하니 과거 Chinatown의 서로 다른 363건이 이번 MelbournePedestrian의 7번 센서에 해당하는 363건과 정확히 같았다.
+
+| MelbournePedestrian | 과거 Chinatown 훈련 20건 | 과거 Chinatown 시험 343건 | 겹친 건수 |
+|---|---:|---:|---:|
+| 훈련 1,138건 | 7 | 112 | 119 |
+| 시험 2,319건 | 13 | 231 | 244 |
+
+MRS와 고정식은 시험에서 이 244건을 모두 맞혔다. 244건을 빼면 이 과제에서 MRS는 96.64→96.24%, 고정식은 96.94→96.58%였다. 전체 30종 평균은 MRS 79.22→79.21%, 고정식 80.22→80.20%였다. **시험에서 한 범주 전체가 사라지므로** 이 수치는 보조 분석으로만 읽어야 한다. 독립성을 엄격하게 볼 때는 이 과제 전체와 출처가 겹친 다른 과제까지 제외한 위의 26종을 참고한다.
+
+과거 시험 파일을 확인할 수 있었던 7종 중 나머지 6종에는 같은 입력이 없었다. 앞선 연구에서 훈련 자료만 확보한 AsphaltRegularityUni_eq의 과거 시험은 이 대조 범위에 들어가지 않았다. [원자료 검산](../../src/mrs/historical18.py) · [이전 시험과의 대조](../../results/12-18/18/history_pairs.csv) · [과제별 적중 수](../../results/12-18/18/history_tasks.csv) · [30종 평균 변화](../../results/12-18/18/history_summary.csv)
+
 ## BenzeneConcentration 판본
 
 [이번 실험의 7채널 판본](https://zenodo.org/records/23060100)은 PT08.S2를 제거했다. 원래 회귀 목표와 이 채널 사이의 결정적 관계가 발견됐다고 배포자가 밝혔다. [이전 8채널 판본](https://zenodo.org/records/18498580)과 [직접 대조](../../results/12-18/18/version_comparison.csv)한 결과, 3,349개 훈련 정답과 5,163개 시험 정답은 같은 순서였지만 입력 차원이 달랐다. 8채널 결과를 7채널 결과의 상대 기록으로 사용하지 않았다.

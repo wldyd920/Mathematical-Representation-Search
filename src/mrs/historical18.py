@@ -56,8 +56,27 @@ def features(p):
     return np.array(raw),np.array(seen)
 
 
+def check_sensor():
+    # Independent of both hashes and the numerical projection: compare 24 counts directly.
+    def raw(p):
+        result={}
+        for values,label in lines(p):
+            key=tuple(map(float,values.split(',')))
+            assert len(key)==24 and key not in result
+            result[key]=label.strip()
+        return result
+    parts=['TRAIN','TEST']
+    a,b=[raw(older('Chinatown',i)) for i in parts]
+    x,y=[raw(_path('sealed',SPECIAL,i)) for i in parts]
+    assert len(a)==20 and len(b)==343 and not set(a)&set(b)
+    assert not set(x)&set(y)
+    assert set(a|b)=={k for k,v in (x|y).items() if v=='7'}
+    assert [[len(set(u)&set(v)) for v in (a,b)] for u in (x,y)]==[[7,112],[13,231]]
+
+
 def compare():
     verify()
+    check_sensor()
     old=rd('exposure_pairs')
     earlier=old[old.other_role.isin(['fit','calibration','excluded'])]
     assert set(earlier.other)==set(OLD)|{'AsphaltRegularityUni_eq'}
@@ -96,7 +115,8 @@ def compare():
                 s=main.set_index('dataset').loc[name]
                 assert h.sum()==s[m+'_correct']
                 scores.append(dict(dataset=name,method=m,total=len(h),removed=mask.sum(),
-                        remaining=(~mask).sum(),all_hits=h.sum(),kept_hits=h[~mask].sum(),
+                        classes=len(set(y)),affected_classes=len(set(y[mask])),
+                        kept_classes=len(set(y[~mask])),remaining=(~mask).sum(),all_hits=h.sum(),kept_hits=h[~mask].sum(),
                         original=100*h.mean(),kept=100*h[~mask].mean(),
                         effect=100*(h[~mask].mean()-h.mean())))
     r=save(logs,'18/history_pairs')

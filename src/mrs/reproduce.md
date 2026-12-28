@@ -158,7 +158,7 @@ python src/mrs/sources.py reserve extra probe paper
 python src/mrs/tasks.py
 ```
 
-이전 과제와 새 시험의 입력 중복 검사에는 위의 개발 자료와 18단계 원본을 모두 준비하고 `python src/mrs/exposure18.py`를 실행한다. 이 검사는 새 모델을 훈련하지 않는다.
+이전 과제와 새 시험의 입력 중복 검사에는 위의 개발 자료와 18단계 원본을 모두 준비하고 `python src/mrs/exposure18.py`를 실행한다. 과거 시험 파일과 대조하는 `python src/mrs/historical18.py`에는 위의 `src/series/dataio.py`와 `src/cycle2/holdout.py` 외에 `python src/phase03/sources.py`와 `python src/phase11/fetch.py`의 과거 캐시가 필요하다. [입력 목록과 해시 경로](historical18.py)를 확인한다. 이 검사들은 새 모델을 훈련하지 않는다.
 
 아래는 `python src/mrs/파일명.py`에 넣을 실행 순서다. 괄호 속 인수는 파일명 뒤 공백을 두고 붙인다. 각 행은 앞 단계가 만든 수치 캐시와 공개 표를 참조한다.
 

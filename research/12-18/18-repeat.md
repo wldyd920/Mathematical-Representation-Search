@@ -42,10 +42,26 @@
 * **선택도 바뀌었다.** 406개의 재분할 중 157개에서 원래와 다른 식을 골랐다. EigenWorms는 거리 혼합을 포함하는 식 21회, 제외한 식 9회였다. 훈련 자료와 고른 식이 함께 바뀌었으므로 두 요인의 효과를 분리한 결과는 아니다.
 * 보조 비교 KG-MTP에는 Colposcopy와 Covid3Month_disc에서 각각 +1.42%p, +2.30%p였다. 두 경우 모두 TIGER에는 미치지 못했다. [과거 방법 128개 대응 행](../../results/12-18/18/repeat_other.csv)에서 분할이 확인되지 않은 86행은 우열 판정에서 제외했다.
 
+### 같은 입력이 훈련과 시험에 함께 들어간 경우
+
+30회 각 분할에서 **원래 모든 채널과 시점의 값**이 훈련과 같은 시험 사례만 제외해 MRS를 다시 채점했다. 결과를 본 뒤의 민감도 분석이다. 모델을 다시 학습하지 않았다. 외부 비교법은 사례별 예측이 없어 제외 후의 순위를 계산할 수 없다.
+
+| 자료 | 겹친 시험 수 범위 | 30회 평균 | 중복 제외 | 변화 |
+|---|---:|---:|---:|---:|
+| PEMS-SF | 72~98 / 173 | 82.33% | 66.06% | −16.27%p |
+| EigenWorms | 7~18 / 131 | 93.79% | 93.14% | −0.65%p |
+| Covid3Month_disc | 0~3 / 61 | 63.61% | 62.86% | −0.75%p |
+| Tools | 1~6 / 134 | 86.89% | 86.47% | −0.42%p |
+| MixedShapesRegularTrain | 0~4 / 2,425 | 97.40% | 97.40% | −0.002%p |
+
+나머지 9종에는 같은 입력이 없었다. PEMS-SF는 [UCI가 배포한 원래 분할에도 중복이 있었다](18-audit.md). [420분할별 중복](../../results/12-18/18/repeat_identity.csv) · [자료별 변화](../../results/12-18/18/repeat_clean.csv)
+
 ## 어떤 분할을 맞췄나?
 
 단변량 8종은 [배포된 학습 행](../../results/12-18/18/fold_files.csv) 240개를 그대로 읽었다. 1~29번의 훈련 순서와 구성은 모두 Python의 계층별 무작위 추출과 일치했다. 시험은 [TIGER 로더](https://github.com/johannfaouzi/TIGER/blob/1a48aacfdade93fa6b30b90d6f3a40b0dd1762c8/src/experiments/common.py)처럼 정렬한 여집합이다. 29회에서 과거 Java 방식과 훈련 집합이 일치한 경우는 없었다. 별칭이 들어간 두 과제는 [파일 버전 검사](18-review.md)를 거친 뒤 제외 분석도 남겼다.
 
 다변량은 [실행 코드](https://github.com/edf-lab/ts-icl/blob/8eb749aaa587a61f4ab84634c1b73aef0d558844/bench/uea/tsicl_uea.py)가 호출하는 [계층별 분할](https://github.com/edf-lab/ts-icl/blob/8eb749aaa587a61f4ab84634c1b73aef0d558844/bench/ucr/tsicl_ucr.py)의 순서를 유지했다. 외부 학습, 입력 처리와 모델 선택 방식이 서로 다르다. 상대 논문이 쓴 컴퓨터의 원본 해시까지 확인한 것은 아니다.
+
+[별도 계산](../../src/mrs/audit_repeat18.py)에서 원래 시계열과 라벨, 배포 인덱스와 분할 함수, 사례별 예측부터 주 비교 420개와 출처별 구간을 재구성해 모두 일치함을 확인했다.
 
 [채점 전 예측 414,660건](https://github.com/wldyd920/Mathematical-Representation-Search/tree/80f6581/results/12-18/18) · [반복별 성적](../../results/12-18/18/repeats.csv) · [평균과 구간](../../results/12-18/18/repeat_summary.csv) · [재현 순서](../../src/mrs/reproduce.md)
