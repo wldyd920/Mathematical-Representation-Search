@@ -2,3 +2,6 @@
 src/mrs/*.py text eol=lf
 src/mrs/*.json text eol=lf
 results/12-18/18/*.csv text eol=lf
+src/graphmrs/* text eol=lf
+results/19-25/** text eol=lf
+research/19-25/*.md text eol=lf
