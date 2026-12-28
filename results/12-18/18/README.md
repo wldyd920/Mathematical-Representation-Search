@@ -9,11 +9,13 @@
 * [회귀 배열을 덜 복사한 검산](https://github.com/wldyd920/Mathematical-Representation-Search/tree/1339916/results/12-18/18) · 32종에 적용해 31종을 완료했다. [처리 기록](storage_log.csv) · [예측](storage_predictions.csv)
 * [큰 행렬을 나눈 검산](https://github.com/wldyd920/Mathematical-Representation-Search/tree/8a98733/results/12-18/18) · 12종 중 11종 완료. [원기록](block_log.csv) · [사례별 예측](block_predictions.csv)
 * [반복 420분할](https://github.com/wldyd920/Mathematical-Representation-Search/tree/80f6581/results/12-18/18) · 원래 14개와 새로 학습한 406개. [예측](repeat_predictions.csv) · [체크섬](repeat_sha256.csv)
+* [조정 동작 5개 분할](https://github.com/wldyd920/Mathematical-Representation-Search/tree/885469a/results/12-18/18) · 원 연구의 2,432건을 한 번씩 시험했다. [예측](rehab_predictions.csv) · [체크섬](rehab_sha256.csv)
 
 ## 채점 후 읽을 표
 
 | 질문 | 파일 |
 |---|---|
+| 조정 동작 분류 결과가 유지됐나? | [입력과 그룹 검사](rehab_audit.csv) · [5개 분할](rehab_scores.csv) · [12개 방법의 성적](rehab_comparisons.csv) · [집계](rehab_summary.csv) · [그룹별 차이](rehab_groups.csv) |
 | 30회 평균이 달라졌나? | [반복 관측](repeats.csv) · [자료별 평균](repeat_means.csv) · [출처별 차이](repeat_summary.csv) · [분할 일치 여부](split_summary.csv) |
 | 예상 순위가 왜 틀렸나? | [선택에 따른 점수 차이](decision_effects.csv) · [회귀식 상한](ceilings.csv) · [구성 항](expectation_terms.csv) · [순위 배정 검사](alignment.csv) |
 | 이전 자료와 겹쳤나? | [개발 자료와의 대조](exposures.csv) · [비교한 각 조합](exposure_pairs.csv) · [원래 훈련과 시험](identity.csv) |
