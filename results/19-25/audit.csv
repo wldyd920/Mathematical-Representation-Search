@@ -1,0 +1,44 @@
+test,values,maximum_error,tolerance
+one representative per source,88,0,0
+source counts,3,0,0
+one cell fold per path,4120,0,0
+cell aggregates,72,5.73319169916e-12,1e-08
+measured validation accuracy,5600,4.94937424378e-13,1e-10
+22 selected hits,1000,2.93569999599e-06,1e-05
+22 missed accuracy,1000,5.10887998928e-06,1.5e-05
+22 forecast errors,1000,6.26871468512e-06,1.5e-05
+23 decisions,350,4.9496406973e-11,1e-08
+24 recommendation scores,640,4.77058392789e-11,1e-08
+24 primary paired interval,3,4.8467896363e-12,1e-08
+24 replay decisions and state fingerprints,4,0,0
+21 upstream tau,120,4.99378316476e-13,2e-08
+21 upstream mae,120,6.068257008e-12,2e-08
+21 upstream regret,120,9.54800682962e-11,2e-08
+knn upstream tau,75,4.99267294174e-13,2e-08
+knn upstream mae,75,5.62128121828e-12,2e-08
+knn upstream regret,75,8.71161753846e-11,2e-08
+21 seed selections from actual counts,6000,2.93570596455e-06,1e-05
+21 seed matched effects,12,3.63480215926e-08,1e-05
+21 connection swap hits,34560,0,0
+21 connection swap accuracy,40,4.54534188066e-11,1e-08
+24 grid prediction fingerprints,304,0,0
+24 original context,120,0,1e-08
+24 matched summaries and source deletion ranges,84,4.62279103886e-11,1e-08
+25 proposal draw counts,27,0,0
+25 frozen choice recurrence,27,0,1e-10
+25 deployed program order,9,0,0
+25 deployed predictions,9,0,0
+25 class counts,164,0,0
+25 accuracy,82,4.98801000504e-11,1e-08
+25 balanced accuracy,82,4.94679852636e-11,1e-08
+25 independent decoder scores,246,0,1e-08
+25 difference AustraliaRainfall_disc,1,1.9998225298e-11,1e-08
+25 difference BIDMC32HR_disc,1,7.1054273576e-15,1e-08
+25 difference CrowdSourced,1,9.98934268637e-12,1e-08
+25 difference FordChallenge,1,3.5527136788e-15,1e-08
+25 difference NewsHeadlineSentiment_disc,1,1.00000008274e-11,1e-08
+25 difference Tiselac,1,1.60040869446e-11,1e-08
+25 difference USCActivity,1,4.99973396018e-11,1e-08
+25 difference STEW,1,7.1054273576e-15,1e-08
+25 difference PhonemeSpectra,1,3.5527136788e-15,1e-08
+25 eight-task aggregation,9,6.24993390375e-11,1e-08

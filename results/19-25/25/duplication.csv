@@ -1,0 +1,10 @@
+dataset,byte_exact,projected,extra_from_projection,train_label_conflict_groups,test_over_ambiguous_train,unseen_label_on_matched_input,test_rows,unique_inputs
+AustraliaRainfall_disc,0,0,0,0,0,0,48081,48081
+BIDMC32HR_disc,0,0,0,0,0,0,2399,2399
+CrowdSourced,0,0,0,0,0,0,2833,2833
+FordChallenge,0,0,0,0,0,0,7254,7254
+NewsHeadlineSentiment_disc,5843,5843,0,1290,5019,708,24951,20417
+Tiselac,0,0,0,1,0,0,19780,19780
+USCActivity,0,0,0,0,0,0,13168,13168
+STEW,0,0,0,0,0,0,7128,7128
+PhonemeSpectra,0,0,0,0,0,0,3353,3353

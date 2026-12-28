@@ -1,0 +1,10 @@
+dataset,auxiliary,train,train_unique,test,test_unique,cross_rows,distinct_exact_overlap,seen_dev_inputs,seen_prior_outer_inputs,test_dev_rows,majority_train_id,majority_accuracy,train_classes,test_classes
+AustraliaRainfall_disc,0,112186,112186,48081,48081,0,0,0,0,0,0,68.5988228198,4,4
+BIDMC32HR_disc,0,5550,5550,2399,2399,0,0,0,0,0,1,65.0687786578,3,3
+CrowdSourced,0,9456,9456,2833,2833,0,0,0,0,0,0,50.0176491352,2,2
+FordChallenge,0,29003,29003,7254,7254,0,0,0,0,0,1,62.3242349049,2,2
+NewsHeadlineSentiment_disc,0,58213,46101,24951,20417,5843,1435,0,0,0,1,55.1360666907,3,3
+Tiselac,0,79907,79411,19780,19780,0,0,0,0,0,0,6.27906976744,9,9
+USCActivity,0,43060,43060,13168,13168,0,0,0,0,0,11,11.3836573512,12,12
+STEW,0,21384,21384,7128,7128,0,0,0,0,0,0,50,2,2
+PhonemeSpectra,1,3315,3315,3353,3353,0,0,0,0,0,0,2.56486728303,39,39
