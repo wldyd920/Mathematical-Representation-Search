@@ -73,8 +73,16 @@ POSTFIX={'FordChallenge':'131723','Tiselac':'125831','USCActivity':'132318'}
 BASE=f'https://raw.githubusercontent.com/urav06/research/{PEER}/experiments/results/benchmark_raw_data/'
 
 
-def peer(d,truth,n):
+def peer(d,truth,training):
     """Recompute the published fold-0 accuracy for each public per-row prediction."""
+    # tsckit/data.py lines 64-96 in the frozen author repository use a
+    # stratified bootstrap even at 100 percent. Rebuild it, not just its length.
+    from sklearn.utils import resample
+    def replicate(y):
+        return resample(np.arange(len(y)),replace=True,n_samples=len(y),stratify=y,random_state=42)
+    n=len(training)
+    train_idx=replicate(training)
+    test_idx=replicate(truth)
     data=f'benchmark_{d}_20251016_{POSTFIX[d]}.json'
     spec=get_file('refs25/peer/'+data,BASE+data)
     content=json.loads(spec.read_text(encoding='utf8'))
@@ -88,9 +96,12 @@ def peer(d,truth,n):
         f=get_file(f'refs25/peer/{d}_{i}.npy',BASE+fname)
         pred=np.load(f,allow_pickle=False).ravel()
         assert pred.shape==truth.shape
-        hits=int((pred==truth).sum())
+        original_hits=int((pred==truth).sum())
+        hits=int((pred==truth[test_idx]).sum())
         accuracy=hits/len(truth)
         rows.append(dict(dataset=d,method=item['algorithm_name'],train=n,test=len(truth),
+             unique_train=len(np.unique(train_idx)),unique_test=len(np.unique(test_idx)),
+             original_order_match=abs(original_hits/len(truth)-item['accuracy'])<1.e-9,
              published=100*item['accuracy'],hits=hits,measured=100*accuracy,
              verified=abs(accuracy-item['accuracy'])<1.e-9,
              result=BASE+data,predictions=BASE+fname,sha256=shafile(f)))
@@ -145,7 +156,7 @@ def compare(names):
                  sha256_indices=shafile(idx)))
             print(d,split,n,exact,near,worst,bad,flush=True)
         if d in POSTFIX:
-            rows=peer(d,y[te],len(tr))
+            rows=peer(d,y[te],y[tr])
             previous.extend(rows)
             print('reproduced',d,sum(q['verified'] for q in rows),len(rows),flush=True)
         if len(names)==len(REVISIONS):
