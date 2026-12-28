@@ -122,13 +122,16 @@ def paper_data(train,device):
     return gs,aux
 
 
-def initialize(train,mode='dag',device='cpu',seed=INIT,epochs=110):
+def initialize(train,mode='dag',device='cpu',seed=INIT,epochs=110,encoder_state=None):
     torch.manual_seed(seed)
     x,y,ps=material()
     x,y=x[train].to(device),y[train,:96].to(device)
     g=pack([p.graph() for p in ps[:96]],device)
     model=Forecast(mode).to(device)
     model.context.fit_scale(x)
+    if encoder_state is not None:
+        assert mode in ('dag','regression')
+        model.enc.load_state_dict(encoder_state)
     if mode=='cell_init':
         file=WORK/'fit21'/'dag_0_2101.pt'
         state=torch.load(file,map_location='cpu',weights_only=True)
