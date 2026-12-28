@@ -1,5 +1,6 @@
 """Independent recomputation of reported quantities. No model fitting or weight updates."""
 import sys
+import hashlib
 import numpy as np
 import pandas as pd
 from scipy.stats import kendalltau
@@ -151,6 +152,18 @@ def final():
     from verify25 import all_locked,read_frozen
     from panel25 import PANEL
     all_locked()
+    repeats=table('25/stability_outputs')
+    groups=repeats.groupby(['dataset','arm'])
+    assert len(groups)==27 and len(repeats)==27*1024
+    record('25 proposal draw counts',groups.selected.sum(),np.full(27,512))
+    v=table('25/stability_tasks')
+    close=v.merge(repeats,left_on=['dataset','arm','frozen'],right_on=['dataset','arm','program'],validate='one_to_one')
+    assert len(close)==27
+    record('25 frozen choice recurrence',close.frozen_repeat,close.selected/512,1.e-10)
+    rep=table('25/refit')
+    assert rep.dataset.tolist()==PANEL
+    record('25 deployed program order',rep.ordered_matches,np.full(9,16))
+    record('25 deployed predictions',rep.agreement,rep.test)
     m=table('25/metrics')
     assert len(m)==9*9+1
     f=table('25/by_class')
@@ -166,6 +179,9 @@ def final():
     comp=table('25/comparison')
     for d in PANEL:
         pred,sel,res=read_frozen(d)
+        row=rep.loc[rep.dataset==d].iloc[0]
+        assert row.program==sel[sel.method=='D'].program.item()
+        assert row.test==len(pred) and row.prediction_sha256==hashlib.sha256(pred.D.to_numpy(dtype='<i8').tobytes()).hexdigest()
         for a in table('25/agreements').query('dataset==@d').itertuples():
             assert a.differences==(pred.D!=pred[a.method]).sum()
             assert a.only_D-a.only_other==idx.loc[(d,'D'),'hits']-idx.loc[(d,a.method),'hits']

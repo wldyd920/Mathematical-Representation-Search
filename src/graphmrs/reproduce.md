@@ -117,6 +117,7 @@ python src/graphmrs/outer25.py design
 python src/graphmrs/outer25.py seal
 python src/graphmrs/scale25.py
 python src/graphmrs/diagnose25.py
+python src/graphmrs/support25.py
 python src/graphmrs/verify25.py
 ```
 
