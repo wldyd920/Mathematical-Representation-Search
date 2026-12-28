@@ -27,7 +27,23 @@ def tabreg(a,y,b):
     model=TabICLRegressor(n_estimators=2,batch_size=1,model_path=str(path),
          allow_auto_download=False,device=device,n_jobs=1,random_state=2222,
          offload_mode='cpu',use_amp=False)
-    return model.fit(a,y).predict(b)
+    model.fit(a,y)
+    if device!='cuda':
+        return model.predict(b)
+    # Pace the local evaluation only. No change to attention, outputs or system clocks.
+    from time import perf_counter
+    last=[perf_counter()]
+    def pace(module,inputs,output):
+        if perf_counter()-last[0]>.14:
+            torch.cuda.synchronize()
+            dt=perf_counter()-last[0]
+            time.sleep(min(.85,1.6*dt))
+            last[0]=perf_counter()
+    hook=torch.nn.modules.module.register_module_forward_hook(pace)
+    try:
+        return model.predict(b)
+    finally:
+        hook.remove()
 
 
 def flat(mode,x,y,ps,train,test):

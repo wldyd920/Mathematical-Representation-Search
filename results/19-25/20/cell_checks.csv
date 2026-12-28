@@ -1,0 +1,4 @@
+task,cells,distinct,nonfinite,roundtrip,duplicate_seed_scores,target,epoch
+cifar10,15625,4120,0,15625,411,public_ori-test,200
+cifar100,15625,4120,0,15625,386,public_ori-test,200
+ImageNet16-120,15625,4120,0,15625,419,public_ori-test,200
