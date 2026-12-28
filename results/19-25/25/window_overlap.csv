@@ -1,0 +1,5 @@
+split,train,query,match8,match16,match24,median_overlap_seconds,maximum_seconds
+inner_0,512,256,194,152,85,20,29
+inner_1,512,256,200,166,103,23,29
+inner_2,512,256,201,163,80,20,29
+official,5550,2399,0,0,0,0,0
