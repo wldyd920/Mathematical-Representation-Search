@@ -1,0 +1,2 @@
+dataset,split,n,original_channels,original_steps,channels,steps,missing,raw_sha,classes,distinct
+AustraliaRainfall_disc,TRAIN,112186,3,24,3,24,0,09fa66f9533b6c4a8040cafd554461474e9becb1105429f8eafa9ea0210971ff,4,112186
