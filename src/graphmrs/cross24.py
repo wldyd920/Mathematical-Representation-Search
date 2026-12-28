@@ -17,7 +17,9 @@ from collections import defaultdict
 def choose(g,p):
     """Gumbel top-16 without replacement, same noise across conditions."""
     v=g+np.log(.8*p/p.sum()+.2/len(p))
-    return np.argpartition(-v,kth=15,axis=1)[:,:16]
+    ids=np.argpartition(-v,kth=15,axis=1)[:,:16]
+    order=np.argsort(-np.take_along_axis(v,ids,axis=1),axis=1,kind='stable')
+    return np.take_along_axis(ids,order,axis=1)
 
 
 def evaluate():

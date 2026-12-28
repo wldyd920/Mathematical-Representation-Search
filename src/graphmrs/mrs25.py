@@ -12,8 +12,8 @@ from policy import CODES,UNIVERSE,proposals
 from predictor import predict
 from feedback import restore
 
-WEIGHTS={"A":"15529bfa99a48853a5ddae740c486cf435a67e532c8439af46f7d052ebc21d0d",
-         "D":"3701ce99475f9068fa9c09e85a1d780936bf4a2375fc715adc6a2118aad91a1c"}
+WEIGHTS={"A":"3b2fec27b67fd514bda2dd7e788e3149335d14a03a249bd4112917a20885c2d4",
+         "D":"abd99a427af56172d6213ffadebada6d3c41d9fb400ff9ebeedae10024c89773"}
 
 
 def prepared(x):
