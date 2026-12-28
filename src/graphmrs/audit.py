@@ -74,6 +74,43 @@ def development():
                     r.predictor_hash.sum(),r.archive_hash.sum()],[1920,96,96,96])
 
 
+def diagnostics():
+    seeds=table('21/seed_trials')
+    join=seeds.merge(table('22/measurements'),on=['dataset','program','fold'],validate='many_to_one')
+    assert len(join)==len(seeds)==6000 and not seeds.duplicated(['group','method','seed','dataset']).any()
+    assert join.seen.eq(join.group.eq('seen').astype(int)).all()
+    record('21 seed selections from actual counts',join.accuracy_x,100*join.hits/join.n,1.e-5)
+    r=table('21/seed_summary')
+    delta=[]
+    for row in r.itertuples():
+        a=join[join.group==row.group]
+        scores=a.assign(measured=100*a.hits/a.n)
+        key='measured' if row.metric=='accuracy' else row.metric
+        s=scores.groupby(['seed','method'])[key].mean().unstack('method')
+        delta.append((s['true']-s[row.control]).mean())
+    record('21 seed matched effects',delta,r['mean'],1.e-5)
+    grid=pd.read_csv(OUT/'24/grid.csv.gz')
+    assert len(grid)==20480 and not grid.duplicated(['dataset','program']).any()
+    shared=grid.merge(table('24/fits'),on=['dataset','program'],validate='one_to_one')
+    assert len(shared)==304
+    record('24 grid prediction fingerprints',shared.pred_hash_x==shared.pred_hash_y,np.ones(len(shared)))
+    m=table('24/match_matrix')
+    assert len(m)==2400 and not m.duplicated(['arm','seed','dataset','donor']).any()
+    same=m[m.dataset==m.donor].merge(table('24/crossed'),on=['arm','dataset','seed'],validate='one_to_one')
+    assert len(same)==120
+    record('24 original context',same.both,same['mean'],1.e-8)
+    rows=[]
+    targets=[]
+    for row in table('24/match_summary').itertuples():
+        a=m.pivot(index=['dataset','donor','seed'],columns='arm',values=row.metric)
+        v=a.D-a.A if row.arm=='D-A' else a[row.arm]
+        d,u=v.index.get_level_values(0),v.index.get_level_values(1)
+        loo=[v[(d==u)&(d!=q)].mean()-v[(d!=u)&(d!=q)&(u!=q)].mean() for q in d.unique()]
+        rows.append([v[d==u].mean(),v[d!=u].mean(),min(loo),max(loo)])
+        targets.append([row.matched,row.other,row.loo_min,row.loo_max])
+    record('24 matched summaries and source deletion ranges',rows,targets,1.e-8)
+
+
 def cells():
     from cells20 import FILES
     src=WORK/'objectives_evaluations.npy'
@@ -113,6 +150,8 @@ def final():
     record('25 accuracy',100*idx.hits/idx.n,idx.accuracy,1.e-8)
     b=f.assign(rate=100*f.hits/f.test).groupby(['dataset','method']).rate.mean()
     record('25 balanced accuracy',b,idx.balanced,1.e-8)
+    second=table('25/rescore').set_index(['dataset','method']).sort_index()
+    record('25 independent decoder scores',second[['hits','accuracy','balanced']],idx[['hits','accuracy','balanced']],1.e-8)
     score=table('25/reference_scores')
     comp=table('25/comparison')
     for d in PANEL:
@@ -133,6 +172,7 @@ if __name__=='__main__':
     if '--cells' in sys.argv:
         cells()
     if '--final' in sys.argv:
+        diagnostics()
         final()
     if '--save' in sys.argv:
         assert '--final' in sys.argv and '--cells' in sys.argv

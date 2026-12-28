@@ -30,7 +30,7 @@ def obtain(d,key):
         return f
     f=WORK/rel
     f.parent.mkdir(parents=True,exist_ok=True)
-    tmp=f.with_suffix('.part')
+    tmp=f.with_suffix('.download')
     if not f.exists():
         for i in range(12):
             n=tmp.stat().st_size if tmp.exists() else 0
@@ -51,7 +51,11 @@ def obtain(d,key):
                 print(d,key,'retry',i+1,n,type(exc).__name__,flush=True)
                 time.sleep(min(10,1+i))
         assert tmp.stat().st_size==size and shafile(tmp)==item['lfs']['oid'],key
-        tmp.replace(f)
+        if f.exists():
+            assert shafile(f)==item['lfs']['oid']
+            tmp.unlink()
+        else:
+            tmp.replace(f)
     assert f.stat().st_size==size and shafile(f)==item['lfs']['oid']
     return f
 
@@ -64,8 +68,96 @@ def inputs(d):
     return obtain(d,d+'_X.npy'),idx
 
 
+PEER='822722cdd53f5bfb1e81fe51211bbb207e858852'
+POSTFIX={'FordChallenge':'131723','Tiselac':'125831','USCActivity':'132318'}
+BASE=f'https://raw.githubusercontent.com/urav06/research/{PEER}/experiments/results/benchmark_raw_data/'
+
+
+def peer(d,truth,n):
+    """Recompute the published fold-0 accuracy for each public per-row prediction."""
+    data=f'benchmark_{d}_20251016_{POSTFIX[d]}.json'
+    spec=get_file('refs25/peer/'+data,BASE+data)
+    content=json.loads(spec.read_text(encoding='utf8'))
+    assert content['total_runs']==content['successful_runs']==len(content['results'])==8
+    rows=[]
+    for i,item in enumerate(content['results']):
+        assert item['dataset_name']==d and item['dataset_fold']==0
+        assert item['n_train_samples']==n and item['n_test_samples']==len(truth)
+        fname=item['predictions_file'].split('/')[-1]
+        assert fname.endswith('.npy') and d in fname
+        f=get_file(f'refs25/peer/{d}_{i}.npy',BASE+fname)
+        pred=np.load(f,allow_pickle=False).ravel()
+        assert pred.shape==truth.shape
+        hits=int((pred==truth).sum())
+        accuracy=hits/len(truth)
+        rows.append(dict(dataset=d,method=item['algorithm_name'],train=n,test=len(truth),
+             published=100*item['accuracy'],hits=hits,measured=100*accuracy,
+             verified=abs(accuracy-item['accuracy'])<1.e-9,
+             result=BASE+data,predictions=BASE+fname,sha256=shafile(f)))
+    return rows
+
+
+def compare(names):
+    """Use the raw, unprojected archive before any down-sampling or imputation."""
+    from panel25 import file,fields,label
+    from verify25 import all_locked
+    all_locked()
+    assert len(table('25/metrics'))==82
+    checks,previous=[],[]
+    for d in names:
+        data,idx=inputs(d)
+        labels=obtain(d,d+'_y.npy')
+        x=np.load(data,mmap_mode='r',allow_pickle=False)
+        y=np.load(labels,allow_pickle=False).reshape(-1)
+        assert len(x)==len(y)
+        te=np.loadtxt(idx,dtype=int)
+        tr=np.setdiff1d(np.arange(len(x)),te)
+        assert len(tr)+len(te)==len(x)
+        # Derive a possible class-ID bijection from the training rows only.
+        mapping={}
+        ids={}
+        for split,ix in [('TRAIN',tr),('TEST',te)]:
+            exact=near=bad=0
+            worst=0.
+            n=0
+            for n,row in enumerate(fields(file(d,split)),start=1):
+                k=ix[n-1]
+                a,b=row.rsplit(b':',1)
+                assert len(a.split(b':'))==x.shape[1]
+                v=np.fromstring(a.replace(b'?',b'nan').replace(b':',b','),sep=',',dtype=np.float32)
+                expected=x[k].ravel()
+                assert v.shape==expected.shape
+                exact+=int(np.array_equal(v,expected,equal_nan=True))
+                diff=abs(v.astype('f8')-expected)
+                paired=np.isnan(v)&np.isnan(expected)
+                near+=int((paired|(diff<=1.e-6+1.e-5*abs(expected))).all())
+                worst=max(worst,float(np.max(np.where(paired,0.,np.nan_to_num(diff,nan=np.inf)))))
+                a_id=label(b)
+                b_id=y[k].item()
+                if split=='TRAIN':
+                    mapping.setdefault(a_id,b_id)
+                    ids.setdefault(b_id,a_id)
+                bad+=int(mapping.get(a_id)!=b_id or ids.get(b_id)!=a_id)
+            assert n==len(ix)
+            checks.append(dict(dataset=d,split=split,n=n,channels=x.shape[1],steps=x.shape[2],
+                 float32_exact=exact,tolerance_match=near,max_abs=worst,label_mismatch=bad,
+                 version=REVISIONS[d],sha256_x=shafile(data),sha256_y=shafile(labels),
+                 sha256_indices=shafile(idx)))
+            print(d,split,n,exact,near,worst,bad,flush=True)
+        if d in POSTFIX:
+            rows=peer(d,y[te],len(tr))
+            previous.extend(rows)
+            print('reproduced',d,sum(q['verified'] for q in rows),len(rows),flush=True)
+        if len(names)==len(REVISIONS):
+            save('25/monster_split',checks)
+            if previous:
+                save('25/peer_check',previous)
+
+
 if __name__=='__main__':
-    if sys.argv[1]=='fetch':
+    if sys.argv[1]=='compare':
+        compare(sys.argv[2:] or list(REVISIONS))
+    elif sys.argv[1]=='fetch':
         for dataset in sys.argv[2:] or REVISIONS:
             data,_=inputs(dataset)
             print(dataset,np.load(data,mmap_mode='r',allow_pickle=False).shape,flush=True)
