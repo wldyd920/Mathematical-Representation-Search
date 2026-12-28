@@ -37,7 +37,7 @@ def check():
     df=pd.concat([pd.read_csv(D/(d+'.csv')) for d in reps('transfer')])
     assert len(df)==20*1024 and df.groupby('dataset').program.nunique().min()==1024
     dup=df.merge(table('24/fits'),on=['dataset','program'],validate='one_to_one')
-    assert len(dup)==273
+    assert len(dup)==len(table('24/fits'))
     assert (dup.pred_hash_x==dup.pred_hash_y).all()
     print('confirmed predictions',len(dup))
     df.to_csv(OUT/'24/grid.csv.gz',index=False,float_format='%.12g',lineterminator='\n',

@@ -129,8 +129,8 @@ def seal(d):
         raise ValueError("shape mismatch")
     records=[]
     preds={}
-    cache=WORK/'panel25'/d
-    cache.mkdir(exist_ok=True)
+    cache=WORK/'panel25-v2'/d
+    cache.mkdir(parents=True,exist_ok=True)
     for code in sorted(fits.program.unique()):
         p=Program.read(code)
         output=cache/(code+'.npz')
