@@ -37,3 +37,15 @@
 [Southampton의 142편 조사 초록](https://eprints.soton.ac.uk/512258/)과 [Multiverse에서 정리한 문헌별 표](https://github.com/aeon-toolkit/multiverse/tree/adc21c11e42c32ab981f7edb2b0d45e1a38f812a/published_results)를 확인했다. 조사 논문의 PDF는 해당 서버에서 열리지 않았다. [Multiverse 원문 6쪽과 24쪽](https://arxiv.org/pdf/2603.20352#page=6)이 설명하는 길이 처리·부분집합·재분할 차이를 적용한다. 그 원문 24쪽은 66종과 17개 방법을, [고정한 저장소의 안내](https://github.com/aeon-toolkit/multiverse/blob/adc21c11e42c32ab981f7edb2b0d45e1a38f812a/README.md)는 핵심 65종을 다룬다. 우리가 확인하는 32개 방법은 이 저장소에 있는 전체 자료별 결과 파일 기준이다. MRS의 22개 다변량 과제로 전체 순위를 매기지 않는다.
 
 채점 전에는 [118개 CSV의 목록과 파일 식별자](../../results/12-18/18/survey_files.csv)만 고정했다. 원래 분할 채점 이후 [대조 코드](../../src/mrs/survey18.py)로 관련 자료가 어느 표에 실렸는지 확인한다. 이 자료에는 저자의 새 방법과 타 논문에서 인용한 수치가 함께 실릴 수 있다. 행 이름이 같아도 평가 규약과 시험 수, 반올림 단위와 출처를 원문에서 대조하기 전에는 직접 비교나 기록 판정에 쓰지 않는다.
+
+### 결과 확인 후 다시 살펴본 자료
+
+2026-12-28 KST. 아래는 채점 전 계획에 이어 추가한 확인 기록이다. [Multiverse의 리더보드 작성법](https://github.com/aeon-toolkit/multiverse/blob/adc21c11e42c32ab981f7edb2b0d45e1a38f812a/docs/leaderboard.md)은 평가할 자료와 방법을 지정해 표를 만드는 방식이다. 선택한 표에서 가장 좋은 결과와 공개된 모든 연구의 최고점을 구별했다.
+
+| 확인한 근거 | 반영한 내용 |
+|---|---|
+| [XEM v5](https://arxiv.org/abs/2005.03645) · [코드](https://github.com/XAIseries/XEM/tree/b27544ae39c661082df49b629c1fabb269ef0dae) | [EigenWorms의 원래 분할](18-audit.md)에 이미 RFM 100% 보고가 있다. 후속 인용을 별개의 재현으로 세지 않았다. |
+| [Rehab-Pile v2](https://arxiv.org/abs/2507.21018) · [데이터 경로와 결과](https://github.com/MSD-IRIMAS/DeepRehabPile/tree/f7e4d81502a668bfc2c126105777f328b6259d8c) · [ClinCards](https://arxiv.org/pdf/2612.23072#page=4) | [조정 동작 5개 분할](18-candidates.md)에서 비교했다. ClinCards의 REHAB26 표는 다른 자료의 14개 범주를 평가해 합치지 않았다. |
+| [TS-ICL v2](https://arxiv.org/abs/2612.13610) · [다변량 자료와 코드](https://github.com/edf-lab/ts-icl/tree/8eb749aaa587a61f4ab84634c1b73aef0d558844/bench/uea) · [TIGER](https://github.com/johannfaouzi/TIGER/tree/1a48aacfdade93fa6b30b90d6f3a40b0dd1762c8) | [반복 평가 14종](18-repeat.md)에서 단변량의 배포 인덱스, 다변량의 계층별 무작위 순열, 논문에서 선택한 열을 대조했다. |
+
+위 다섯 코드 저장소와 [tsml-eval](https://github.com/time-series-machine-learning/tsml-eval/tree/c3eeddb10224710d30cf511c24b3863881f39e7a), [2024 단변량 비교](https://github.com/time-series-machine-learning/tsc-bakeoff-2024/tree/dd42ab72a5ade8f7fdacc36e66eb9fb23d7fbe62), [Masht](https://github.com/joschac/masht/tree/df5314b7d55dc7199e669c18be5f7e19b5496230)의 기본 브랜치 최신 커밋은 확인 시점에 위 링크의 판본과 같았다. 세 후보의 판정을 뒤집는 공식 정정은 확인하지 못했다. 다른 이름으로 발표된 방법이나 독립 분할 전체를 망라한다고 볼 수 없으며 세계 최초 또는 최고라는 결론을 내리지 않았다.
