@@ -97,6 +97,8 @@ python src/graphmrs/grid24.py --worker 0 --workers 1
 python src/graphmrs/cross24.py
 python src/graphmrs/gaps24.py
 python src/graphmrs/neighbors24.py
+python src/graphmrs/match24.py
+python src/graphmrs/series21.py
 python src/graphmrs/timing24.py run report
 ```
 
@@ -122,7 +124,11 @@ design은 TRAIN만 사용하고 seal은 TEST의 각 행에서 정답 필드를 �
 python src/graphmrs/score25.py
 python src/graphmrs/rescore25.py
 python src/graphmrs/references25.py compare
+python src/graphmrs/monster25.py fetch
+python src/graphmrs/monster25.py compare
 python src/graphmrs/audit.py --cells --final --save
 ```
+
+`match24.py`와 `series21.py`에는 `replay24.py`로 복원한 가중치와 공개된 전수 실측표가 필요하다. `monster25.py`는 보조 외부 비교다. Hugging Face에서 추가로 입력 약 1.08 GB와 분할 파일을 읽는다. `compare`는 시험 정답과 타 논문의 공개 예측 파일을 사용하므로 모든 추천을 고정하고 채점한 뒤 실행한다.
 
 사전학습, 원천 내 검증, 다른 원천에 대한 내부 평가와 외부 시험을 섞지 않는다. 모든 공개 성적을 재현한 것이 아니며 동일 자료의 공식 분할과 표에 남은 수치를 비교한다.

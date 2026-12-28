@@ -91,6 +91,16 @@ def diagnostics():
     record('21 seed matched effects',delta,r['mean'],1.e-5)
     grid=pd.read_csv(OUT/'24/grid.csv.gz')
     assert len(grid)==20480 and not grid.duplicated(['dataset','program']).any()
+    raw=pd.read_csv(OUT/'21/series_pairs.csv.gz',float_precision='round_trip')
+    assert len(raw)==34560
+    scores=grid.set_index(['dataset','program']).hits
+    counts=[scores.reindex(pd.MultiIndex.from_arrays([raw.dataset,raw[k]])).to_numpy() for k in ['left','right']]
+    record('21 connection swap hits',counts[0]-counts[1],raw.hit_diff)
+    rank=np.sign(raw.rank_gap).where(abs(raw.rank_gap)>1.e-6,0)
+    credit=np.where(raw.hit_diff!=0,50+50*np.sign(raw.hit_diff)*rank,np.nan)
+    p=raw.assign(check=credit).groupby(['arm','dataset']).check.mean()
+    book=table('21/series_sources').query("group=='all' and method=='rank'").groupby(['arm','dataset']).accuracy.mean()
+    record('21 connection swap accuracy',p,book,1.e-8)
     shared=grid.merge(table('24/fits'),on=['dataset','program'],validate='one_to_one')
     assert len(shared)==304
     record('24 grid prediction fingerprints',shared.pred_hash_x==shared.pred_hash_y,np.ones(len(shared)))
