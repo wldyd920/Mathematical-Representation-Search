@@ -1,0 +1,2 @@
+dataset,split,n,original_channels,original_steps,channels,steps,missing,raw_sha,classes,distinct
+USCActivity,TRAIN,43060,6,100,6,100,0,cffc2862bfe126bd446017034da9cb9f18de1189b6214f853078197e8cd49c60,12,43060

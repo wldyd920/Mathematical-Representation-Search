@@ -1,0 +1,2 @@
+dataset,split,n,original_channels,original_steps,channels,steps,missing,raw_sha,classes,distinct
+STEW,TRAIN,21384,14,256,14,256,0,94d6b14b3cc025ffb0cdafd307ba39dab6513d61a8ce0c65459942100a5999b4,2,21384

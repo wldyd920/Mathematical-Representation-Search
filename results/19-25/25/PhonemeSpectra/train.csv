@@ -1,0 +1,2 @@
+dataset,split,n,original_channels,original_steps,channels,steps,missing,raw_sha,classes,distinct
+PhonemeSpectra,TRAIN,3315,11,217,11,217,0,395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7,39,3315
