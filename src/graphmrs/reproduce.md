@@ -132,9 +132,29 @@ python src/graphmrs/references25.py compare
 python src/graphmrs/sensitivity25.py
 python src/graphmrs/monster25.py fetch
 python src/graphmrs/monster25.py compare
-python src/graphmrs/audit.py --cells --final --save
+python src/graphmrs/forecasters25.py
+python src/graphmrs/refit25.py
 ```
 
 `match24.py`와 `series21.py`에는 `replay24.py`로 복원한 가중치와 공개된 전수 실측표가 필요하다. `monster25.py`는 보조 외부 비교다. Hugging Face에서 추가로 입력 약 1.08 GB와 분할 파일을 읽는다. `compare`는 시험 정답과 타 논문의 공개 예측 파일을 사용하므로 모든 추천을 고정하고 채점한 뒤 실행한다.
+
+### 25 · 시험 후에 추가한 탐색 분석과 전체 검산
+
+```powershell
+python src/graphmrs/windows25.py
+python src/graphmrs/crowd25.py verify
+python src/graphmrs/crowd25.py loo
+python src/graphmrs/crowd25.py summary
+python src/graphmrs/groups25.py panel
+python src/graphmrs/groups25.py people
+python src/graphmrs/checkpeople25.py
+python src/graphmrs/audit.py --cells --final --save
+```
+
+1. `windows25.py`는 원문에서 훈련·검증 구간과 공식 분할 간 부분 일치를 센다. `crowd25.py verify`는 MONSTER 0번 분할에서 이미 결정했던 뇌파 네 모델의 최종 예측을 대조한다.
+2. `loo`는 원래 TRAIN의 10명에 대해서만 한 명씩 제외한다. 매회 나머지 9명에서 후보 선택과 적합을 수행한다. 모든 참가자를 실행한 다음에 `summary`로 통합한다. 한 명씩 재현할 때는 `loo 0`부터 `loo 9`까지 지정할 수 있다. 시간 측정값은 실행마다 달라질 수 있다.
+3. `groups25.py panel`은 그룹 분리가 가능한 5종의 훈련부에서 다시 내부 검증한다. `people`은 바로 앞 `loo`에서 만든 훈련부 전용 예측 파일과 지문을 확인한다. 원래 참가자 제외 순서를 유지하며 안쪽에 있는 9명도 나눠 선택과 투표를 다시 계산한다. `checkpeople25.py`는 훈련부에만 있는 예측을 읽어 이진 투표를 다시 계산하고 200개 조건의 혼동행렬과 점수를 대조한다. 기존 외부 시험 성적을 재선택하지 않는다.
+4. 새로 적합할 때는 **새 MRS_WORK 경로**로 원자료 준비부터 실행한다. `crowd25`의 프로그램별 결과는 중단 후 이어갈 수 있도록 캐시한다. 같은 실험의 `loo`, `summary`, `people` 사이에 캐시를 교체하면 안 된다.
+5. 공개표만 검산하는 `audit.py --final`은 배포 예측, 원천 단위 통계, 참가자별 점수 합계, 그룹별 후보 순위와 투표 가중치도 검사한다. `--cells`를 더하면 원래의 이미지 성적 배열이 필요하고 `--save`는 [검산표](../../results/19-25/audit.csv)를 새로 기록한다. 모든 재학습은 별도 복제본에서 수행하고 기존의 고정 파일과 독립적으로 비교한다.
 
 사전학습, 원천 내 검증, 다른 원천에 대한 내부 평가와 외부 시험을 섞지 않는다. 모든 공개 성적을 재현한 것이 아니며 동일 자료의 공식 분할과 표에 남은 수치를 비교한다.

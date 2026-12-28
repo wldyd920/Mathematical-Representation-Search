@@ -1,0 +1,6 @@
+dataset,train_n,train_groups,test_groups,shared_groups
+BIDMC32HR_disc,5550,37,,
+CrowdSourced,9456,10,3,0
+FordChallenge,29003,480,120,0
+STEW,21384,36,12,0
+USCActivity,43060,11,3,0

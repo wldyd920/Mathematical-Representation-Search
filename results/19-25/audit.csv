@@ -42,3 +42,30 @@ knn upstream regret,75,8.71161753846e-11,2e-08
 25 difference STEW,1,7.1054273576e-15,1e-08
 25 difference PhonemeSpectra,1,3.5527136788e-15,1e-08
 25 eight-task aggregation,9,6.24993390375e-11,1e-08
+25 total seconds,82,1.46997081174e-10,1e-07
+25 extrapolation errors,24,3.99973387744e-11,1e-08
+25 matched public aggregates,224,5.00079977428e-11,1e-08
+25 external resampled scores,24,4.93827201353e-11,1e-08
+25 external reported maxima,341,4.98801000504e-11,1e-08
+25 signed comparisons by dataset,240,4.99991159586e-11,1e-08
+25 Holm by dataset,30,0,1e-08
+25 official EEG participants,18,0,0
+25 EEG remove-one rates,27,4.80753215015e-11,1e-08
+25 EEG performance,140,4.97308860758e-11,1e-08
+25 EEG participants mean,28,5.00079977428e-11,1e-08
+25 signed comparisons by fold,128,3.02228242433e-11,1e-08
+25 Holm by fold,16,0,1e-08
+25 held-out shared IDs,4,0,0
+25 grouped performance,60,4.84163820147e-11,1e-08
+25 grouped unchanged reference,120,0,0
+25 grouped means,24,5.99982286076e-11,1e-08
+25 row confusion counts,140,0,0
+25 row confusion total,140,0,0
+25 row balanced rates,140,4.96669372296e-11,1e-08
+25 group confusion counts,60,0,0
+25 group confusion total,60,0,0
+25 group balanced rates,60,4.84163820147e-11,1e-08
+25 split integrity,90,0,0
+25 candidates and winners,50,3.33386651619e-11,1e-08
+25 people_split integrity,180,0,0
+25 people_candidates and winners,150,3.33386651619e-11,1e-08

@@ -193,6 +193,136 @@ def final():
     record('25 eight-task aggregation',t,table('25/summary').set_index('method').accuracy.loc[t.index],1.e-8)
 
 
+def supplementary():
+    """Rebuild public comparisons, source-level tests and nested TRAIN selections."""
+    from scipy.stats import binomtest
+    main=table('25/metrics')
+    m=main[(main.auxiliary==0)&(main.method!='D_full')].copy()
+    c=table('25/costs')
+    record('25 total seconds',c[['design','inner_small_fit','fit','predict']].sum(axis=1),c.summed_component_seconds,1.e-7)
+    z=m[m.method.isin(['A','D','uniform'])]
+    record('25 extrapolation errors',abs(z.accuracy-z.predicted_small.astype(float)),z.expanded_abs_error,1.e-8)
+    r=table('25/reference_scores')
+    pp=r[r.compatible.eq(True)].copy()
+    assert not pp.duplicated(['dataset','method']).any()
+    aa=m[m.method=='D'].set_index('dataset').accuracy
+    values=[]
+    target=[]
+    for row in table('25/head_to_head').itertuples():
+        b=pp[pp.method==row.method].set_index('dataset').accuracy.astype(float)
+        v=b.index.intersection(aa.index)
+        assert sorted(v)==sorted(row.datasets.split('|'))
+        diff=aa[v]-b[v]
+        values.append([len(v),b[v].mean(),aa[v].mean(),diff.mean(),(diff>1.e-8).sum(),
+                       (abs(diff)<=1.e-8).sum(),(diff< -1.e-8).sum()])
+        target.append([row.n,row.reported,row.D,row.delta_pp,row.wins,row.ties,row.losses])
+    record('25 matched public aggregates',values,target,1.e-8)
+    peers=table('25/peer_check')
+    assert len(peers)==24 and not peers.original_order_match.any()
+    record('25 external resampled scores',100*peers.hits/peers.test,peers.published,1.e-8)
+    f=table('25/forecaster_results')
+    record('25 external reported maxima',100*f.top_hits/f.n_test,f.maximum,1.e-8)
+    def tests(tag,a,s):
+        entries=[]
+        expected=[]
+        ps=[]
+        for row in s.itertuples():
+            b=a.pivot(index=tag,columns='method',values=row.metric)
+            d=(b[row.left]-b[row.right]).to_numpy()
+            pos=int((d>1.e-8).sum())
+            neg=int((d< -1.e-8).sum())
+            p=binomtest(pos,pos+neg).pvalue if pos+neg else 1.
+            ps.append(p)
+            loo=(d.sum()-d)/(len(d)-1)
+            entries.append([len(d),d.mean(),pos,len(d)-pos-neg,neg,p,loo.min(),loo.max()])
+            expected.append([row.n,row.mean,row.wins,row.ties,row.losses,row.sign_p,
+                        getattr(row,'minimum',getattr(row,'leave_one_min',None)),
+                        getattr(row,'maximum',getattr(row,'leave_one_max',None))])
+        record('25 signed comparisons by '+tag,entries,expected,1.e-8)
+        idx=np.argsort(ps)
+        fixed=np.minimum(1.,np.maximum.accumulate(np.asarray(ps)[idx]*np.arange(len(ps),0,-1)))
+        record('25 Holm by '+tag,fixed,s.holm.to_numpy()[idx],1.e-8)
+    tests('dataset',m,table('25/sensitivity'))
+    cd='25/crowd/'
+    gd='25/groups/'
+    who=table(cd+'test_by_person')
+    t=who.groupby('method')[['hits','n']].sum().sort_index()
+    frozen=m.query("dataset=='CrowdSourced'").set_index('method').sort_index()
+    record('25 official EEG participants',t,frozen[['hits','n']])
+    record('25 EEG remove-one rates',100*(who.method.map(t.hits)-who.hits)/(who.method.map(t.n)-who.n),who.without,1.e-8)
+    a=table(cd+'scores')
+    assert len(a)==140 and not a.duplicated(['fold','method']).any()
+    record('25 EEG performance',100*a.hits/a.n,a.accuracy,1.e-8)
+    record('25 EEG participants mean',a.groupby('method')[['accuracy','balanced']].mean(),
+           table(cd+'summary').set_index('method').sort_index()[['accuracy','balanced']],1.e-8)
+    tests('fold',a,table(cd+'tests'))
+    ids=table(gd+'ids')
+    record('25 held-out shared IDs',ids[ids.shared_groups!=''].shared_groups,np.zeros(4))
+    aa=table(gd+'people_scores')
+    assert len(aa)==60 and not aa.duplicated(['fold','method']).any()
+    record('25 grouped performance',100*aa.hits/aa.n,aa.accuracy,1.e-8)
+    v=aa.merge(a,on=['fold','method'],validate='one_to_one')
+    record('25 grouped unchanged reference',v[['original','original_balanced']],v[['accuracy_y','balanced_y']])
+    cols=['accuracy','balanced','original','original_balanced']
+    record('25 grouped means',aa.groupby('method')[cols].mean(),table(gd+'people_summary').set_index('method').sort_index()[cols],1.e-8)
+    conf=table(cd+'confusion')
+    assert len(conf)==200 and not conf.duplicated(['validation','fold','method']).any()
+    for label,sheet in [('row',a),('group',aa)]:
+        part=conf[conf.validation==label].merge(sheet,on=['fold','method'],validate='one_to_one')
+        assert len(part)==len(sheet)
+        hits=part.n00+part.n11
+        record('25 '+label+' confusion counts',hits,part.hits)
+        record('25 '+label+' confusion total',hits+part.n01+part.n10,part.n)
+        rate=50*(part.n00/(part.n00+part.n01)+part.n11/(part.n10+part.n11))
+        record('25 '+label+' balanced rates',rate,part.balanced,1.e-8)
+        if label=='row':
+            assert part.prediction_sha_x.eq(part.prediction_sha_y).all()
+    fits=table(cd+'choices')
+    costs=table(cd+'resources')
+    keys=costs.set_index(['fold','program']).prediction_sha
+    assert keys.index.is_unique
+    for row in a[a.program!='vote'].itertuples():
+        assert row.prediction_sha==keys.loc[row.fold,row.program]
+    w=table(gd+'people_weights')
+    for prefix,n in [('',5),('people_',10)]:
+        split=table(gd+prefix+'splits')
+        assert len(split)==3*n and len(split.panel.unique())==n
+        record('25 '+prefix+'split integrity',split[['new_shared','ntrain','nval','missing_train','missing_val','unseen']],
+               np.tile([0,512,256,0,0,0],(len(split),1)))
+        inner=table(gd+prefix+'inner')
+        assert inner.groupby(['panel','program']).size().eq(3).all() and inner.n.eq(256).all()
+        rates=inner.assign(value=inner.hits/inner.n).groupby(['panel','program']).value.mean()
+        checks0=[]
+        checks1=[]
+        for k,lines in table(gd+prefix+'impact').groupby('panel'):
+            if prefix:
+                base=fits[fits.fold==k].copy()
+                updated=w[w.fold==k]
+            else:
+                base=table('25/'+k+'/selection')
+                log=table('25/'+k+'/inner')
+                base['inner']=base.program.map(log.assign(value=log.hits/log.n).groupby('program').value.mean())
+            for row in lines.itertuples():
+                votes=base[base.method==row.arm+'_vote']
+                progs=votes.program.tolist()
+                assert len(progs)==4 and progs[0]==row.first
+                old=votes.inner.to_numpy(dtype=float)
+                new=np.asarray([rates.loc[k,program] for program in progs])
+                j=old.argmax()
+                assert row.old_pick==progs[j] and row.group_pick==progs[new.argmax()]
+                assert row.changed==int(j!=new.argmax())
+                assert row.old_pick==base[base.method==row.arm+'_search'].program.item()
+                assert np.allclose(votes.weight,old**4/sum(old**4),rtol=0,atol=1.e-9)
+                if prefix:
+                    newvotes=updated[updated.method==row.arm+'_vote']
+                    assert newvotes.program.tolist()==progs
+                    assert np.allclose(newvotes.weight,new**4/sum(new**4),rtol=0,atol=1.e-9)
+                    assert row.group_pick==updated[updated.method==row.arm+'_search'].program.item()
+                checks0.append(100*np.array([old[0],new[0],old[j],new[j],new.max()]))
+                checks1.append([row.first_old,row.first_group,row.old_winner,row.old_winner_group,row.group_winner])
+        record('25 '+prefix+'candidates and winners',checks0,checks1,1.e-8)
+
+
 if __name__=='__main__':
     development()
     if '--cells' in sys.argv:
@@ -200,6 +330,7 @@ if __name__=='__main__':
     if '--final' in sys.argv:
         diagnostics()
         final()
+        supplementary()
     if '--save' in sys.argv:
         assert '--final' in sys.argv and '--cells' in sys.argv
         save('audit',checks)
