@@ -8,7 +8,7 @@ import hashlib
 import sys
 import numpy as np
 import pandas as pd
-from aeon.benchmarking.resampling import stratified_resample_data_indices
+from aeon.benchmarking.resampling import stratified_resample_data, stratified_resample_data_indices
 from check18 import csv,near,OUT,DATA,RESULT,signed
 
 
@@ -110,6 +110,12 @@ def main():
                 u,v=np.asarray(u,dtype=np.int64),np.asarray(v,dtype=np.int64)
                 if single:
                     v.sort()
+                else:
+                    # TS-ICL v2 uses the high-level aeon wrapper on column-vector
+                    # row numbers and string labels. Check it against the index API.
+                    it,_,ie,_=stratified_resample_data(np.arange(n)[:,None],np.asarray(a),
+                         np.arange(n,n+m)[:,None],np.asarray(b),random_state=k)
+                    assert np.array_equal(it.ravel(),u) and np.array_equal(ie.ravel(),v)
             else:
                 u=np.arange(n,dtype=np.int64)
                 v=np.arange(n,n+m,dtype=np.int64)
