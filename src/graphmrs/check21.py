@@ -23,7 +23,7 @@ def swaps(codes,fold,groups):
 
 def run():
     x=pd.read_csv(WORK/'cells_measured.csv',keep_default_na=False)
-    frame=pd.read_csv(OUT/'21/predictions.csv.gz',keep_default_na=False)
+    frame=pd.read_csv(OUT/'21/predictions.csv.gz',keep_default_na=False,float_precision='round_trip')
     fold=assign(x.path_group.to_numpy())
     assert np.array_equal(fold,frame.fold) and np.array_equal(x.cell_id,frame.cell_id)
     l,r=swaps(x.code.values,fold,x.path_group.values)

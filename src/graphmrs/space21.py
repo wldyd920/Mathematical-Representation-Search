@@ -92,7 +92,7 @@ def run():
             data[name+'_'+key]=pred[:,j]
     df=save('21/knn_folds',rows)
     report=df.groupby('model')[['tau','mae','regret']].mean().reset_index()
-    pd.DataFrame(data).to_csv(OUT/'21/knn_predictions.csv.gz',index=False,float_format='%.12g',
+    pd.DataFrame(data).to_csv(OUT/'21/knn_predictions.csv.gz',index=False,float_format='%.17g',
                      lineterminator='\n',compression=dict(method='gzip',compresslevel=5,mtime=0))
     print(save('21/knn_summary',report).round(5).to_string(index=False))
 

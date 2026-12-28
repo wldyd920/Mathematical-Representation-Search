@@ -107,7 +107,7 @@ def main():
     report['matched_accuracy']=report.model.map(st.groupby('model').rate.mean()).where(report.view=='all')
     save('21/summary',report)
     # No original performance table embedded. Re-evaluate against the pinned upstream data.
-    base.to_csv(OUT/'21/predictions.csv.gz',index=False,float_format='%.12g',lineterminator='\n',
+    base.to_csv(OUT/'21/predictions.csv.gz',index=False,float_format='%.17g',lineterminator='\n',
                 compression=dict(method='gzip',compresslevel=5,mtime=0))
     print(report[report.view=='all'].to_string(index=False),flush=True)
     print(compare(g,y,outs,fold).to_string(index=False))
