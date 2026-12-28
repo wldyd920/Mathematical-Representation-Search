@@ -1,0 +1,22 @@
+test,passed
+instructions 00.-1.0.3,True
+batch and cache 00.-1.0.3,True
+instructions 01.02.1.2,True
+batch and cache 01.02.1.2,True
+instructions 03.12.2.0,True
+batch and cache 03.12.2.0,True
+instructions 04.07.2.1,True
+batch and cache 04.07.2.1,True
+instructions 08.11.2.3,True
+batch and cache 08.11.2.3,True
+instructions 10.15.1.2,True
+batch and cache 10.15.1.2,True
+per-series imputation,True
+A unique pool,True
+A not altered by test batch,True
+A deterministic selection,True
+D unique pool,True
+D not altered by test batch,True
+D deterministic selection,True
+standalone formula,True
+standalone labels,True
