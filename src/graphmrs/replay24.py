@@ -16,11 +16,10 @@ def replay():
     priors=material()
     base,gen=restore(HERE/'A.npz')
     anchor=best_fixed(np.arange(50))
-    z={}
+    x=table('24/context').set_index('dataset')
+    assert x.shape==(38,47) and set(x.index)==set(events.dataset)|set(given.dataset)
+    z={d:row.to_numpy(dtype='f4') for d,row in x.iterrows()}
     out=[]
-    for d in sorted(set(events.dataset)|set(given.dataset)):
-        x,y,*_=stage_split(d)
-        z[d]=describe(x,y)
     home=WORK/'replay24-v2'
     home.mkdir(exist_ok=True)
     for (seed,arm),ev in events.groupby(['seed','arm']):
@@ -52,6 +51,7 @@ def replay():
     result=save('24/replay',out)
     print(result[['matched','n','generator_hash','predictor_hash','archive_hash']].sum())
     assert result.n.sum()==1920 and (result.n==result.matched).all()
+    assert result[['generator_hash','predictor_hash','archive_hash']].eq(1).all().all()
 
 
 if __name__=='__main__':

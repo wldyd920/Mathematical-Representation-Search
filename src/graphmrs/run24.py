@@ -57,6 +57,10 @@ def generate():
     tasks={d:context(d) for d in reps('transfer')}
     feedback=reps('feedback')
     assert len(tasks)==20 and len(feedback)==18 and set(feedback).isdisjoint(tasks)
+    # With these TRAIN-only descriptors, feedback can be replayed without any raw panels.
+    z={**tasks,**{d:context(d) for d in feedback}}
+    save('24/context',[dict(dataset=d,**{'z'+str(i):v for i,v in enumerate(z[d])})
+                       for d in sorted(z)])
     for seed in SEEDS:
         public={s:[] for s in ('state','updates','feedback','choices','episodes')}
         workers={k:Updater(k,fit0,gen0,prior,anchor) for k in ARMS}
