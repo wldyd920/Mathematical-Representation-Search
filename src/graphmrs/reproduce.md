@@ -116,10 +116,11 @@ python src/graphmrs/verify25.py
 
 design은 TRAIN만 사용하고 seal은 TEST의 각 행에서 정답 필드를 분리해 버린다. 이미 한 번 채점한 자료를 다시 시험할 때는 독립 평가로 세지 않는다. scale25는 호주 강우 자료의 고정된 추가 비교용이며 원래 선택된 구조를 확인한다. 새 실행에서 다른 구조를 골랐다면 원래의 민감도 분석과 구분해야 한다.
 
-아래 두 명령은 9종의 결정·예측과 검산표를 모두 고정한 뒤 수행한다. 첫 명령은 원본 시험 정답을 읽어 채점하고 두 번째는 [Multiverse 결과](https://github.com/aeon-toolkit/multiverse/tree/adc21c11e42c32ab981f7edb2b0d45e1a38f812a/results/multiverse)의 기본 분할과 대조한다.
+아래 명령은 9종의 결정·예측과 검산표를 모두 고정한 뒤 수행한다. 첫 명령은 원본 시험 정답을 읽어 채점하고 두 번째로 별도 구현에서 검산한다. 세 번째는 [Multiverse 결과](https://github.com/aeon-toolkit/multiverse/tree/adc21c11e42c32ab981f7edb2b0d45e1a38f812a/results/multiverse)의 기본 분할과 대조한다.
 
 ```powershell
 python src/graphmrs/score25.py
+python src/graphmrs/rescore25.py
 python src/graphmrs/references25.py compare
 python src/graphmrs/audit.py --cells --final --save
 ```
