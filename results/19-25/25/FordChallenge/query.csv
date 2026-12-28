@@ -1,0 +1,2 @@
+dataset,split,n,original_channels,original_steps,channels,steps,missing,raw_sha
+FordChallenge,TEST,7254,30,40,24,40,0,14ccfcf7aa0b065aaaee9105d2e9ad82be7567e4312eef7f0daf8c3f4461605c
