@@ -8,11 +8,15 @@
 * [128건씩 처리한 비교 모델](https://github.com/wldyd920/Mathematical-Representation-Search/tree/a609cf4/results/12-18/18) · 원본과 대조한 2종 및 메모리 한도에 걸린 9종. [처리 기록](batch_log.csv) · [예측](batch_predictions.csv)
 * [회귀 배열을 덜 복사한 검산](https://github.com/wldyd920/Mathematical-Representation-Search/tree/1339916/results/12-18/18) · 32종에 적용해 31종을 완료했다. [처리 기록](storage_log.csv) · [예측](storage_predictions.csv)
 * [큰 행렬을 나눈 검산](https://github.com/wldyd920/Mathematical-Representation-Search/tree/8a98733/results/12-18/18) · 12종 중 11종 완료. [원기록](block_log.csv) · [사례별 예측](block_predictions.csv)
+* [반복 420분할](https://github.com/wldyd920/Mathematical-Representation-Search/tree/80f6581/results/12-18/18) · 원래 14개와 새로 학습한 406개. [예측](repeat_predictions.csv) · [체크섬](repeat_sha256.csv)
 
 ## 채점 후 읽을 표
 
 | 질문 | 파일 |
 |---|---|
+| 30회 평균이 달라졌나? | [반복 관측](repeats.csv) · [자료별 평균](repeat_means.csv) · [출처별 차이](repeat_summary.csv) · [분할 일치 여부](split_summary.csv) |
+| 예상 순위가 왜 틀렸나? | [선택에 따른 점수 차이](decision_effects.csv) · [회귀식 상한](ceilings.csv) · [구성 항](expectation_terms.csv) · [순위 배정 검사](alignment.csv) |
+| 이전 자료와 겹쳤나? | [개발 자료와의 대조](exposures.csv) · [비교한 각 조합](exposure_pairs.csv) · [원래 훈련과 시험](identity.csv) |
 | 어느 식을 골랐나? | [과제별 주 결과](test_comparison.csv) · [모든 방법](test_metrics.csv) · [집계](summary.csv) · [대응 차이와 구간](contrasts.csv) |
 | 어떤 정보를 더해야 유용한가? | [예상과 실제](forecast.csv) · [예측 오차](forecast_summary.csv) · [비교 구간](forecast_contrasts.csv) · [시간 오차](forecast_timing.csv) |
 | 빨라졌나? | [비용](cost.csv) · [여덟 식 실행 대비](search_cost.csv) · [실행 순서](order_checks.csv) · [시간비 범위](timing_checks.csv) |
