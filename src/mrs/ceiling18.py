@@ -61,7 +61,7 @@ def go():
             delta=abs(r['expected']-official.loc[(d,r['recipe']),'pilot'])
             assert delta<1.e-7
             out.append(dict(dataset=d,train=len(y),pilot_abs_diff=delta,**r))
-        v=pd.DataFrame(pieces)
+        v=pd.DataFrame(out[-len(pieces):])
         order=decisions.loc[d]
         assert (v.expected==100.).sum()==order.at_ceiling
         assert RECIPES[v.expected.to_numpy().argmax()]==order.pick
