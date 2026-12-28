@@ -95,6 +95,7 @@ python src/graphmrs/assess24.py fit
 python src/graphmrs/replay24.py
 python src/graphmrs/grid24.py --worker 0 --workers 1
 python src/graphmrs/cross24.py
+python src/graphmrs/gaps24.py
 python src/graphmrs/neighbors24.py
 python src/graphmrs/timing24.py run report
 ```
