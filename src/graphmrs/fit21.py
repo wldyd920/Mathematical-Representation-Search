@@ -69,7 +69,7 @@ def infer(model,data):
                           for i in range(0,len(data[0]),512)]).cpu().numpy()
 
 
-def fit_net(name,seed,graphs,y,train,val,k,test):
+def fit_net(name,seed,graphs,y,train,val,k,test,checkpoint=None):
     torch.manual_seed(seed)
     device=graphs[0].device
     model=CellPredictor(*ARCH[name]).to(device)
@@ -113,7 +113,7 @@ def fit_net(name,seed,graphs,y,train,val,k,test):
             # Cooperative pauses between small epochs. No global GPU settings changed.
             time.sleep(dt*1.35)
     model.load_state_dict(state)
-    torch.save(state,BASE/f'{name}_{k}_{seed}.pt')
+    torch.save(state,checkpoint if checkpoint is not None else BASE/f'{name}_{k}_{seed}.pt')
     out=infer(model,index(graphs,test))
     return out,infer(model,gv),epoch0,compute,np.asarray(trail)
 

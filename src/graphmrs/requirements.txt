@@ -1,0 +1,11 @@
+# Frozen graph recommendation and prediction on CPython 3.10.
+numpy==1.26.4
+scipy==1.13.0
+pandas==2.2.2
+numba==0.60.0
+llvmlite==0.43.0
+scikit-learn==1.4.1.post1
+joblib==1.4.0
+threadpoolctl==3.4.0
+torch==2.2.2
+catboost==1.2.8

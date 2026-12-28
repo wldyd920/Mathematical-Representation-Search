@@ -1,0 +1,2 @@
+dataset,split,n,original_channels,original_steps,channels,steps,missing,raw_sha,classes,distinct
+FordChallenge,TRAIN,29003,30,40,24,40,0,4b7cb7e19029cd2db5d647abfdb15fd9fa85adfe25f5ff47cfedc086514c00ca,2,29003
