@@ -1,0 +1,2 @@
+dataset,split,n,original_channels,original_steps,channels,steps,missing,raw_sha
+AustraliaRainfall_disc,TEST,48081,3,24,3,24,0,ce406adba0dfbc6f4940392e2ebbfb68aa6c1760a15f6d3e3d581a1a9aff6ff9

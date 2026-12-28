@@ -1,0 +1,2 @@
+dataset,program,n,test_n,test_max_error,trees,elapsed_prepare_both,fit,predict,peak_bytes,file,sha256
+AustraliaRainfall_disc,00.01.1.2,112186,48081,0,300,1.3312056,166.1871628,8.75008939998,713334784,full.csv.gz,7afaae373b8d84d7964122da7794f5802b8490e8d16f86dc86802dfc1291ee99
