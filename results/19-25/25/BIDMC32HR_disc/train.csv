@@ -1,0 +1,2 @@
+dataset,split,n,original_channels,original_steps,channels,steps,missing,raw_sha,classes,distinct
+BIDMC32HR_disc,TRAIN,5550,2,4000,2,512,0,3ae0335384d51504661cefe67ff7fdab794c556d0a958699c1c7a4420af2aa12,3,5550

@@ -1,0 +1,2 @@
+dataset,split,n,original_channels,original_steps,channels,steps,missing,raw_sha,classes,distinct
+Tiselac,TRAIN,79907,10,23,10,23,0,5672e0129bdf037753369b22aa312db9b77583bb9ce3318228981535c8118cce,9,79411
