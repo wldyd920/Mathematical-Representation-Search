@@ -30,6 +30,7 @@ python src/graphmrs/test_feedback.py
 python src/graphmrs/batch_check.py
 python src/graphmrs/test_deploy.py
 python src/graphmrs/audit.py
+python src/graphmrs/trace24.py
 python src/graphmrs/run24.py audit
 python src/graphmrs/replay24.py
 ```
@@ -41,7 +42,10 @@ python src/graphmrs/replay24.py
 ```powershell
 python src/graphmrs/archive20.py
 python src/graphmrs/verify25.py
+python src/graphmrs/refit25.py
 ```
+
+`refit25.py`는 선택 재현용이다. 9종의 원본 입력을 다시 읽고 배포용 API로 기본 추천을 적합한다. 시험 정답은 읽지 않고 예측을 113건씩 처리해 원래의 128건씩 처리한 결과와 전수 대조한다. 채점만 검산할 때는 이 추가 적합을 생략할 수 있다.
 
 대용량 다운로드가 끊길 경우 `python src/graphmrs/resume20.py`는 16 MiB 부분 전송을 이어 간다. 완료 후 `archive20.py`를 한 번 더 실행해 전체 출처와 해시 목록을 만든다. 원자료는 저장소에 포함하지 않는다. 각 발행처의 자료 이용 조건을 확인한다.
 
