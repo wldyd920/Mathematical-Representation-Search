@@ -10,11 +10,13 @@
 * [큰 행렬을 나눈 검산](https://github.com/wldyd920/Mathematical-Representation-Search/tree/8a98733/results/12-18/18) · 12종 중 11종 완료. [원기록](block_log.csv) · [사례별 예측](block_predictions.csv)
 * [반복 420분할](https://github.com/wldyd920/Mathematical-Representation-Search/tree/80f6581/results/12-18/18) · 원래 14개와 새로 학습한 406개. [예측](repeat_predictions.csv) · [체크섬](repeat_sha256.csv)
 * [조정 동작 5개 분할](https://github.com/wldyd920/Mathematical-Representation-Search/tree/885469a/results/12-18/18) · 원 연구의 2,432건을 한 번씩 시험했다. [예측](rehab_predictions.csv) · [체크섬](rehab_sha256.csv)
+* [훈련 사례를 일부 뺀 60회](https://github.com/wldyd920/Mathematical-Representation-Search/tree/d75cd98/results/12-18/18) · 같은 시험의 반복을 포함해 25,040건. [예측](stability_predictions.csv) · [체크섬](stability_sha256.csv)
 
 ## 채점 후 읽을 표
 
 | 질문 | 파일 |
 |---|---|
+| 훈련 표본을 줄이면 어떻게 되나? | [20회씩 3종](stability_scores.csv) · [고정식과 대조](stability_summary.csv) |
 | 조정 동작 분류 결과가 유지됐나? | [입력과 그룹 검사](rehab_audit.csv) · [5개 분할](rehab_scores.csv) · [12개 방법의 성적](rehab_comparisons.csv) · [집계](rehab_summary.csv) · [그룹별 차이](rehab_groups.csv) |
 | 원자료 중복에 민감한가? | [420분할의 원래 입력](repeat_identity.csv) · [반복 평균 변화](repeat_clean.csv) · [과거 시험 자료와 겹치는 경우](history_pairs.csv) · [영향](history_summary.csv) |
 | 30회 평균이 달라졌나? | [반복 관측](repeats.csv) · [자료별 평균](repeat_means.csv) · [출처별 차이](repeat_summary.csv) · [분할 일치 여부](split_summary.csv) |
