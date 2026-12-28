@@ -21,7 +21,7 @@ def replay():
     for d in sorted(set(events.dataset)|set(given.dataset)):
         x,y,*_=stage_split(d)
         z[d]=describe(x,y)
-    home=WORK/'replay24'
+    home=WORK/'replay24-v2'
     home.mkdir(exist_ok=True)
     for (seed,arm),ev in events.groupby(['seed','arm']):
         w=Updater(arm,base,gen,priors,anchor)

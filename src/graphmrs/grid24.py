@@ -8,7 +8,7 @@ from programs import all_programs
 from execute import TrialBank,warm
 from threadpoolctl import threadpool_limits
 
-D=WORK/'grid24'
+D=WORK/'grid24-v2'
 D.mkdir(exist_ok=True)
 
 

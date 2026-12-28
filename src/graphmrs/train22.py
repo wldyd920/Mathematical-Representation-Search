@@ -7,7 +7,7 @@ from data22 import stage_split,describe,fold22,order22
 from execute import Candidate,TrialBank,warm
 from threadpoolctl import threadpool_limits
 
-CACHE=WORK/'trial22'
+CACHE=WORK/'trial22-v2'
 CACHE.mkdir(exist_ok=True)
 
 

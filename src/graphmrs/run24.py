@@ -11,7 +11,7 @@ from feedback import (ARMS,MARKS,SEEDS,Updater,checkpoint,restore,state_digest,r
 from execute import TrialBank,warm
 from threadpoolctl import threadpool_limits
 
-D=WORK/'runs24'
+D=WORK/'runs24-v2'
 D.mkdir(exist_ok=True)
 DEPLOY_SEED=SEEDS[0]
 

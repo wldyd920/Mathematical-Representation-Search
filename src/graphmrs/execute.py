@@ -60,12 +60,15 @@ def measure(z,m,conv=None):
                 out.extend([a.mean(-1),a.std(-1),a.min(-1),a.max(-1),a[:,:,-1]-a[:,:,0]])
         return np.hstack(out)
     if m==2:
-        r=zscore(z)
+        # Batched float32 GEMM can change the nearly constant lag-0 diagonal
+        # with batch size. Center, accumulate in a fixed order, then round once.
+        r=zscore(np.ascontiguousarray(z,dtype=np.float64))
         out=[z.mean(-1),z.std(-1),z.min(-1),z.max(-1),np.abs(np.diff(z)).mean(-1)]
         for d in (0,1,2,4,8,16,32):
             if d*2>=t:
                 break
-            q=r[:,:,:t-d]@r[:,:,d:].transpose(0,2,1)/(t-d)
+            q=(np.einsum('nct,ndt->ncd',r[:,:,:t-d],r[:,:,d:],
+                         dtype=np.float64,optimize=False)/(t-d)).astype('f4')
             out.extend([np.diagonal(q,axis1=1,axis2=2),q.reshape(n,-1)])
         return np.hstack(out)
     if m==3:

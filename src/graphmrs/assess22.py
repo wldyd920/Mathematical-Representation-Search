@@ -12,7 +12,7 @@ from scipy.stats import kendalltau
 from threadpoolctl import threadpool_limits
 
 MODES=['dag','blind','regression','set','paper','cell_init','boost','extra','fixed','tabicl']
-D=WORK/'oof22'
+D=WORK/'oof22-v2'
 D.mkdir(exist_ok=True)
 CKPT='tabicl-regressor-v2-20260212.ckpt'
 

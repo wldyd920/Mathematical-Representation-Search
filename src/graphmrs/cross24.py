@@ -33,7 +33,7 @@ def evaluate():
     combos={k:(k,k) for k in ARMS}
     combos.update(dict(DA=('D','A'),AD=('A','D'),UA=('U','A'),UD=('U','D')))
     for seed in SEEDS:
-        nets={k:restore(WORK/'runs24'/f'{k}_{seed}_18.npz') for k in ARMS}
+        nets={k:restore(WORK/'runs24-v2'/f'{k}_{seed}_18.npz') for k in ARMS}
         for d,z in contexts.items():
             subset=df[df.dataset==d].sort_values('index')
             assert list(subset.program)==[p.code for p in UNIVERSE]
